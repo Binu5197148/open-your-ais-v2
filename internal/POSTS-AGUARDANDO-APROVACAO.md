@@ -1655,3 +1655,43 @@ https://openyourais.com/blog/seedance-2-5-1080p-what-the-resolution-upgrade-cost
 ```
 
 Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.616 impressões (eram 6.544 em 26/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual a 26/11). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 175 (era 173). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; a fila tem Balba Bossa no Instagram, Nico's Town e Lit to Watch no YouTube.
+
+
+## 29/11/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Continua a tese do post do Adobe MAX, o único que andou no mês. Imagem sugerida: print da linha de limites no anúncio da Adobe.
+
+```
+No post do Adobe MAX eu escrevi: remoção generativa de objeto, beta.
+
+Fui ler o anúncio da própria Adobe. O limite está na terceira linha.
+
+480p a 1080p. Só SDR. Até 30 quadros. Até 10 segundos.
+
+Agora põe isso do lado de um job de verdade.
+
+Master em 4K? Fora.
+Grade em HDR? Fora.
+O plano do produto parado na mesa por 15 segundos? Fora.
+
+Não é crítica. É a primeira vez que o Premiere apaga um objeto sozinho, e isso é ótimo.
+
+O problema é quem lê "agora o Premiere remove objeto" e coloca no orçamento.
+
+Beta tem ficha técnica. Lê a ficha antes de prometer.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+Premiere can finally remove an object from a shot. Read the limits before you quote it.
+
+Generative Remove is a beta inside Premiere (beta), shown at Adobe MAX. Adobe's own announcement caps it at 480p to 1080p, SDR only, up to 30 fps and up to 10 seconds, and each removal spends generative credits. Shadows and reflections only go if they are inside your mask.
+
+So a 4K master, an HDR grade or a 15 second product hold is still an After Effects job.
+
+The two routes, step by step, and what else changed in Premiere 27.0:
+https://openyourais.com/blog/adobe-premiere-26-ai-object-mask-what-editors-actually-get/
+```
+
+Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.636 impressões (eram 6.616 em 28/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 177 (era 175). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; a fila tem Balba Bossa (Instagram, Facebook, YouTube, 57 cada), Nico's Town (6) e Lit to Watch (4) no YouTube.
