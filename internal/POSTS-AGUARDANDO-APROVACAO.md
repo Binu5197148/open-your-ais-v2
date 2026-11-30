@@ -1695,3 +1695,47 @@ https://openyourais.com/blog/adobe-premiere-26-ai-object-mask-what-editors-actua
 ```
 
 Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.636 impressões (eram 6.616 em 28/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 177 (era 175). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; a fila tem Balba Bossa (Instagram, Facebook, YouTube, 57 cada), Nico's Town (6) e Lit to Watch (4) no YouTube.
+
+
+## 30/11/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Mesma tese do post do Adobe MAX (página oficial contra conta de bar). Imagem sugerida: print lado a lado do guia (quatro durações) e do changelog (slider).
+
+```
+O Higgsfield lançou o Shorts Studio no começo do mês. Abri as três páginas oficiais.
+
+O guia diz: quatro durações. 15 segundos, 30, 1 minuto, 2 minutos.
+O changelog diz: um slider de 10 segundos a 2 minutos.
+A página do produto diz: comece com o seu vídeo falando.
+O guia diz: comece com um apresentador de IA.
+
+Mesmo nome. Três descrições.
+
+Não é crítica. Eu trabalho dentro do Higgsfield todo dia, e produto novo sai assim mesmo, andando.
+
+O problema é a conta que todo mundo está fazendo: 90 créditos, 4 dólares e pouco, um short.
+
+Quatro dólares é uma tentativa.
+Rosto que escorrega, cobra de novo.
+Rótulo do produto errado, cobra de novo.
+Fala que não bate com o roteiro, cobra de novo.
+
+O preço de um short não é o preço de uma geração. É o preço do que o cliente aprovou.
+
+E esse número não está em página nenhuma. Está no botão Generate, e no seu roteiro fechado antes de abrir a ferramenta.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+Higgsfield Shorts Studio costs 6 credits a second on Basic and 16 on High. A 2 minute High short is 1,920 credits, almost two months of the Plus plan in one generation.
+
+And that is one attempt. Every take you throw away (face drift, wrong label, speech off script) is charged again at full price.
+
+Higgsfield's own pages don't agree on the basics: the guide lists four fixed lengths, the changelog describes a 10 second to 2 minute slider. Trust the number on the Generate button.
+
+The step by step, the full price table and a brief to fill before you spend a credit:
+https://openyourais.com/blog/higgsfield-shorts-studio-pricing-ai-presenter-director-read/
+```
+
+Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.648 impressões (eram 6.636 em 29/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 178 (era 177). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; a fila tem Balba Bossa (Instagram, Facebook, YouTube, 55 cada), Haux (Instagram, 28) e Lit to Watch (4 publicados) no YouTube.
