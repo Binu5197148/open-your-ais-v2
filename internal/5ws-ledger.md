@@ -1127,3 +1127,74 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   seguida dispara cooldown. (3) Linha fixa sobre o acervo no bloco 5 ("nothing from my own skill
   library"): 12 e 13, com redacao diferente; na 14, ou ha ficha do acervo ou a linha muda de lugar.
 - **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 1tb.
+
+---
+
+## Notas da edicao 14, escritas em 2026-11-30
+
+```
+| 14 | artigo   | 2026-11-30 | A3 | F4 | -   | -     | 1 axenworks | nenhum |
+| 14 | linkedin | AAAA-MM-DD | -  | -  | P10 | 855   | sim         | nenhum |
+| 14 | x        | AAAA-MM-DD | -  | -  | P8  | 577 (535 na contagem do X) | sim | numero grande na abertura (1x) |
+```
+
+- **Direto na main**, pela regra de 10/11: worktree limpa sobre `origin/main`, `npm run build` com
+  verify-indexability passando (151 URLs no sitemap, 140 artigos), `site-health` sem bloqueio,
+  push `408a0d3`. URL 200 em producao as 10h21m08s UTC:
+  https://openyourais.com/blog/5-week-skills-14-someone-elses-desk/
+  `id` art-204 (art-203 ja existia na main, de outra rotina).
+- **Indexacao solicitada no Search Console** as ~10h24 UTC, o painel confirmou "Indexacao
+  solicitada". Desta vez o caminho `/u/1/` deu "voce nao tem acesso"; funcionou pelo `/u/0/`.
+- **Abertura A3** (o numero que eu conferi: 8x menos tokens escritos, conta 14 por cento menor).
+  **Fecho F4** (regra pratica: procurar "my", "I" e o nome do autor nos arquivos da skill).
+- **Eixo da semana: a mesa de quem fez** (benchmark num notebook so, Photos do autor, modelo
+  recomendado, download de 7,2 GB, regra global no CLAUDE.md). Eixo novo.
+- **As cinco skills**: answer-me-with-html (documento), motlab (video em codigo, revisao no
+  quadro), charles-claude-editing (edicao de talking head; uma skill do repositorio
+  charles-skills), sfx-skill (audio), kubai-icons (web e design). **Nenhuma do acervo**, decima
+  edicao seguida, mesmo motivo (o que sobra esta travado por direitos ou autoria). Pela vigilancia
+  da 13, a linha fixa sobre o acervo **saiu do artigo**: fica so aqui e no relatorio.
+- **Descartadas**: zhuyansen/new-term-radar (exige chaves pagas, cerca de US$33/mes no exemplo, e
+  links de indicacao), TubeLabHQ/youtube-research-skills (plano pago do TubeLab),
+  nikolasfaria/video-sharingan (um dia de commits so, 34 estrelas), erkamyaman/unslop-anything
+  (sobreposta a charles-unslop; fica para outra semana), staryone ja entrou; zeative/motion-educator
+  e pycodebr/heditor nao lidas a fundo.
+- **Um link para axenworks**, na ficha 2 (motlab), `prores-file-size-calculator`, quarta vez da
+  pagina. A pergunta nasce da exportacao ProRes 4444 com alfa. Sem autobiografia. Um segundo link
+  (bitrate, na ficha 3) chegou a entrar no rascunho e foi tirado antes do build.
+- **Vicios**: nenhum no artigo. Cinco construcoes "X, not Y" do rascunho foram reescritas antes do
+  build; a do "documentary review, not a hands-on test" e frase obrigatoria de escopo e ficou.
+- Snapshot unico: 2026-11-30, 10h13m43s a 10h13m46s UTC, `gh` autenticado. 27 URLs do artigo
+  testadas entre 10h17 e 10h20 UTC, todas 200 (tres README do GitHub deram 503 passageiro e 200 na
+  nova tentativa), mais a capa.
+- Tom das cinco pegadinhas (trava 8): custo, a conta cai 14 e nao 8x, e o modo recomendado escreve
+  regra global (answer-me); maturidade, a parte de compor sobre filmagem e experimental e a skill
+  fez dois videos (motlab); setup pessoal, salva no Apple Photos do usuario e clona "my voice"
+  (charles); curadoria, os exemplos foram escolhidos de ouvido e o acervo de gravacoes pesa 7,2 GB
+  (sfx); licenca, um clone e tres licencas e a regra modificada nao pode sair da empresa (kubai).
+  Cinco tons.
+- **Regra do contador**: bateu em 18 entradas e medias 4.893/612 (answer-me), 43 receitas
+  (sfx: 12+8+7+7+5+4), 802 e 1.438 exemplos (kubai), 21 skills nas tabelas (charles), 9 scripts
+  (charles). Nao bateu em unidade: "4,800+ icons" contra 3.216 arquivos de definicao; a diferenca
+  sao versoes com badge e slash que nao contei. Foi para o bloco 5.
+- **Comunidade**: a busca do Hacker News (Algolia) devolveu resposta nao JSON; Reddit nao tentado.
+  Registrado no bloco 5.
+- **Capa**: camera RED num tripe com operador ao fundo, primeira sorteada pelo `--pick`, conferida
+  contra todas as branches remotas e olhada antes de usar.
+- **Titulo**: "Every Claude Skill Here Was Built on One Person's Desk", 54 caracteres, sem dois
+  pontos (quebra o padrao "X: Claude Skills That" vigiado). Descricao com 147.
+
+## Leitura das travas para a edicao 15
+
+- **Aberturas.** A3 acabou de ser gasta: fora ate a 18 e nunca duas seguidas. A9 fora ate a 17,
+  obrigatoria de novo ate a 19. A7 fora ate a 16. A 15 sai de A1, A2, A4, A5, A6, A8 ou A10.
+- **Fechos.** F4 fora ate a 17, F3 ate a 16. A 15 sai de F1, F2, F5 ou F6.
+- **Formatos de post**: nada publicado desde a edicao 5. Rascunhos pendentes de 4 a 14; a 14 usou
+  P10 e P8. Preferir P4 ou P12 na 15 (sem P4 sobre bastidor interno, ver regra de nao postar
+  bastidor).
+- **Trava 7.** LinkedIn da 14 abre com sintagma nominal, X com numero.
+- **Teto de numero na abertura (X)**: gasto na 14; os dois proximos posts de X nao abrem com numero.
+- **Candidatos a vigiar.** (1) Titulo: a 14 saiu sem dois pontos; manter variado. (2) A frase de
+  escopo "documentary review, not a hands-on test" e fixa por regra do CLAUDE.md, nao conta.
+- **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 1tb. ProRes
+  ja tem quatro usos; descansar ela.
