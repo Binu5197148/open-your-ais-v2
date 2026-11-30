@@ -1,8 +1,9 @@
 ---
 id: "art-197"
-title: "Higgsfield Shorts Studio Costs: A Brutal Reality Check"
-description: "Higgsfield Shorts Studio charges 6 credits a second on Basic and 16 on High. The full price table, what the guide leaves out, and a brief to paste first."
+title: "Higgsfield Shorts Pricing: What They Don't Tell You"
+description: "How to make shorts with Higgsfield Shorts Studio, step by step, and what each take costs: 6 credits a second on Basic, 16 on High, and a brief to paste first."
 pubDate: "2026-11-12"
+updatedDate: "2026-11-30"
 toolVersion: "2026-11"
 category: "AI"
 tags:
@@ -16,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1649583501954-c2dcf50e0553?ixid=M3
 author: "Ulisses Balbino"
 readTime: "8 min read"
 ---
+
+<p><strong>Update, November 30, 2026:</strong> the price table below is unchanged in Higgsfield's guide, and no later change to Shorts Studio appears in the <a href="https://higgsfield.ai/changelog" target="_blank" rel="noopener">Higgsfield changelog</a>. Two things are worth knowing that the first version of this piece did not cover. The changelog entry for the launch, dated November 3, describes length as a slider from 10 seconds to 2 minutes, while the guide still lists four fixed lengths, so trust the cost on the Generate button over either. And the product page now names three features for the footage route: motion transfer, personalized edits and style transfer, with a button that sends your assets and prompt to Claude. The step by step for making a short is in the new section below.</p>
 
 <p>Higgsfield Shorts Studio arrived on November 4, 2026, when Higgsfield published <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">its guide to the tool</a>: vertical 9:16 videos "hosted by an AI presenter" who speaks a script written for it. You give it a character, a product and, if you want, a clip whose movement should be copied. It returns a finished short of 15 seconds, 30 seconds, 1 minute or 2 minutes.</p>
 
@@ -110,8 +113,25 @@ CHECK BEFORE POSTING
 
 FINAL PASS: High, once. Cost shown on the button: ___ credits</code></pre>
 
+<h2>How do you make shorts with Higgsfield?</h2>
+
+<p>This is the order Higgsfield's guide and changelog give, with the decisions from this piece placed where they belong. Nothing here comes from a test of mine.</p>
+
+<ol>
+<li><strong>Open Shorts.</strong> In Higgsfield, open Shorts Studio and click Start generate. If a format in Explore already looks like what you want, the changelog says Recreate repeats it with your own character, which saves you building the motion from scratch.</li>
+<li><strong>Set the reference.</strong> Upload a clip of 10 to 120 seconds, or pick a ready format from Explore. Use a performance you own or paid for.</li>
+<li><strong>Add the character.</strong> Pick the presenter, product and clothing from Uploads, AI Influencer, Generations or Liked. Clean angles beat many angles.</li>
+<li><strong>Choose the voice.</strong> Male, Female, Custom, or Auto generate.</li>
+<li><strong>Give it the script.</strong> The tool writes one from a topic, a hook or a few key points. Paste the final words you settled in the brief instead, so every run says the same thing.</li>
+<li><strong>Set length and quality.</strong> First pass on Basic at the shortest length the product allows. Read the credit cost on the Generate button before you press it.</li>
+<li><strong>Pick where to generate.</strong> On the Higgsfield site, or in Claude through the Higgsfield MCP.</li>
+<li><strong>Check, then finish.</strong> Run the checklist in the brief. Only the take that passes goes to High, once. Finished shorts are saved in the History tab.</li>
+</ol>
+
+<p>If you have your own talking video instead of an AI presenter, the product page describes the other entrance: drop the footage in, add a script or extra clips, and pick a preset or a reference for the look. The same rule applies there. Decide the words and the look before you pay for the edit.</p>
+
 <h2>Where to open it</h2>
 
 <p>Shorts Studio is inside Higgsfield at <a href="https://higgsfield.ai" target="_blank" rel="noopener">higgsfield.ai</a>, and the <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">official guide</a> has the step by step with the full price table. If you already run Higgsfield from Claude, the guide lists the MCP as a place to generate from, which puts the brief above and the generation in the same conversation.</p>
 
-<p><em>Sources: <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">Higgsfield, guide to Shorts Studio (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/shorts-studio-intro" target="_blank" rel="noopener">Higgsfield, Shorts Studio product page</a> | <a href="https://runtimewire.com/article/higgsfield-shorts-studio-ai-presenter" target="_blank" rel="noopener">RuntimeWire, Higgsfield launches Shorts Studio for AI presenter-led product videos (Nov 4, 2026)</a></em></p>
+<p><em>Sources: <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">Higgsfield, guide to Shorts Studio (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/shorts-studio-intro" target="_blank" rel="noopener">Higgsfield, Shorts Studio product page</a> | <a href="https://runtimewire.com/article/higgsfield-shorts-studio-ai-presenter" target="_blank" rel="noopener">RuntimeWire, Higgsfield launches Shorts Studio for AI presenter-led product videos (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/changelog" target="_blank" rel="noopener">Higgsfield changelog, Shorts Studio entry (Nov 3, 2026), read Nov 30, 2026</a></em></p>
