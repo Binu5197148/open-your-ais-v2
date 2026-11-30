@@ -1,10 +1,10 @@
 ---
 id: "art-082"
-title: "The New Way to Use ComfyUI: No Nodes Needed"
-description: "The node graph kept most directors out of ComfyUI. App Mode hides it, and Comfy Agent now builds the workflow by chat. The no-nodes path, step by step."
+title: "Is This the Easiest Way to Use ComfyUI?"
+description: "How to use ComfyUI without wiring nodes in November 2026: App Mode, ready-made Desktop apps, Comfy Agent by chat and Claude through MCP, with what each costs."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-08"
-toolVersion: "2026-10"
+updatedDate: "2026-11-30"
+toolVersion: "2026-11"
 category: "AI"
 tags:
   - "Workflow"
@@ -19,6 +19,8 @@ heroImage: "https://images.unsplash.com/photo-1763311159952-3afa0ee330c2?ixid=M3
 author: "Ulisses Balbino"
 readTime: "9 min read"
 ---
+
+<p><strong>Update, November 30, 2026:</strong> read again today in the <a href="https://docs.comfy.org" target="_blank" rel="noopener">Comfy documentation</a>. Comfy Agent is still generally available on Comfy Cloud only, with Comfy Desktop listed as coming soon. Its use is charged in Comfy Credits from the same pool as generations; the docs say you need a positive credit balance, not necessarily a subscription. The Comfy MCP docs now list a tool that turns a saved workflow into an App Mode app, and say runs over the local connection are free on your own hardware, except partner models, which spend credits. The Comfy Desktop docs also list ready-made apps that need no workflow at all. The latest ComfyUI release in the changelog is v0.46.4, dated November 28. The answer to the question in the title is in the new section below.</p>
 
 <p><strong>Update, October 29, 2026:</strong> App Mode, App Builder and ComfyHub are still the current way to run a ComfyUI workflow without the graph; no replacement has been announced. Two things arrived after this piece was written. Comfy MCP, announced June 30, lets an agent such as Claude Code, Cursor or Codex drive ComfyUI on Comfy Cloud or on your own machine. Comfy Agent, a chat assistant inside ComfyUI that builds, edits and runs workflows, is now listed as generally available on Comfy Cloud, with Comfy Desktop support marked as coming soon. On models, LTX-2.3 below is the March state; the current Lightricks model is <a href="/blog/ltx-2-5-multi-shot-the-model-is-making-your-cut/">LTX 2.5</a>. The new step by step section answers the question most people type: how to use ComfyUI at all.</p>
 
@@ -62,6 +64,19 @@ readTime: "9 min read"
 <pre><code>claude mcp add --transport http comfy-cloud https://cloud.comfy.org/mcp</code></pre>
 <p>That command only registers the server. To finish, run <code>/mcp</code> inside Claude Code, select comfy-cloud, choose Authenticate and sign in on the browser page that opens. You need a Comfy account for that, and searching templates, models and nodes stays free. Running generations needs an active Comfy Cloud subscription, per the docs, though new users get five free runs. The local connection drives the ComfyUI you installed yourself, with your own models and custom nodes.</p>
 <p>The order matters for the same reason it did in March. You learn whether the output is worth anything to you before you invest in how it works. The graph is still there when you want it, and by then you will know which three nodes you actually care about.</p>
+
+<h2>Is App Mode the easiest way to use ComfyUI?</h2>
+
+<p>For your own workflow, yes. For a single common job, there is now something simpler, and it depends on what you came to do.</p>
+
+<ul>
+<li><strong>One job, no workflow at all: a Desktop app.</strong> The <a href="https://docs.comfy.org/installation/desktop/usage/apps" target="_blank" rel="noopener">Comfy Desktop apps page</a> lists ready-made tools built by Comfy: Remove Background, SDR to HDR, Product Ads, Extend Picture, Character Swap and Product Swap. You add an image, a video or a prompt, choose Comfy Cloud or This computer, and press the button. Some are marked beta. A run on Comfy Cloud spends credits, and so does an app that uses partner models, wherever it runs.</li>
+<li><strong>A workflow someone built: App Mode.</strong> This is the path this piece is about. The graph hides and the inputs stay. It is the right level once the job is yours and not a generic one.</li>
+<li><strong>A change you cannot wire: Comfy Agent.</strong> On Comfy Cloud, describe the change in plain words and the agent edits the workflow. It costs credits per use.</li>
+<li><strong>Everything from your agent: Comfy MCP.</strong> If you already work in Claude Code, the connection in the step by step above lets the agent search templates, run workflows and turn a saved workflow into an app.</li>
+</ul>
+
+<p>The order I would follow as a beginner is the one in that list. Start with the app that does your job, if one exists. Move to App Mode when you need your own settings. Learn the graph only when App Mode stops being enough, and by then you will know what you want the wiring to do.</p>
 
 <h2>The Shift in Where Power Lives</h2>
 <p>There's a broader implication worth naming. When AI workflows are distributable as shareable apps, the value shifts from access to configuration. The person who builds the optimized workflow (who understands the models, the parameters, the quality/speed tradeoffs) creates something deployable. The person who just needs good output uses the app.</p>
