@@ -1,9 +1,10 @@
 ---
 id: "art-074"
-title: "Why I Use ElevenLabs for Paid Video Work"
-description: "ADR without booking a studio, dubbing that keeps the performer's voice, one shoot versioned across 90 languages. Where each holds up and where it breaks."
+title: "How to Dub Videos Like a Pro with ElevenLabs"
+description: "ElevenLabs dubbing step by step: Dubbing v2 is now editable in the app, 90+ languages, a 180 minute cap. Plus ADR fixes and where voice AI still breaks."
 pubDate: "2026-03-15"
-updatedDate: "2026-09-07"
+updatedDate: "2026-12-01"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Workflow"
@@ -18,6 +19,10 @@ readTime: "9 min read"
 ---
 
 <!-- Freshness pass 2026-09-01: March article. Dated note added for Dubbing v2 and Dubbing Studio maintenance mode. Removed Runway from the lip sync line, since it is no longer part of the stack and dubbing never bundled lip sync in the first place. -->
+
+<!-- Freshness pass 2026-12-01 (guardiao): dubbing product guide and models overview read on elevenlabs.io the same day. Dubbing v2 dubs can now be edited in the app (API editing is Enterprise only), which supersedes the "no pass to edit" line of the September note. Runway removed from the stack paragraph: it is no longer in use. The "under $100/month" stack cost was removed because it could not be checked against current prices. -->
+
+<p><em>Updated December 1, 2026. One line in the September note below is no longer true. The current <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">dubbing guide</a> says dubs made with the v2 model "are automatic and can be edited in the UI". Editing the transcript and regenerating audio through the API is limited to Enterprise plans. Dubbing Studio is still in maintenance mode, and the speech model at the top of the <a href="https://elevenlabs.io/docs/overview/models" target="_blank" rel="noopener">model list</a> is now Eleven v4, with 90 plus languages. A step by step dubbing section has been added below.</em></p>
 
 <p><em>Updated September 1, 2026. This was written on March 15, 2026, and the production arguments below held up better than the tool names did. ElevenLabs now dubs by default with a v2 model that runs fully automatic, with no pass to edit the result, while Dubbing Studio, the editable side by side version, sits in maintenance mode taking critical bug fixes only and no new feature work planned. Lip sync is still not part of dubbing, and that is the detail most people get wrong when they budget a localization job. It is a separate tool and a separate step, at ElevenLabs and everywhere else. The multilingual section below has been corrected to say so.</em></p>
 
@@ -48,13 +53,35 @@ readTime: "9 min read"
 
 <p>Start with the piece of the chain you already pay somebody to redo, not with the one that looks most impressive in a demo. For most people making video that is ADR, because it is the one that costs a room and a day.</p>
 
-<p>Two practical notes before you open anything. Dubbing v2 is the default now and it is fully automatic, which means it is fast and it does not let you edit a line you disagree with. If you need to sit inside the take and change it, you have to select the older v1 model to reach Dubbing Studio, and ElevenLabs is blunt about the cost of that road: <strong>Dubbing Studio is in maintenance mode and receives critical bug fixes only</strong>. Plan around that rather than discovering it on a delivery day. The current documented language coverage is 90 plus.</p>
+<p>Two practical notes before you open anything. Dubbing v2 is the default and it runs automatically, and since this was first written ElevenLabs has made its dubs editable in the app, so a line you disagree with no longer sends you back to the older model. Dubbing Studio, the v1 editor, is still there, and ElevenLabs is blunt about it: <strong>Dubbing Studio is in maintenance mode and receives critical bug fixes only</strong>. Do not build a long project on it. The current documented language coverage is 90 plus.</p>
 
 <p>The pages worth having open are <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">the ElevenLabs dubbing product guide</a>, which is where the v1 and v2 difference and the maintenance note are stated, and <a href="https://elevenlabs.io/docs/product-guides/voices/voice-cloning" target="_blank" rel="noopener">the voice cloning guide</a>, which is the part I use most on paid work. Free tiers carry a watermark on dubs, so test on the free plan and price the paid one before you quote a client a multilingual version.</p>
 
+<h2>How do you dub a video with ElevenLabs?</h2>
+<p>This is the order the <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">dubbing guide</a> describes, read on December 1, 2026, with the checks I would add before anything goes to a client.</p>
+<ol>
+<li><strong>Clean the source first.</strong> The model clones the voice it hears. Room noise and music under the dialogue come along for the ride, so send the cleanest dialogue mix you have.</li>
+<li><strong>Check the limits.</strong> On the website, Dubbing v2 takes files up to 2 GB and 180 minutes, and you have to stay under both.</li>
+<li><strong>Choose the target languages.</strong> You are charged for every language you tick, per minute of source. The app shows the total and asks you to confirm before the dub starts.</li>
+<li><strong>Set Speaker similarity.</strong> It runs from 0 to 10 and defaults to 7. Higher keeps more of the original voice, and more of the original accent with it. Lower sounds more natural in a language far from the source.</li>
+<li><strong>Review every line in the app.</strong> v2 dubs are editable in the UI. Read the translation against the picture, not only the transcript, because a correct sentence can still land on the wrong cut.</li>
+<li><strong>Do lip sync as its own step.</strong> Dubbing replaces audio. It does not move mouths. Budget a separate lip sync pass for any shot where a face talks to camera.</li>
+<li><strong>Never deliver a free plan dub.</strong> Free plan dubs carry a watermark that cannot be removed. Paid plans do not add it.</li>
+</ol>
+<p>Copy this into the job sheet before you quote a multilingual version:</p>
+<pre><code>DUB CHECK
+Source: dialogue-only mix? yes / no
+Length under 180 min and 2 GB? yes / no
+Languages ticked: ____  (each one billed per source minute)
+Speaker similarity: 7 (default) / other: __
+Every line reviewed against picture by a native speaker? yes / no
+Lip sync pass needed on: ____ shots
+Talent contract allows voice cloning in these territories? yes / no
+Exported from a paid plan (no watermark)? yes / no</code></pre>
+
 <h2>Where the Workflow Connects</h2>
 <p>The most efficient setup I have found for independent commercial video production that uses these tools:</p>
-<p>Script finalized in Claude. Narration generated in ElevenLabs using a cloned or stock voice. Music generated in Suno for atmosphere and transitions. Video generated or edited in Runway for visual sequences. Final assembly in Premiere or DaVinci.</p>
-<p>Each tool handles one clearly defined layer of the production. The handoffs between them are file exports. There is no magic integration, just deliberate workflow design. The total tooling cost for this stack is under $100/month at standard usage levels. The time from script to finished cut for a two-minute branded content piece is measured in hours, not days.</p>
+<p>Script finalized in Claude. Narration generated in ElevenLabs using a cloned or stock voice. Music generated in Suno for atmosphere and transitions. Video generated in Higgsfield, where Kling and Seedance run, for visual sequences. Final assembly in Premiere or DaVinci.</p>
+<p>Each tool handles one clearly defined layer of the production. The handoffs between them are file exports. There is no magic integration, just deliberate workflow design. The time from script to finished cut for a two-minute branded content piece is measured in hours, not days.</p>
 <p>The ceiling on quality is still below what a full production with real talent, real locations, and professional post produces. But for the content types where this stack is appropriate, it is appropriate for more than most producers currently use it for.</p>
-<p><em>Sources: <a href="https://www.musicbusinessworldwide.com/eleven-music-new-ai-rival-to-suno-launches-with-merlin-kobalt-licensing-deals-in-the-bag/" target="_blank" rel="noopener">Music Business Worldwide: Eleven Music launches with Merlin, Kobalt deals</a> | <a href="https://elevenlabs.io/blog/suno-ai" target="_blank" rel="noopener">ElevenLabs: Suno AI platform overview</a></em></p>
+<p><em>Sources: <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">ElevenLabs: dubbing product guide (v2 editing, limits, Speaker similarity, watermark)</a> | <a href="https://elevenlabs.io/docs/overview/models" target="_blank" rel="noopener">ElevenLabs: models overview (Eleven v4)</a> | <a href="https://elevenlabs.io/docs/changelog/2026/8/10" target="_blank" rel="noopener">ElevenLabs changelog, August 10, 2026: Dubbing v2 API</a> | <a href="https://www.musicbusinessworldwide.com/eleven-music-new-ai-rival-to-suno-launches-with-merlin-kobalt-licensing-deals-in-the-bag/" target="_blank" rel="noopener">Music Business Worldwide: Eleven Music launches with Merlin, Kobalt deals</a> | <a href="https://elevenlabs.io/blog/suno-ai" target="_blank" rel="noopener">ElevenLabs: Suno AI platform overview</a></em></p>
