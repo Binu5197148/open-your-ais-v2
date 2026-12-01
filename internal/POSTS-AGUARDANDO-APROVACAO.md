@@ -1739,3 +1739,49 @@ https://openyourais.com/blog/higgsfield-shorts-studio-pricing-ai-presenter-direc
 ```
 
 Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.648 impressões (eram 6.636 em 29/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 178 (era 177). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; a fila tem Balba Bossa (Instagram, Facebook, YouTube, 55 cada), Haux (Instagram, 28) e Lit to Watch (4 publicados) no YouTube.
+
+
+## 01/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Continua a tese dele do "IA DEGENERATIVA" (festival da Higgsfield cheio de filme bonito sem nada a dizer). Imagem sugerida: print da aba de vencedores com o primeiro lugar.
+
+```
+Saiu o resultado do festival de 1 milhão de dólares da Higgsfield.
+
+Primeiro lugar, 500 mil dólares: um gaúcho e uma ovelha que não sai do telhado da casa dele.
+
+Não foi o dragão.
+Não foi a nave.
+Não foi a cena de série famosa refeita com IA.
+
+Foi uma situação pequena, engraçada, com começo e fim.
+
+O júri que assina as notas: Paul W.S. Anderson, Alex Proyas e Phedon Papamichael. Gente que passou a vida fazendo imagem grande. E o que o Anderson escreveu sobre o vencedor fala de cor, composição e som.
+
+Dois meses atrás eu reclamei aqui que o festival estava cheio de filme lindo sem nada a dizer, e de concorrente copiando cena de filme.
+
+Não sei se o júri leu. Mas premiou o contrário.
+
+A máquina entrega o plano.
+A ovelha no telhado foi alguém que pensou.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+ElevenLabs Dubbing v2 used to be automatic with no way to fix a single line. The dubbing guide now says v2 dubs "can be edited in the UI". Editing through the API is still Enterprise only.
+
+That changes the delivery math. On paid work the note always comes back, and it is never the whole dub. It is line 14.
+
+Before you quote a multilingual version:
+Source under 180 minutes and 2 GB.
+Every language you tick is billed per source minute.
+Speaker similarity defaults to 7 of 10. Higher keeps the voice, and the accent with it.
+Dubbing does not move mouths. Lip sync is a separate pass.
+Free plan dubs carry a watermark you cannot remove.
+
+Step by step, plus a dub checklist to paste into the job sheet:
+https://openyourais.com/blog/elevenlabs-voice-ai-video-production-workflow/
+```
+
+Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.658 impressões (eram 6.648 em 30/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 182 (era 178). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs.
