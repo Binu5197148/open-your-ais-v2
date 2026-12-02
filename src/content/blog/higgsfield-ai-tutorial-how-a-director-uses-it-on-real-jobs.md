@@ -1,10 +1,10 @@
 ---
 id: "art-140"
-title: "Is Higgsfield AI Free? The Truth About Professional Use"
-description: "What Higgsfield AI costs for client work, why its unlimited offers skip the MCP, and the four-stage workflow a director runs before typing a prompt."
+title: "How to Use Higgsfield AI Like a Pro"
+description: "How to use Higgsfield AI on client work: the four-stage workflow a director runs before typing a prompt, and what the Free plan and the MCP leave out."
 pubDate: "2026-07-17"
-updatedDate: "2026-11-06"
-toolVersion: "2026-10"
+updatedDate: "2026-12-02"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Workflow"
@@ -55,15 +55,36 @@ readTime: "7 min read"
 
 <h2>Is Higgsfield AI free?</h2>
 
-<p><em>Added October 28, 2026.</em> It is the question most people type before they ever ask how to use it, so here is what can be said from the official <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">pricing page</a>, as it appeared to a signed in account on October 28, 2026. What you see may differ.</p>
+<p><em>Updated December 2, 2026.</em> It is the question most people type before they ever ask how to use it, and the official answer is now public. Higgsfield publishes its prices as a plain <a href="https://higgsfield.ai/pricing.md" target="_blank" rel="noopener">pricing file</a>, dated today, for customers in the United States. It lists a Free plan with 0 credits a month, "access to selected models only" and no concurrent generations. So yes, you can open the tool without paying. No, you cannot plan a job on it.</p>
 
-<p>That screen does not fully answer it. The Team and Scale plans it showed are paid, priced per seat and billed in credits. Team is listed at $65 per seat per month on annual billing, with a two-seat minimum, and Scale at $150 per seat per month on annual billing, with 12,500 credits a month shared across five seats. Commercial use is listed as included on those plans. It showed team plans only, so it says nothing about whether a free tier exists, or what a free tier would allow commercially. Third-party explainers disagree about one with a handful of daily credits, so confirm it on your own account before you plan around it.</p>
+<p>The paid individual plans, as listed there: Starter at $19 a month with 270 credits, Plus at $59 a month (or $45 a month billed yearly) with 1,200 credits, and Ultra from $129 a month with 3,000 credits up to a 9,000 credit tier. Starter is limited to Seedance 2.0 Fast and 2.0 Mini; all Seedance models start at Plus. Subscription credits expire at the end of each cycle and do not roll over. Prices in other regions can differ, and the file says the price that applies is the one on your own pricing page.</p>
+
+<h2>How do you use Higgsfield AI for free?</h2>
+
+<p>Two honest routes, and neither is a trick.</p>
+
+<ol>
+<li><strong>The Free plan, to learn the room.</strong> Zero credits and selected models. The file does not name which models, so check your own account. Use it to learn the interface and to practice stage one of the workflow above, writing shots, which costs nothing anywhere.</li>
+<li><strong>The free generations inside a paid plan, for stills.</strong> Every paid plan lists image models that run unlimited on the website while the subscription is active. On Starter that is Seedream 5.0 Lite and Flux.2 Pro at 1K, plus 300 free Soul V2 and Cinema generations. That maps to stage two: lock the look in stills without touching your credits, then spend credits only on motion.</li>
+</ol>
+
+<p>The catch is one line, and it got longer since October: unlimited access and free generations are "not available in MCP/CLI, Canvas, or Supercomputer". They work only on higgsfield.ai in the browser. If you drive Higgsfield from Claude, every generation spends credits.</p>
+
+<pre><code>BEFORE YOU SPEND A CREDIT
+1. Shot written like a crew brief (subject, light, lens, move)
+2. Still locked on a free or unlimited image model, in the browser
+3. Motion model chosen per shot, cheapest one that can do it
+4. Test take at the lowest resolution the model offers
+5. Final take only for the shot that is going into the cut
+</code></pre>
+
+<p><em>What the team plan screen showed on October 28, 2026</em>, from the <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">pricing page</a> as it appeared to a signed in account. What you see may differ. The Team and Scale plans it showed are paid, priced per seat and billed in credits. Team is listed at $65 per seat per month on annual billing, with a two-seat minimum, and Scale at $150 per seat per month on annual billing, with 12,500 credits a month shared across five seats. Commercial use is listed as included on those plans. The December file confirms those two prices and does not state what the Free plan allows commercially, so read the terms before you deliver free-tier output to a client.</p>
 
 <p>Three things on that page matter more than the headline price:</p>
 
 <ul>
 <li><strong>Credits are per model, and the spread is huge.</strong> Five seconds of Kling 3.0 at 720p is listed around 6 credits. The same five seconds of Seedance 2.0 at 1080p is around 60. Picking the model per shot, the way I describe above, is also how you keep a budget alive.</li>
-<li><strong>The unlimited offers are browser-only.</strong> The page says it in small print: unlimited models and free generations on plans work only on higgsfield.ai, not through the MCP or CLI. If, like me, you drive Higgsfield from Claude through the MCP, every generation there spends credits. Plan the expensive takes accordingly.</li>
+<li><strong>The unlimited offers are browser-only.</strong> The page says it in small print: unlimited models and free generations on plans work only on higgsfield.ai, not through the MCP or CLI (the December file adds Canvas and Supercomputer to that list). If, like me, you drive Higgsfield from Claude through the MCP, every generation there spends credits. Plan the expensive takes accordingly.</li>
 <li><strong>Promotions rotate.</strong> In late October the page was running time-limited unlimited Seedance 2.5 and Seedance 2.0 windows on the team plans. Those windows end. Do not build a production schedule on a promo.</li>
 </ul>
 
@@ -72,10 +93,10 @@ readTime: "7 min read"
 <h2>A starting checklist</h2>
 
 <ul>
-<li>Write three real shots from a project you actually care about before you open the tool. Brief them like a crew: subject, light, lens, movement.</li>
+<li>Write three real shots from a project you care about before you open the tool. Brief them like a crew: subject, light, lens, movement.</li>
 <li>Generate stills until one frame is undeniable. Only then animate it.</li>
 <li>Run the same shot through two different motion models and study what each gets wrong. That comparison teaches you more than any tutorial, including this one.</li>
 <li>Keep every prompt and every rejected take. The paper trail of your decisions is becoming part of the work itself.</li>
 </ul>
 
-<p>This piece opens the new Workflows section of this site, where I am documenting the pipelines I actually run, tool by tool, decision by decision. The machines will keep getting faster. The taste that aims them is still built the old way: one deliberate choice at a time.</p>
+<p>This piece opens the new Workflows section of this site, where I am documenting the pipelines I run, tool by tool, decision by decision. The machines will keep getting faster. The taste that aims them is still built the old way: one deliberate choice at a time.</p>
