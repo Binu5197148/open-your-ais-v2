@@ -1785,3 +1785,56 @@ https://openyourais.com/blog/elevenlabs-voice-ai-video-production-workflow/
 ```
 
 Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.658 impressões (eram 6.648 em 30/11), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.051 (iguais). Cursor 182 (era 178). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+## 02/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Continua o "seja honesto" do post de 8.580. Imagem sugerida: print de um Short com o rótulo de IA em cima da imagem.
+
+```
+Tem gente escondendo que o vídeo é de IA pra não perder monetização no YouTube.
+
+Não adianta mais.
+
+Desde maio o YouTube coloca o rótulo sozinho. Você não marca, o sistema detecta IA realista, e a etiqueta vai do mesmo jeito. Em vídeo longo fica embaixo do player. Em Short fica em cima da imagem.
+
+E a parte que quase ninguém leu: o rótulo não tira dinheiro. Está escrito na página de ajuda deles. Marcar que é IA não reduz alcance nem monetização.
+
+O que tira é outra coisa.
+Vídeo de molde, um igual ao outro.
+Choque só pra ganhar view.
+Avatar de IA fingindo ser médico, advogado ou consultor financeiro.
+
+Nenhuma das três é "usou IA".
+As três são "não tem ninguém ali".
+
+E quem insiste em não marcar pode perder o programa de parceiros. Por esconder. Não por usar.
+
+Eu publico vídeo feito com IA. A voz é a minha, clonada. O roteiro é meu.
+
+O YouTube não está perguntando qual ferramenta você usou.
+Está perguntando quem fez.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+"Is Higgsfield free?" finally has an official answer. The pricing file lists a Free plan: 0 credits a month, selected models only.
+
+So you can open it for free. You cannot plan a job on it.
+
+What the paid plans hide in one line: unlimited and free generations work only on the website. Not in the MCP, the CLI, Canvas or Supercomputer. If you drive Higgsfield from Claude, every generation spends credits.
+
+How to spend nothing until it matters:
+1. Write the shot like a crew brief before opening the tool.
+2. Lock the still on an unlimited image model, in the browser.
+3. Pick the cheapest motion model that can do the shot.
+4. Test at the lowest resolution.
+5. Pay full price only for the take going into the cut.
+
+Starter is $19 a month with 270 credits. Credits do not roll over.
+
+The full four-stage workflow and the checklist:
+https://openyourais.com/blog/higgsfield-ai-tutorial-how-a-director-uses-it-on-real-jobs/
+```
+
+Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.663 impressões (eram 6.658 ontem), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 (igual) e parte 2 1.052 (era 1.051). Cursor 184 (era 182). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X.
