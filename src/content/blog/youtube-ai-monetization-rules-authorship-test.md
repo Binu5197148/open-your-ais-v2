@@ -1,9 +1,9 @@
 ---
 id: "art-145"
-title: "Is Your AI Content Demonetized? The 3 Rules"
-description: "YouTube pays for AI video, but not for templates, shock bait or fake expert personas. The three rules in plain words, plus a checklist to run before upload."
+title: "3 AI Content Types That Get Demonetized"
+description: "YouTube pays for AI video, but not for templates, shock bait or fake expert personas. The three rules, the automatic AI label, and a checklist before upload."
 pubDate: "2026-07-23"
-updatedDate: "2026-10-28"
+updatedDate: "2026-12-02"
 category: "AI"
 tags:
   - "YouTube"
@@ -17,11 +17,11 @@ author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
 
-<p><em>Updated October 28, 2026. Rechecked against YouTube's official <a href="https://support.google.com/youtube/answer/1311392" target="_blank" rel="noopener">channel monetization policies</a> page. The three categories described below are still the current rules: generic or repetitive content, unsatisfying or off-putting content, and AI personas on sensitive topics. No newer monetization rule for AI has been published since. The page now also names one case worth knowing: videos that "stitch together unrelated or inconsistent AI clips" with no narrative arc. A checklist built on the current wording sits near the end.</em></p>
+<p><em>Updated December 2, 2026. Rechecked today against YouTube's official <a href="https://support.google.com/youtube/answer/1311392" target="_blank" rel="noopener">channel monetization policies</a> page. The three categories described below are still the current rules: generic or repetitive content, unsatisfying or off-putting content, and AI personas on sensitive topics. The newest dated note on that page is still the July 15, 2025 rename to "inauthentic content", and I found no newer AI monetization rule. What this piece was missing is the other half of the picture: since May 2026 YouTube applies the AI label on its own when its systems detect realistic AI. Two new sections below cover the label and AI voices, the two things people ask most.</em></p>
 
 <h2>What did YouTube change about AI monetization?</h2>
 
-<p>On July 16, 2026, Matt Halprin, YouTube's head of trust and safety, posted a video explaining what the platform's inauthentic content policy actually covers. TechCrunch and other outlets picked it apart over the following days. The clarification names three categories of content that cannot earn money in the YouTube Partner Program: generic or repetitive videos built from templates with minimal variation, content designed to be off-putting or emotionally manipulative, and AI personas presenting themselves as experts on health, finance, legal, or political topics.</p>
+<p>On July 16, 2026, Matt Halprin, YouTube's head of trust and safety, posted a video explaining what the platform's inauthentic content policy covers. TechCrunch and other outlets picked it apart over the following days. The clarification names three categories of content that cannot earn money in the YouTube Partner Program: generic or repetitive videos built from templates with minimal variation, content designed to be off-putting or emotionally manipulative, and AI personas presenting themselves as experts on health, finance, legal, or political topics.</p>
 
 <p>Two details matter before anyone panics. First, this is a clarification, not a new rule. The underlying policy already existed; YouTube is spelling out where the line sits. Second, the penalty structure is specific. A channel with too much content in these buckets loses monetization. A channel dedicated to the off-putting category can be removed from the partner program entirely, and that applies whether the videos were made with AI or by hand.</p>
 
@@ -39,7 +39,7 @@ readTime: "6 min read"
 
 <p>Yes, and this is the part most of the coverage buries. Halprin said directly that the same technology "enables great stuff" alongside the content farming YouTube wants out of the partner program. Nothing in the clarification demonetizes a video because a model generated the frames. What gets demonetized is a pattern: sameness, absence of decisions, synthetic authority.</p>
 
-<p>Reading the three categories as a working creator, here is what they actually test:</p>
+<p>Reading the three categories as a working creator, here is what they test:</p>
 
 <ul>
   <li>The generic and repetitive bucket is a sameness test. If your last thirty videos are interchangeable, if a viewer cannot tell one from another without reading the title, the policy sees a template running unattended, no matter how good the renders look.</li>
@@ -53,7 +53,7 @@ readTime: "6 min read"
 
 <p>The framing everywhere this week is YouTube versus AI slop. I think that framing misses the actual event. Look at the three categories again. One of them, the off-putting bucket, has nothing to do with AI at all. Another, the repetitive bucket, has punished lazy human-made compilations for years. Only the expert-persona rule is AI-specific, and even that one targets the impersonation of authority, not the synthesis of pixels.</p>
 
-<p>YouTube did not draw a line between human and machine. It drew a line between authored and authorless. Not because regulators demanded a position on AI. Because advertisers, and the audience before them, stopped paying attention to content that comes from no one, and the platform's revenue depends on attention that advertisers trust. Christopher Nolan described young viewers rejecting AI slop on sight, and <a href="/blog/ai-slop-author-problem-nolan-gen-z-director-take/">I argued last week that they are actually rejecting the missing author, not the machine</a>. Nolan said that on July 10. Six days later, YouTube wrote that same distinction into its payment rules. The audience ruled first. The platform is codifying the verdict.</p>
+<p>YouTube did not draw a line between human and machine. It drew a line between authored and authorless. Not because regulators demanded a position on AI. Because advertisers, and the audience before them, stopped paying attention to content that comes from no one, and the platform's revenue depends on attention that advertisers trust. Christopher Nolan described young viewers rejecting AI slop on sight, and <a href="/blog/ai-slop-author-problem-nolan-gen-z-director-take/">I argued last week that they are rejecting the missing author, not the machine</a>. Nolan said that on July 10. Six days later, YouTube wrote that same distinction into its payment rules. The audience ruled first. The platform is codifying the verdict.</p>
 
 <h2>Can you monetize AI videos on YouTube? A checklist before upload</h2>
 
@@ -71,6 +71,27 @@ readTime: "6 min read"
 
 <p>The question people search most in this corner, whether AI stickman videos can be monetized, is answered by item one. The format is not the problem. Forty identical stickman stories with swapped names are.</p>
 
+<h2>Should you use the AI label on YouTube or not?</h2>
+
+<p>Use it. The idea that skipping the label protects a channel stopped making sense in May 2026. In a <a href="https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/" target="_blank" rel="noopener">post dated May 27, 2026</a>, YouTube said it was rolling out internal signals to identify AI content, and that when a creator does not say either way and its systems detect significant photorealistic AI, the label goes on automatically. <a href="https://9to5google.com/2026/05/27/youtube-updating-ai-content-labels/" target="_blank" rel="noopener">9to5Google</a> reported the same change that day. The <a href="https://support.google.com/youtube/answer/14328491" target="_blank" rel="noopener">disclosure help page</a> now lists three triggers: content made with YouTube's own generative tools, content carrying C2PA metadata, and content its systems detect as AI generated or altered.</p>
+
+<p>What that means in practice, all from YouTube's own pages:</p>
+
+<ul>
+<li><strong>The label does not cost you money.</strong> Both the blog post and the help page say a disclosure label alone does not change how a video is recommended or whether it can earn.</li>
+<li><strong>Not labeling can.</strong> Creators who consistently choose not to disclose may get the label applied by hand, content removed, or a suspension from the Partner Program.</li>
+<li><strong>The label now sits where people see it.</strong> Below the player on long videos, as an overlay on Shorts, for photorealistic or meaningfully altered content.</li>
+<li><strong>A wrong automatic label can be changed</strong> in YouTube Studio in most cases. It stays permanent when the video was made with YouTube's own tools such as Veo or Dream Screen, or when C2PA metadata says it was fully generated.</li>
+</ul>
+
+<p>The label and the monetization review are two separate systems. The label says how the video was made. The review asks whether anyone authored it. A labeled video with a real point of view gets paid. An unlabeled template does not, and now it gets labeled anyway.</p>
+
+<h2>Can you monetize a YouTube channel with an AI voice?</h2>
+
+<p>Nothing in the monetization policy names AI voices as a reason to lose payment. The examples it does name are about what the voice is saying: image slideshows or scrolling text "with minimal or no narrative, commentary, or educational value", and, under reused content, channels that only read out material they did not create, like text from websites or news feeds. A synthetic voice reading someone else's article fails on both counts. The same voice reading a script you wrote, with a point of view, is not what those examples describe.</p>
+
+<p>On disclosure, YouTube's help page lists "cloning one's own voice to create voice overs or dubs" among the uses that do not need the AI label. Cloning another real person's voice is a different matter, and making a real person appear to say something they did not is the kind of realistic altered content the label exists for. That is the line I work on: my own voice, cloned and approved by me, on a script I wrote.</p>
+
 <h2>The check follows the author now</h2>
 
 <p>I have spent my career in rooms where the difference between work that gets paid and work that does not came down to whether somebody stood behind it. A director answers for the cut. An editor answers for the rhythm. That accountability was always the product; the footage was just the delivery mechanism.</p>
@@ -80,5 +101,5 @@ readTime: "6 min read"
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
 <p>Published Jul 23, 2026. Policy details verified against TechCrunch (Jul 20, 2026), Android Headlines, and YouTube's own creator communications from Matt Halprin, head of trust and safety.</p>
-<p>Rechecked October 28, 2026 against YouTube Help, <a href="https://support.google.com/youtube/answer/1311392" target="_blank" rel="noopener">YouTube channel monetization policies</a> (generic or repetitive content, unsatisfying or off-putting content, AI personas on sensitive topics) and <a href="https://support.google.com/youtube/answer/14328491" target="_blank" rel="noopener">disclosing altered or synthetic content</a>. No newer AI monetization rule found on YouTube's own pages.</p>
+<p>Rechecked December 2, 2026 against YouTube Help, <a href="https://support.google.com/youtube/answer/1311392" target="_blank" rel="noopener">YouTube channel monetization policies</a> (generic or repetitive content, unsatisfying or off-putting content, AI personas on sensitive topics) and <a href="https://support.google.com/youtube/answer/14328491" target="_blank" rel="noopener">disclosing use of GenAI content</a>. No newer AI monetization rule found on YouTube's own pages. Automatic AI labels: <a href="https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/" target="_blank" rel="noopener">YouTube Blog, May 27, 2026</a> and <a href="https://9to5google.com/2026/05/27/youtube-updating-ai-content-labels/" target="_blank" rel="noopener">9to5Google</a>.</p>
 </section>
