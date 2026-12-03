@@ -1,9 +1,10 @@
 ---
 id: "art-201"
-title: "Higgsfield MCP Costs and Rules You Must Know"
-description: "Higgsfield MCP puts Seedance, Kling and Nano Banana inside Claude. How to connect it, what a clip costs in credits, and seven rules to paste before you spend."
+title: "The Hidden Costs of Higgsfield MCP on Claude"
+description: "How to connect Higgsfield to Claude, what one Seedance clip costs on each plan, why Unlimited stops at the connector, and seven rules to paste first."
 pubDate: "2026-11-22"
-toolVersion: "2026-11"
+updatedDate: "2026-12-03"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Higgsfield"
@@ -16,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1600354026342-a96603baf9df?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Updated December 3, 2026. Higgsfield's <a href="https://higgsfield.ai/pricing.md" target="_blank" rel="noopener">pricing file</a>, dated today, still says Unlimited and free generations do not work in MCP or the CLI, and the changelog shows no change to the connector since this piece went up. Two things are new. The <a href="https://higgsfield.ai/mcp" target="_blank" rel="noopener">MCP page</a> now offers the same connection for ChatGPT and ships ready prompts for GPU cloud computers, Genjutsu and Short Drama, each one asking Claude to show the plan and price before generating. And the dollar value of a credit depends on how you pay, so a new table below shows what the same clip costs on each plan.</em></p>
 
 <p>Higgsfield MCP is the connector that lets Claude generate video, images and audio on your Higgsfield account from inside a chat. On November 18, 2026, Higgsfield published its own guide to it, and one line in that guide deserves more attention than the setup steps: there is no built-in spending limit.</p>
 
@@ -68,6 +71,21 @@ npx skills add higgsfield-ai/skills</code></pre>
 </tbody>
 </table>
 
+<h3>What the same clip costs on your plan</h3>
+
+<p>The guide's dollar column uses 49 dollars per 1,000 credits. That is close to the Plus plan on monthly billing, and it is not what everyone pays. Dividing each plan's price by its credits, from the pricing file read on December 3, 2026, gives this for the same 10-second Seedance 2.5 clip:</p>
+
+<table>
+<thead><tr><th>Plan and billing</th><th>Per 1,000 credits</th><th>720p (70)</th><th>1080p (160)</th><th>4K (280)</th></tr></thead>
+<tbody>
+<tr><td>Starter, $19 for 270</td><td>$70.37</td><td>$4.93</td><td>$11.26</td><td>$19.70</td></tr>
+<tr><td>Plus monthly, $59 for 1,200</td><td>$49.17</td><td>$3.44</td><td>$7.87</td><td>$13.77</td></tr>
+<tr><td>Plus annual, $30 a month for 1,200</td><td>$25.00</td><td>$1.75</td><td>$4.00</td><td>$7.00</td></tr>
+</tbody>
+</table>
+
+<p>This is my arithmetic on Higgsfield's published prices, not a price Higgsfield quotes per clip. It assumes you use every credit in the month, because credits do not roll over. A Starter account that burns its 270 credits on 1080p gets one clip and change.</p>
+
 <p>Three rules from the guide matter more than the table:</p>
 
 <ul>
@@ -79,6 +97,20 @@ npx skills add higgsfield-ai/skills</code></pre>
 <p>There is also a 3-day free trial for eligible new users. It needs a card, and it renews into a paid plan unless you tell Claude "cancel auto-renewal". Read the renewal date on the offer screen before accepting.</p>
 
 <p>The 720p row is the one I work from. I draft and usually deliver from 720p and upscale after, because 1080p costs more than double for the same ten seconds. I wrote that math out in <a href="/blog/seedance-2-5-1080p-what-the-resolution-upgrade-costs/">what the 1080p upgrade costs</a>.</p>
+
+<h2>How do you use Higgsfield MCP once it is connected?</h2>
+
+<p>The connection is two minutes. The habit is what costs or saves money. The order I would follow, using only what Higgsfield documents:</p>
+
+<ol>
+<li>Ask for the balance first. It proves the connector is on and tells you what you can afford today.</li>
+<li>Paste the seven rules below into the chat before any request.</li>
+<li>Upload or point to your references: the character sheet, the location, the product, the approved still. Claude can also browse your Higgsfield history and reuse an earlier image.</li>
+<li>Describe one shot, not a sequence. Ask for the plan and the cost.</li>
+<li>Say go for one 720p generation. Judge it. Only then ask for the next shot or a higher resolution.</li>
+</ol>
+
+<p>Higgsfield's own ready prompts on the MCP page end the same way, with an instruction to show the plan and its price for approval before generating. The company is telling you how to use its product safely. Take the hint.</p>
 
 <h2>The line in the guide I would not skip</h2>
 
@@ -130,6 +162,7 @@ npx skills add higgsfield-ai/skills</code></pre>
 <h2>Sources</h2>
 <ul>
 <li>Higgsfield, "How to Generate AI Videos in Claude With the Higgsfield MCP Connector (2026)," November 18, 2026, prices checked by Higgsfield on November 19: <a href="https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP">higgsfield.ai</a></li>
+<li>Higgsfield pricing file, read December 3, 2026: <a href="https://higgsfield.ai/pricing.md">higgsfield.ai/pricing.md</a></li>
 <li>Higgsfield MCP product page, with the connect button: <a href="https://higgsfield.ai/mcp">higgsfield.ai/mcp</a></li>
 <li>Higgsfield, "Higgsfield MCP Moves to CIMD: What Developers Need to Know": <a href="https://higgsfield.ai/blog/higgsfield-mcp-moves-to-cimd">higgsfield.ai</a></li>
 <li>Higgsfield skills repository on GitHub, MIT licensed: <a href="https://github.com/higgsfield-ai/skills">github.com/higgsfield-ai/skills</a></li>
