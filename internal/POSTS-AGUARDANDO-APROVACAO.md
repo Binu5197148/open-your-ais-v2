@@ -1838,3 +1838,62 @@ https://openyourais.com/blog/higgsfield-ai-tutorial-how-a-director-uses-it-on-re
 ```
 
 Feed (lido no Chrome hoje, logado): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.663 impressões (eram 6.658 ontem), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 (igual) e parte 2 1.052 (era 1.051). Cursor 184 (era 182). Os de lnkd.in continuam entre 69 e 314. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X.
+
+## 03/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Continua a tese "a IA é vazia sem o humano". Imagem sugerida: um frame de IA com rosto deformado ou multidão borrada, em P&B.
+
+```
+O estúdio de IA do Aronofsky levantou 11 milhões de dólares.
+
+Contratou roteirista. Contratou ator do sindicato. Contratou compositor, montador, colorista.
+
+E parte da crítica chamou a série de slop do mesmo jeito.
+
+Porque slop não é falta de dinheiro.
+É falta de decisão.
+
+Rosto que muda de um plano pro outro.
+Câmera que flutua porque o modelo flutua.
+Multidão que se mexe feito tempo ruim.
+Plano que termina quando o clipe acabou, não quando a ideia acabou.
+
+Cada uma dessas coisas é o padrão da máquina entrando no master porque ninguém disse não.
+
+Dinheiro contrata alguém pra dizer não.
+Não faz a pessoa dizer.
+
+Eu uso Seedance e Kling todo dia. A ferramenta é ótima. Ela só não sabe o que você quer. Se você não decide, ela decide por você. E decide pela média.
+
+Pega o seu último vídeo de IA. Plano por plano, marca quem decidiu: você ou o padrão.
+
+Esse número diz mais do que o orçamento.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+Higgsfield's guide says a 10-second Seedance 2.5 clip through Claude costs about $3.43 at 720p.
+
+That number assumes $49 per 1,000 credits. Divide each plan by its credits and the same clip costs:
+
+Starter ($19 for 270): $4.93 at 720p, $11.26 at 1080p
+Plus monthly ($59 for 1,200): $3.44 / $7.87
+Plus annual ($30 a month): $1.75 / $4.00
+
+Two lines in their pricing file matter more than the table:
+Unlimited and free generations do not work in MCP or the CLI.
+There is no built-in spending cap.
+
+So the cap has to be yours. Before the first request, paste rules like:
+1. Show model, resolution, length and cost. Wait for my go.
+2. Do not split my prompt into more shots than I wrote.
+3. Attach every approved reference to every generation.
+4. One generation first. No batches until I approve it.
+5. After each result, show credits spent and balance.
+
+Setup, the full cost table and all seven rules:
+https://openyourais.com/blog/higgsfield-mcp-claude-setup-credits-director-rules/
+```
+
+Feed: NÃO LIDO hoje. O LinkedIn abriu um desafio de segurança ("Verifique seu aplicativo do LinkedIn") pedindo confirmação no celular dele; não confirmei nada. Última leitura válida é a de 02/12. Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X (177 posts futuros, todos de Balba Bossa, Haux, Lit to Watch e Nico's Town).
