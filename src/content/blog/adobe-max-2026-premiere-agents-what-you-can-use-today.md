@@ -1,9 +1,10 @@
 ---
 id: "art-198"
-title: "Adobe MAX 2026: What's Ready for Production?"
-description: "Adobe MAX 2026 promised agents in every app. One Premiere feature shipped, most are beta, and the Claude link waits for 2027. The status table and a checklist."
+title: "Adobe MAX 2026: A Director's Reality Check"
+description: "Premiere Pro AI after Adobe MAX 2026: what shipped in 27.0, what is still beta, how credits work, and how Claude connects to Premiere today. With a checklist."
 pubDate: "2026-11-13"
-toolVersion: "2026-11"
+updatedDate: "2026-12-03"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Adobe MAX"
@@ -16,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1578254090783-31fa81462b73?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Updated December 3, 2026. No Premiere version newer than 27.0 appears in the sources I could open today. Adobe's own <a href="https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-27-0-1655028" target="_blank" rel="noopener">Premiere 27.0 announcement post</a> answers two open questions from the original piece: the Generative Media Tool, Enhance Audio and Separate Crosstalk are listed as part of 27.0, and generation uses generative credits with the estimated cost shown before you generate. The status table and the "could not confirm" list are updated below, and a new section answers the most searched question about this release: how to connect Claude to Premiere Pro today.</em></p>
 
 <p>Adobe MAX 2026 opened in Miami Beach on November 10, and the word on every slide was agent. Adobe put its Creative Agent inside Premiere, After Effects, Illustrator, InDesign, Frame.io and Firefly, and previewed a way for outside agents such as Claude to operate the desktop apps directly. Premiere 27.0 came out the same day.</p>
 
@@ -44,9 +47,9 @@ readTime: "7 min read"
 <tbody>
 <tr><td>Color Mode</td><td>Premiere 27.0</td><td>Generally available</td></tr>
 <tr><td>Generative Remove</td><td>Premiere</td><td>Beta</td></tr>
-<tr><td>Generative Media Tool (video, music, soundscape, SFX)</td><td>Premiere</td><td>Announced with 27.0. No status given in the reports I read</td></tr>
-<tr><td>Enhance Audio, Separate Crosstalk</td><td>Premiere</td><td>Announced. No status given in the reports I read</td></tr>
-<tr><td>AI Assistant (Creative Agent)</td><td>Premiere, After Effects, Frame.io, Illustrator, InDesign</td><td>Beta</td></tr>
+<tr><td>Generative Media Tool (video, images, music, soundscape, SFX)</td><td>Premiere</td><td>Listed in Adobe's 27.0 announcement, no beta label. Uses generative credits (added December 3)</td></tr>
+<tr><td>Enhance Audio, Separate Crosstalk</td><td>Premiere</td><td>Listed in Adobe's 27.0 announcement, no beta label (added December 3)</td></tr>
+<tr><td>AI Assistant (Creative Agent)</td><td>Premiere, After Effects, Frame.io, Illustrator, InDesign</td><td>Beta in the trade reports. Adobe's 27.0 post lists the Premiere panel without a beta label</td></tr>
 <tr><td>Creative Agent</td><td>Premiere mobile</td><td>Private beta</td></tr>
 <tr><td>Local integrations for outside agents</td><td>Photoshop, Illustrator, Premiere, After Effects</td><td>Preview. Private beta planned for early 2027</td></tr>
 </tbody>
@@ -92,11 +95,27 @@ readTime: "7 min read"
 
 <p>Step 3 matters more than it looks. A beta that changes how a project file is organised is not something to discover on a job with a delivery date.</p>
 
+<h2>How do you connect Claude to Premiere Pro today?</h2>
+
+<p>This is the question people type most about this release, and the honest answer has two halves.</p>
+
+<p><strong>What exists today.</strong> Adobe launched a connector for Claude on April 28, 2026, announced on <a href="https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector" target="_blank" rel="noopener">Adobe's blog</a> as "Adobe for creativity" and documented on the <a href="https://helpx.adobe.com/firefly/web/app-integrations/adobe-connectors/adobe-connector-overview.html" target="_blank" rel="noopener">Adobe connector overview</a> page. You add it from Claude's connectors and sign in with your Adobe account. On the video side it handles jobs that live outside your edit: resizing clips for short-form platforms, quick cuts such as a highlight reel, and combining clips into one sequence. It works from the chat. It does not open your Premiere project, touch your timeline, grade or mix.</p>
+
+<p><strong>What does not exist yet.</strong> Claude working inside the desktop app, on your local project, with bins and sequences left editable. That is the preview from MAX, with a private beta planned for early 2027. Adobe's 27.0 announcement post does not mention third-party agents at all.</p>
+
+<p>So the setup that works this month is a split. Claude plans: the script breakdown, the shot list, the string-out order written as a list. The connector does the outside chores: versions, resizes, a rough highlight cut for the client. You cut in Premiere. Any tutorial promising Claude inside your timeline today is describing either the connector or a third-party script, and it is worth checking which before you install anything.</p>
+
+<pre><code>CLAUDE + PREMIERE, DECEMBER 2026
+Claude, in the chat:   script breakdown, shot list, string-out order as a list
+Adobe connector:       resize for 9:16 and 1:1, quick highlight cut, combine clips
+You, in Premiere 27.0: the timeline, the grade, the mix, the decision
+Not available yet:     Claude inside the Premiere project (private beta, early 2027)</code></pre>
+
 <h2>What I could not confirm</h2>
 
 <ul>
-  <li>Credit cost for the Generative Media Tool, per model or per second. None of the three reports gives one.</li>
-  <li>Whether the audio separation tools are in the release build or only in the beta. The reports describe them without a status.</li>
+  <li>A fixed credit price for the Generative Media Tool. Adobe's 27.0 post says usage varies by feature, model, duration and settings, and that Premiere shows the estimated cost before each generation. There is no price list to quote, so check the estimate on screen before you generate. (Updated December 3.)</li>
+  <li>Whether Generative Remove has left beta. Adobe's 27.0 announcement does not mention it.</li>
   <li>Which agents besides Claude will be supported by the local integrations. Only Claude is named as shown on stage.</li>
 </ul>
 
@@ -106,6 +125,8 @@ readTime: "7 min read"
 
 <ul>
   <li><a href="https://helpx.adobe.com/premiere-pro/using/whats-new.html" target="_blank" rel="noopener">Adobe: what's new in Premiere</a>, the official feature summary per version</li>
+  <li><a href="https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-27-0-1655028" target="_blank" rel="noopener">Adobe Community: Welcome to Adobe Premiere 27.0 (November 10, 2026)</a>, Adobe's own feature list for the release</li>
+  <li><a href="https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector" target="_blank" rel="noopener">Adobe blog: the Adobe connector for Claude (April 28, 2026)</a></li>
   <li><a href="https://www.adobe.com/max.html" target="_blank" rel="noopener">Adobe MAX</a>, sessions and keynote replays</li>
   <li><a href="https://www.creativeboom.com/news/adobe-max-2026-all-the-big-announcements/" target="_blank" rel="noopener">Creative Boom: Adobe opens Creative Cloud to third-party AI agents (November 10, 2026)</a></li>
   <li><a href="https://digitalproduction.com/2026/11/10/adobe-max-2026-ai-video-audio-premiere-creative-agent/" target="_blank" rel="noopener">DIGITAL PRODUCTION: AI video and audio are most useful before the final cut (November 10, 2026)</a></li>
