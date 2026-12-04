@@ -1,10 +1,10 @@
 ---
 id: "art-088"
-title: "Are Your Suno AI Songs Safe From Lawsuits?"
-description: "Suno copyright in November 2026: who can make money with Suno songs, what the Sony and Universal suits mean for your tracks, and the record to keep per song."
+title: "Suno AI Terms: What You Need To Know Now"
+description: "Suno copyright in December 2026: what the terms let you sell, how to make music without copyright issues, how to fix a claim, and where the lawsuits stand."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-19"
-toolVersion: "2026-11"
+updatedDate: "2026-12-04"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Suno"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1766036388323-6f0394b476cd?ixid=M3
 author: "Ulisses Balbino"
 readTime: "9 min read"
 ---
+
+<p><em>Updated December 4, 2026. Suno's Terms of Service page still shows the August 10 revision, effective September 3, read today. No ruling on Suno's request to pause the second lawsuit has been reported in the coverage I could open. A new section answers a question people type more every month, how to make music on Suno without copyright issues, using the wording of the terms themselves.</em></p>
 
 <p><em>Updated November 19, 2026. Still no new Suno terms since September 3. What moved is the court calendar: Suno asked to pause the second label lawsuit, the labels pushed back, and they told the court the first case could run into 2028. A new section below answers the money question, the one people search most after "how to use Suno", and says what the lawsuits mean for a track you sell this year.</em></p>
 
@@ -73,6 +75,18 @@ readTime: "9 min read"
 </ol>
 <p>Read the source documents yourself before a delivery: <a href="https://suno.com/terms-of-service" target="_blank" rel="noopener">Suno Terms of Service</a>, <a href="https://help.suno.com/en/articles/2416769" target="_blank" rel="noopener">Suno's help page on ownership</a> and <a href="https://suno.com/blog/suno-updates-tos" target="_blank" rel="noopener">Suno's post on the September downloads policy</a>.</p>
 
+<h2>How do you make music on Suno without copyright issues?</h2>
+<p>You cannot make the risk zero, because Suno itself does not promise that copyright exists in what it generates. What you can do is stay inside the lines the <a href="https://suno.com/terms-of-service" target="_blank" rel="noopener">terms</a> draw, and most of the trouble people search for comes from crossing one of them.</p>
+<ol>
+<li><strong>Put in only what is yours.</strong> The terms forbid submitting anything, or directing the service to generate anything, that infringes someone's intellectual property or that you have no right to upload. That covers pasted lyrics from a known song and uploaded audio you do not own.</li>
+<li><strong>Do not make it look like someone else's work.</strong> The terms forbid using output in a way that suggests it was created by, or associated with, a person who did not create it. A track labelled or promoted as if it came from a named artist breaks that rule before any court gets involved.</li>
+<li><strong>Write the lyrics yourself.</strong> It is the one part of the song Suno's help center says is yours as writing.</li>
+<li><strong>Generate and download on a paid plan.</strong> Under the terms, free tier output is for personal, non-commercial use.</li>
+<li><strong>Disclose it.</strong> To the distributor at upload and to the client in writing.</li>
+<li><strong>Keep the record.</strong> The per track form further down this page is what you hand over when someone asks where the song came from.</li>
+</ol>
+<p>The searches that sit next to this one, how to remove or bypass Suno's copyright check, have no honest answer here. A filter you got around is a claim you have postponed.</p>
+
 <h2>Why Did My Suno Song Get a Copyright Claim, and How Do I Fix It?</h2>
 <p>Two different things get called a "copyright claim" around Suno, and they need different fixes. Suno does not publish a help page for either one as of October 27, 2026, so what follows is built from the documents that do exist: <a href="https://support.google.com/youtube/answer/7002106" target="_blank" rel="noopener">YouTube's page on copyright claims</a> and Suno's own <a href="https://help.suno.com/en/articles/2746945" target="_blank" rel="noopener">copyright</a> and ownership articles.</p>
 <p><strong>A claim on YouTube, after you publish.</strong> This is usually Content ID, YouTube's automatic matcher, finding your track inside someone else's registered audio, or someone else's track inside yours. It is not a strike. It can redirect your ad revenue or block the video in some territories, depending on what the claimant chose. Before you dispute it, check three things in order:</p>
@@ -86,14 +100,14 @@ readTime: "9 min read"
 
 <h2>Can you make money with Suno music?</h2>
 <p>Yes, on a paid plan, and only with a song you downloaded while that plan was active. That is the whole commercial right as the September 3 terms write it. A free account's trial downloads are not eligible for commercial use, so a track pulled from an editor's free login cannot earn anything, not on YouTube, not on streaming, not in a client delivery.</p>
-<p>Where the money actually comes from changes the risk:</p>
+<p>Where the money comes from changes the risk:</p>
 <ul>
   <li><strong>Your own videos and social content.</strong> The lowest risk use. You hold Suno's rights in the track and you are the only one who has to stand behind it. The open question is the platform's own rule on AI content, not Suno's, which I covered in <a href="/blog/youtube-ai-monetization-rules-authorship-test/">YouTube's AI monetization rules</a>.</li>
   <li><strong>Streaming through a distributor.</strong> Possible, with disclosure. Distributors are now being asked by the labels themselves how many Suno tracks pass through them. In the case against Suno, Universal and Sony demanded DistroKid's documents on uploads a third-party model flagged as likely AI generated and distributed via Suno, and the royalties paid on them. DistroKid handed the documents over and the labels dropped the motion on November 17 (<a href="https://www.digitalmusicnews.com/2026/11/17/umg-v-suno-subpoena/" target="_blank" rel="noopener">Digital Music News</a>). Expect those royalties to be watched.</li>
   <li><strong>Client work.</strong> Fine for pitch, social and internal pieces. For broadcast or a sync that asks for a clearance letter, nothing changed this month: no one can sign that letter for a Suno track yet.</li>
 </ul>
 <p><strong>Are your songs safe from the lawsuits?</strong> Both cases are aimed at Suno the company, over how its models were trained. Neither one names the people who made songs with it. The risk to you is indirect: a ruling against Suno would not delete your track, but it would make every client and every distributor ask harder questions about anything made with the old models. That is the risk the record below is for.</p>
-<p><strong>Where the lawsuits stand in November.</strong> In late October, Suno asked the court to freeze the second lawsuit, the one filed on September 18 over v6, until the first case decides fair use. Universal and Sony answered in mid-November that they oppose a full pause. They offered to pause only the recording-by-recording ownership fights over the 60,000-plus works, and to keep discovery running into v6, ongoing training, Suno's finances and its investor presentations (<a href="https://interspacemusic.com/blog/universal-music-and-sony-music-seek-partial-stay-in-suno-lawsuit/" target="_blank" rel="noopener">InterSpace</a>). In the same dispute the labels said the 2024 case "could realistically extend into 2028" (<a href="https://www.digitalmusicnews.com/2026/11/17/umg-v-suno-subpoena/" target="_blank" rel="noopener">Digital Music News</a>). No ruling on the pause had been reported as of today.</p>
+<p><strong>Where the lawsuits stand in November.</strong> In late October, Suno asked the court to freeze the second lawsuit, the one filed on September 18 over v6, until the first case decides fair use. Universal and Sony answered in mid-November that they oppose a full pause. They offered to pause only the recording-by-recording ownership fights over the 60,000-plus works, and to keep discovery running into v6, ongoing training, Suno's finances and its investor presentations (<a href="https://interspacemusic.com/blog/universal-music-and-sony-music-seek-partial-stay-in-suno-lawsuit/" target="_blank" rel="noopener">InterSpace</a>). In the same dispute the labels said the 2024 case "could realistically extend into 2028" (<a href="https://www.digitalmusicnews.com/2026/11/17/umg-v-suno-subpoena/" target="_blank" rel="noopener">Digital Music News</a>). No ruling on the pause had been reported as of today. Checked again on December 4: still none in the coverage I could open.</p>
 <p>Read that date as a planning number. If the first case may not end before 2028, a track you sell in 2026 will live its whole commercial life before any court says whether the model behind it was trained lawfully. That is not a reason to stop using Suno for the work it fits. It is a reason to keep the paper trail below with every track, because the paper is the only thing you control.</p>
 <p>The record I keep per track, copy it into the project folder:</p>
 <pre><code>Track:
