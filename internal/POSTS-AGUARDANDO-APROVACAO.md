@@ -1897,3 +1897,65 @@ https://openyourais.com/blog/higgsfield-mcp-claude-setup-credits-director-rules/
 ```
 
 Feed: NÃO LIDO hoje. O LinkedIn abriu um desafio de segurança ("Verifique seu aplicativo do LinkedIn") pedindo confirmação no celular dele; não confirmei nada. Última leitura válida é a de 02/12. Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X (177 posts futuros, todos de Balba Bossa, Haux, Lit to Watch e Nico's Town).
+
+
+## 04/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Mesma forma do post do Adobe MAX: ler o documento e dizer o que está escrito. Imagem sugerida: print da tabela de resoluções da documentação do Google com os dois "(upscaled)" marcados.
+
+```
+A manchete do Gemini Omni é sempre o 4K.
+
+Fui ler a documentação.
+
+Na lista de resoluções está escrito assim:
+360p.
+720p.
+1080p (upscaled).
+4K (upscaled).
+
+Entre parênteses. Na página do próprio Google.
+
+O modelo gera até 720p. Dali pra cima é ampliação, cobrada por segundo.
+
+Ampliação não inventa o que não foi gerado. Se o rosto saiu mole em 720p, em 4K é um rosto mole maior.
+
+Não é crítica ao Google. Ele escreveu a verdade na documentação. Quem tirou os parênteses foi quem fez a manchete.
+
+Eu uso o Omni. Uso pra câmera, que é o que ele faz melhor. E pra julgar câmera ninguém precisa de 4K. Um rascunho pequeno mostra.
+
+Resolução se compra no fim, uma vez, no plano que sobreviveu.
+O resto é pagar caro por rascunho.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+Google's own docs for Gemini Omni 1.2 Flash list four resolutions:
+
+360p
+720p (default)
+1080p (upscaled)
+4K (upscaled)
+
+The model stops making new pixels at 720p. Above that you rent an upscale by the second: about $0.07 at 720p, $0.21 at 4K.
+
+The part worth your time is editing. From the same docs:
+- Each follow-up prompt returns a new clip and keeps what you did not mention.
+- Short prompts work better than long ones.
+- Add "Keep everything else the same".
+- Your own footage: 15 seconds max, and not available in the EEA, Switzerland or the UK.
+- No voice editing.
+
+A routine that follows from it:
+1. Write what the shot has to do, in one sentence.
+2. Draft at 360p. Judge motion and framing only.
+3. Re-render the survivor at 720p.
+4. Fix it with one-line edits on the same clip.
+5. Decide who upscales, and look at it on a big screen before calling it 4K.
+
+Full price table and the editing limits:
+https://openyourais.com/blog/gemini-omni-flash-4k-upscale-price-math/
+```
+
+Feed (lido no Chrome hoje, logado, sem desafio de segurança): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.682 impressões (eram 6.663 em 02/12), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 (igual) e parte 2 1.052 (igual). Cursor 186 (era 184). Toninho 345. Os posts antigos da rotina com link seguem entre 93 e 112 nos que apareceram. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X (173 itens na janela, todos de Balba Bossa, Haux, Lit to Watch e Nico's Town).
