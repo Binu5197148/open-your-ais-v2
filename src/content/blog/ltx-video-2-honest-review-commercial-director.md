@@ -1,10 +1,10 @@
 ---
 id: "art-105"
-title: "LTX 2.5 vs LTX 2: What Changed?"
-description: "LTX Video 2 was the open weights video model of early 2026. What LTX 2.5 changed, how to download and run it locally, and where open video still breaks."
+title: "LTX 2.5: What You Need to Know"
+description: "LTX 2.5 is still the current open weights video model in December 2026. How to install it, use it for free, the official LoRAs, and where it still breaks."
 pubDate: "2026-03-28"
-updatedDate: "2026-11-11"
-toolVersion: "2026-11"
+updatedDate: "2026-12-04"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "LTX-Video"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1570459725314-e47a1bdb4764?ixid=M3
 author: "Ulisses Balbino"
 readTime: "10 min read"
 ---
+
+<p><em>Updated December 4, 2026. LTX 2.5 is still the newest base model on the Lightricks page on Hugging Face, read today. Two sections are new. One answers how to use the model without paying. The other lists the official add-on LoRAs Lightricks has published for 2.5 since September, which this page had not covered. No generation was run for this update.</em></p>
 
 <p><em>Updated November 11, 2026. This page was written in March about LTX Video 2 and now compares it with the current model, LTX 2.5. It is an analysis built from Lightricks' model cards, licence and release coverage, not a hands-on benchmark. The March version described a week of tests and a side by side with Kling 2.1 that are not documented anywhere, so those passages were rewritten as prompts and checks you can run yourself. The per clip prices, the 5 second ceiling and the access notes about Kling and Sora were the March picture and have been removed.</em></p>
 
@@ -51,6 +53,24 @@ readTime: "10 min read"
 </ol>
 <p>No machine for it? Lightricks keeps an API playground linked from the same model card, and the documentation is at <a href="https://docs.ltx.io" target="_blank" rel="noopener">docs.ltx.io</a>.</p>
 
+<h2>How do you use LTX 2.5 for free?</h2>
+<p>The weights cost nothing, and for most people reading this the licence costs nothing either. The model card states that commercial and production use is free under the LTX-2.x Community License for organizations under 10 million dollars in annual revenue. So "free" comes down to where the model runs:</p>
+<ul>
+<li><strong>Your own machine.</strong> Free after the hardware. For the Python route the card recommends Python 3.12 or newer, CUDA 12.7 or newer and PyTorch around 2.7. ComfyUI uses its own lighter int8 files.</li>
+<li><strong>A hosted notebook.</strong> The card links Google Colab and Kaggle notebooks. It does not say whether the free tier of either gives you enough GPU for a 22 billion parameter model, so check before you plan a day around it.</li>
+<li><strong>The API Playground.</strong> The card says you can try LTX 2.5 there without installing anything. It states no price and no free allowance on that page, so read the playground's own terms.</li>
+</ul>
+<p>One thing is not free even at zero dollars: the gate. You log in to Hugging Face and agree to share your username and email with Lightricks before the files unlock, and the notice on that page says the information may be used for marketing unless you opt out.</p>
+
+<h2>What has Lightricks added since LTX 2.5?</h2>
+<p>No new base model. On December 4, 2026 the <a href="https://huggingface.co/Lightricks" target="_blank" rel="noopener">Lightricks organization on Hugging Face</a> still tops out at LTX 2.5. What it has published since September is a shelf of official LoRAs trained on top of the 22B model, small add-on files that give the base model one extra skill each. Three of them, as their cards describe them:</p>
+<ul>
+<li><strong><a href="https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Ingredients" target="_blank" rel="noopener">Ingredients</a>.</strong> Conditions generation on a reference sheet, one composite image listing the characters, props and location of a scene, so the video keeps them consistent. It is the same idea I argue for in <a href="/blog/ai-character-consistency-prep-problem-not-model-problem/">the piece on character consistency</a>: the sheet comes first.</li>
+<li><strong><a href="https://huggingface.co/Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control" target="_blank" rel="noopener">Slow Motion Control</a>.</strong> Makes the speed of physical motion a setting, from real time to extreme slow motion, while the output frame rate stays the same.</li>
+<li><strong><a href="https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Colorization" target="_blank" rel="noopener">Colorization</a>.</strong> Restores color to grayscale or desaturated video while leaving identity, framing and geometry alone.</li>
+</ul>
+<p>The same page lists others by name: Deblur, Decompression, Restore, Refine Details, SDR to HDR, Layout to Render, Alpha Gen and Cinemagraph. I am giving you the names, not a verdict, because I have not run any of them. The files are gated the same way the main model is.</p>
+
 <h2>Three prompts to run before you trust it</h2>
 <p>A spec sheet tells you what a model can do. A brief tells you what it does to your work. These are three briefs of the kind a commercial director gets every month, written as prompts, with the thing to look at in each result.</p>
 <h3>Test 1: product reveal</h3>
@@ -77,5 +97,5 @@ readTime: "10 min read"
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Verified November 11, 2026. LTX 2.5 capabilities, checkpoint variants, frame and resolution rules, low memory options and licence terms: the official model card at huggingface.co/Lightricks/LTX-2.5. Current version: the Lightricks organization page on Hugging Face, which lists no model newer than LTX 2.5 on this date. Release date of August 11, 2026: DataNorth. Speed figure: VentureBeat. LTX-2 announcement in October 2025 and open weights in January 2026: Open Source For You. Sora API removal on September 24, 2026 and Veo 3 retirement on June 30, 2026: OpenAI's and Google's deprecation pages, covered in the linked articles. No generation was run for this article.</p>
+<p>Verified November 11, 2026. LTX 2.5 capabilities, checkpoint variants, frame and resolution rules, low memory options and licence terms: the official model card at huggingface.co/Lightricks/LTX-2.5. Current version: the Lightricks organization page on Hugging Face, which lists no model newer than LTX 2.5 on this date. Release date of August 11, 2026: DataNorth. Speed figure: VentureBeat. LTX-2 announcement in October 2025 and open weights in January 2026: Open Source For You. Sora API removal on September 24, 2026 and Veo 3 retirement on June 30, 2026: OpenAI's and Google's deprecation pages, covered in the linked articles. No generation was run for this article. Rechecked December 4, 2026: the Lightricks listing on Hugging Face, the LTX 2.5 model page (licence box, gate notice, notebook and playground links, recommended software versions) and the cards of the Ingredients, Slow Motion Control and Colorization LoRAs.</p>
 </section>
