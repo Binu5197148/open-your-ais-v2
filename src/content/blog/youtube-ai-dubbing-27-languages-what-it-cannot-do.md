@@ -1,10 +1,10 @@
 ---
 id: "art-181"
-title: "YouTube AI Dubbing: Why It's Often Wrong"
-description: "Google lists where YouTube auto dubbing goes wrong and says you cannot edit a dub. How to turn it on or off, review the transcript, and when to pay instead."
+title: "The Truth About YouTube's New Auto Dubbing"
+description: "YouTube auto dubbing cannot be edited and Google lists where it fails. How to turn it off, keep only the languages you want, and when to pay for a real dub."
 pubDate: "2026-09-07"
-updatedDate: "2026-11-21"
-toolVersion: "2026-11"
+updatedDate: "2026-12-05"
+toolVersion: "2026-12"
 category: "Workflow"
 tags:
   - "YouTube"
@@ -19,6 +19,8 @@ author: "Ulisses Balbino"
 readTime: "8 min read"
 featured: false
 ---
+
+<p><em>Updated December 5, 2026. Google's help page, re-read today, keeps the same language lists (30 originals, 20 targets for English) and still says "You cannot edit automatic dubs." What moved: the experimental tier now names a second feature next to lip sync, "On-screen text translation," switched on per channel under Settings, Channel, Dubbing and languages. The page also says auto dubbed videos are marked "auto-dubbed" in the description, and that an unpublished dub can be republished later. The new section below covers how to keep only the languages you want. No YouTube announcement newer than the September livestream pilot was found.</em></p>
 
 <p><em>Updated November 21, 2026. Google's help page, re-read today, still says "You cannot edit automatic dubs," and the language lists are the same as in October: 30 original languages, 20 targets for English videos. Two things are now spelled out that this piece did not cover. The page lists, in Google's own words, where dubs go wrong, and it documents a "Review" option that shows the dub's transcript in Studio. Both are in the new section below, together with how to turn auto dubbing on if your channel does not have it. No newer announcement was found than the livestream pilot from September.</em></p>
 
@@ -96,6 +98,31 @@ featured: false
 
 <p><strong>If you use the Studio app.</strong> Profile picture, Settings, Automatic dubbing, and tap Publish manually so nothing goes live without you. Google notes that previewing, publishing and deleting individual dubs is only available in Studio on a computer.</p>
 
+<h2>Can you choose which languages YouTube dubs into?</h2>
+
+<p>Not up front. There is no list where you tick Spanish and leave out Japanese. YouTube decides which languages a video gets from the table on its <a href="https://support.google.com/youtube/answer/15569972?hl=en&co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">help page</a>, and for a specific video the Languages page in Studio shows what it will make. What you control is which of those go live. The route, from Google's own steps, read on December 5, 2026:</p>
+
+<ol>
+<li><strong>Stop automatic publishing.</strong> YouTube Studio on a computer, Settings, Channel, Advanced settings, keep "Allow automatic dubbing" checked and check "Manually review dubs before publishing." Save. In the Studio app it is Settings, Automatic dubbing, Publish manually.</li>
+<li><strong>Upload as usual.</strong> Dubs are generated, but they wait for you.</li>
+<li><strong>Publish only the markets you want.</strong> Content, select the video, Languages, hover over each language and use the icon in the Audio column to Publish.</li>
+<li><strong>Leave the rest unpublished, not deleted.</strong> Google says an unpublished dub can be republished or deleted later. A deleted one cannot come back.</li>
+<li><strong>Read before you publish.</strong> The Review option in the same Audio row shows the dub's transcript. Check the brand name and the one line the client cares about.</li>
+</ol>
+
+<p>Two limits to plan around. Managing individual dubs is desktop only, and Google says it "may also generate dubs for previously published videos," so a back catalogue can pick up new languages after the fact. With manual review on, those wait for you too.</p>
+
+<p>The same page now lists two experimental features for select channels: lip sync, and "On-screen text translation," which translates text inside the picture into the dub's language. If your channel has access, the "Allow experimental features" box appears under Settings, Channel, Dubbing and languages. Google says these can take several days to preview and may change while in testing. I found no announcement with a date or a language list for the on-screen text feature, so treat it as a test, not a deliverable.</p>
+
+<p>A checklist you can paste into a delivery doc:</p>
+
+<pre><code>Channel setting:        Manually review dubs before publishing = ON
+Original language:      checked on upload (wrong source = mistranslated dubs)
+Markets to publish:     ____ / ____ / ____
+Transcript reviewed:    brand name / product name / key line
+Unwanted languages:     unpublished (not deleted)
+Voice is the product?   yes = paid dub with cloned voice, no = auto dub</code></pre>
+
 <h2>How to turn off auto dubbing on YouTube</h2>
 
 <p>This is the most searched question about the feature, and the answer depends on which side of the screen you are on. Steps below are from <a href="https://support.google.com/youtube/answer/15569972?hl=en&co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Google's help page</a>, read on October 26, 2026, and re-checked on November 21.</p>
@@ -138,6 +165,7 @@ featured: false
 <li>Update, October 4, 2026: the help page still states "You cannot edit automatic dubs." Real-time auto dubbing for livestreams was announced at Made on YouTube on September 23, 2026 (Google's official recap of the event) and reported as a pilot beginning in early 2027 (Slator, September 25, 2026). Languages and eligible creators for that pilot were not published in either source, so none are named here.</li>
 <li>Update, October 26, 2026: the desktop help page lists 30 original languages and 20 target languages for English videos, documents the "Manually review dubs before publishing" setting, the desktop and app steps to turn auto dubbing off, and per-language Unpublish and Delete. YouTube's May 15, 2026 explainer documents the audio track switch and the preferred languages behavior for viewers. The ElevenLabs dubbing guide documents segment editing in the Dubbing v2 web interface, with API editing limited to Enterprise.</li>
 <li>Update, November 21, 2026: the same help page, re-read today, keeps 30 original languages and 20 targets for English, keeps "You cannot edit automatic dubs," and documents the error list quoted above, the note that expressive speech "won't always be used," possible regeneration of dubs over time, the transcript Review option, early access through Enable in Advanced settings, and that managing individual dubs is desktop only. A search for newer YouTube announcements on auto dubbing returned nothing after the September livestream pilot.</li>
+<li>Update, December 5, 2026: the desktop and Android versions of the same help page, re-read today, keep the language table and the no-editing rule, list "On-screen text translation" next to lip sync as experimental features for select channels (managed under Settings, Channel, Dubbing and languages), say auto dubbed videos are marked "auto-dubbed" in the description, and say an unpublished dub can be republished while a deleted one cannot. A web search found no YouTube announcement giving a date or language list for on-screen text translation, so it is described here only as the help page describes it.</li>
 <li>No claim is made here about YouTube's internal roadmap, about when Lip Sync leaves testing, or about revenue effects on any specific localization business, because none of that is published.</li>
 </ol>
 </section>
