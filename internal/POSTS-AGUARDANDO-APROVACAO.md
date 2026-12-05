@@ -1959,3 +1959,63 @@ https://openyourais.com/blog/gemini-omni-flash-4k-upscale-price-math/
 ```
 
 Feed (lido no Chrome hoje, logado, sem desafio de segurança): nenhum post novo dele desde o do Adobe MAX. Adobe MAX 6.682 impressões (eram 6.663 em 02/12), 32 reações, 2 comentários. "Não existe atalho" 8.580 (igual). "IA DEGENERATIVA" 1.933 (igual) e parte 2 1.052 (igual). Cursor 186 (era 184). Toninho 345. Os posts antigos da rotina com link seguem entre 93 e 112 nos que apareceram. Seguidores: 746 (igual). Postiz: nada futuro no LinkedIn pessoal, na página Open Your AIs nem no X (173 itens na janela, todos de Balba Bossa, Haux, Lit to Watch e Nico's Town).
+
+## 05/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Mesma forma do Adobe MAX e da tese "não existe atalho": ler o manual e dizer o que está escrito. Imagem sugerida: print da linha do manual da Higgsfield com "no checks between stages".
+
+```
+A Higgsfield lançou um estúdio que transforma roteiro em série de microdrama.
+
+Fui ler o manual.
+
+Três etapas. Roteiro. Elenco e cenário. Episódios.
+Cada uma pode ser aprovada por você antes de ir pra próxima.
+
+E tem um botão: gerar tudo.
+O próprio manual descreve assim: menos passos manuais e nenhuma checagem entre as etapas. Mais rápido. Mais caro.
+
+Nenhuma checagem entre as etapas.
+
+Tem outra linha. Quando o filtro barra um prompt, o estúdio pode reescrever sozinho. E avisa que a reescrita pode mudar detalhes da cena.
+
+Num formato que vive de uma frase caindo no lugar certo antes do paywall, isso é nota de roteiro que ninguém assinou.
+
+Não é crítica à Higgsfield. Eu uso todo dia, e a ordem que eles botaram na tela é a certa: elenco primeiro, episódio depois.
+
+O problema é o botão.
+A checagem entre uma etapa e outra era o momento em que alguém perguntava se a cena era boa.
+Agora é opcional.
+
+A máquina entrega o episódio.
+Quem decide se ele presta continua sendo você.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+DaVinci Resolve 21.2.1 shipped on Wednesday. Blackmagic's own description: the AI assistant now handles transcription, silence removal, clip organization and timeline rendering.
+
+Put together, that is the first rough cut of an interview. Claude can drive it in Resolve Studio.
+
+Two cautions before you trust it:
+- The assistant calls Resolve's own transcription and silence tools, and those have known misses: skipped words, leftover breaths, speech cut while long pauses stay.
+- Nothing in the release says it chooses takes. The editorial cut is still yours.
+
+A first prompt to paste, on a copy of the project:
+
+Work only in the project "INTERVIEW_COPY". Do not delete media.
+1. List every clip in the Media Pool with its duration.
+2. Transcribe the clips in the bin "Interview".
+3. Build a new timeline "rough_v1" with the silences removed. Keep pauses shorter than 0.5 s.
+4. Export a frame grid of the first frame of every clip.
+5. Render rough_v1 as H.265, 1080p, to "review".
+6. Tell me what you could not do and why.
+
+Then watch it against the transcript with sound on. Every cut word tells you where not to trust it on your footage.
+
+Setup steps and what Studio ($295) adds:
+https://openyourais.com/blog/davinci-resolve-20-ai-features-production-workflow-breakdown/
+```
+
+Feed (lido no Chrome hoje, só leitura): nenhum post novo dele desde o do Adobe MAX (3 semanas). Adobe MAX 6.678 impressões (eram 6.682 ontem, recontagem do LinkedIn), 32 reações, 2 comentários. "Não existe atalho" 8.581 (era 8.580). "IA DEGENERATIVA" 1.932 e parte 2 1.052 (iguais). Cursor 187 (era 186). Toninho 345 (igual). Posts antigos da rotina com link: 69 a 256. Seguidores: 747 (era 746). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs (161 itens na janela até junho, todos de outros canais).
