@@ -1,10 +1,10 @@
 ---
 id: "art-155"
-title: "Is Your AI Film Compliant? EU AI Act Update"
-description: "Article 50 disclosure has applied since August 2, and older AI tools must watermark by December 2, 2026. The artistic carve-out, plus a delivery note to copy."
+title: "Are Your AI Films EU Compliant?"
+description: "The EU AI Act watermark deadline passed on December 2. What Article 50 asks of a film now, why the tool's hidden mark is not your label, and a note to copy."
 pubDate: "2026-08-03"
-updatedDate: "2026-11-06"
-toolVersion: "2026-10"
+updatedDate: "2026-12-06"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "EU AI Act"
@@ -18,7 +18,7 @@ author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
 
-<p><em>Updated October 30, 2026. Two things moved since this piece was published on August 3. The Digital Omnibus package left the Article 50 disclosure duties untouched, so they have applied since August 2 with no delay, and kept one transition for machine-readable marking under 50(2): generative systems already on the market before August 2 have until December 2, 2026 (<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/" target="_blank" rel="noopener">Cloud Security Alliance</a>, <a href="https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/" target="_blank" rel="noopener">Usercentrics</a>). The high-risk rules, which do not touch most film work, moved to December 2027. And the Commission's final <a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" target="_blank" rel="noopener">Code of Practice on marking and labelling AI-generated content</a>, published June 10, is voluntary and is the closest thing to an official manual for how a deepfake label should look. A delivery note you can copy is at the end of this article.</em></p>
+<p><em>Updated December 6, 2026. The last transition in Article 50 is over. Generative systems that were on the market before August 2 had until December 2, 2026 to mark their output in a machine-readable way, and that date has passed (<a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act" target="_blank" rel="noopener">European Commission FAQ</a>, <a href="https://www.digital-chiefs.de/en/ai-watermark-grace-period-for-legacy-systems-expiring/" target="_blank" rel="noopener">Digital Chiefs</a>). The disclosure duty for deepfakes under 50(4) has applied since August 2 and was never delayed (<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/" target="_blank" rel="noopener">Cloud Security Alliance</a>, <a href="https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/" target="_blank" rel="noopener">Usercentrics</a>). Two official texts now do the interpreting: the voluntary <a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" target="_blank" rel="noopener">Code of Practice on marking and labelling AI-generated content</a>, published June 10, and the Commission's <a href="https://eur-lex.europa.eu/eli/C/2026/6005/oj" target="_blank" rel="noopener">guidelines on Article 50</a>, published in the Official Journal on November 12. The high-risk rules, which do not touch most film work, moved to December 2027. A new section below answers whether an AI video needs a label, and the delivery note at the end is updated.</em></p>
 
 <p>On August 2, 2026, the EU AI Act stopped being a calendar item and started being enforced. The European Commission's AI Office and national market surveillance authorities began applying the transparency rules in Article 50 that same day: chatbots have to say they are chatbots, synthetic media has to carry machine-readable marking, and anyone deploying a deepfake has to disclose it. The penalty ceiling for breaching those duties is 15 million euros or 3 percent of worldwide annual turnover, whichever is higher.</p>
 
@@ -30,7 +30,7 @@ readTime: "6 min read"
 
 <p>Two obligations sit at the center of this, and they land on two different people.</p>
 
-<p>Article 50(2) is about the tool. It requires providers of AI systems that generate synthetic audio, image, video, or text to mark their outputs in a machine-readable format, detectable as artificially generated or manipulated. That is a watermarking duty, and it belongs to the company shipping the model. For generative systems already on the market before August 2, the Commission gave until December 2, 2026 to comply.</p>
+<p>Article 50(2) is about the tool. It requires providers of AI systems that generate synthetic audio, image, video, or text to mark their outputs in a machine-readable format, detectable as artificially generated or manipulated. That is a watermarking duty, and it belongs to the company shipping the model. Generative systems already on the market before August 2 had until December 2, 2026 to comply. That date has passed, so the duty now covers every generative tool offered in the EU, old or new.</p>
 
 <p>Article 50(4) is about you. It requires deployers, meaning the person or company putting the content in front of an audience, to disclose when they have generated or manipulated a deepfake. The Act defines that broadly: image, audio, or video content resembling existing persons, objects, places, entities, or events, that would falsely appear authentic. And the obligation does not depend on intent. You can have no intention of deceiving anybody and still owe the disclosure.</p>
 
@@ -74,6 +74,43 @@ readTime: "6 min read"
 
 <p>None of this is legal advice, and a piece running to an EU audience with money attached deserves an actual lawyer. What I can tell you is what the text says and where the interesting part is.</p>
 
+<h2>Do you have to label an AI video in the EU?</h2>
+
+<p>It depends on what the shot shows and on what the audience is led to believe, and since November there is an official text to check that against. The Commission's <a href="https://eur-lex.europa.eu/eli/C/2026/6005/oj" target="_blank" rel="noopener">guidelines on Article 50</a> run long. Its <a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act" target="_blank" rel="noopener">FAQ page</a> is the short version, and five answers in it land directly on a film job.</p>
+
+<p><strong>The tool's watermark is not your label.</strong> The FAQ says a deepfake disclosure has to be perceivable by a person, with a visible or audible label, without any technical tool, at first exposure at the latest. It then says in plain words that a deployer cannot lean on the machine-readable mark the provider embedded. So the fact that every tool now marks its files, which is what December 2 was about, changes nothing in what you owe the viewer.</p>
+
+<p><strong>A deepfake needs three things at once.</strong> High resemblance. To a person, object, place or event that exists, or plausibly could. And a false appearance of being authentic or truthful. The third one is judged in context: the message, where the piece runs, who is watching and what they expect.</p>
+
+<p><strong>Ordinary film craft is mostly outside it.</strong> The Commission's own example is generated or manipulated background scenes, special effects and technical pre and post-processing in standard movie production, which it calls "not likely to make content falsely appear to the audience to be authentic." The same page says the provider's marking duty does not reach outputs used only inside a closed production loop, and names film production as the example, unless that output is the final one.</p>
+
+<p><strong>The company is the deployer, not each person on the job.</strong> When an advertising company uses the system under its authority, its animators, designers and content creators are not separate deployers, and it stays the deployer when contractors and freelancers operate the tool on its behalf. Purely personal use is out of scope. Use that brings you regular income is professional, and then the duty is yours.</p>
+
+<p><strong>Nothing is retroactive.</strong> Content generated before August 2, 2026 does not have to be labelled after the fact, though the Commission encourages it. Fines are enforced mainly by national market surveillance authorities, and the FAQ says proportionality can be taken into account for smaller companies.</p>
+
+<p>Put together, that is a three-question test you can run on a cut before it leaves the suite:</p>
+
+<pre><code>LABEL OR NOT (Article 50(4), read against the Commission FAQ)
+
+1. Could a shot pass for a real, or plausibly real, person, place,
+   object or event?
+   NO  -&gt; not a deepfake. No label owed under 50(4).
+   YES -&gt; go to 2.
+
+2. In this context, would this audience take it as authentic?
+   NO  -&gt; background, effects, standard post, an audience that
+          expects fiction: unlikely to be a deepfake. Write down why.
+   YES -&gt; go to 3.
+
+3. Is the piece evidently artistic, creative, satirical or fictional?
+   YES -&gt; disclose in a way that does not hamper the work
+          (end credits, description). Still owed.
+   NO  -&gt; clear visible or audible label, at first exposure.
+
+The provider's hidden mark never answers questions 2 or 3.
+Not legal advice.
+</code></pre>
+
 <h2>EU AI Act explained: the delivery note to copy</h2>
 <p>The law does not hand you a form. This is the one I would attach to any cut that might reach an EU audience. It follows the two duties above: what the tool marked, and what you disclosed. Treat it as your record, not as the disclosure. A private note to the client never reaches the audience, and Article 50(5) asks for clear information to the people exposed, at the latest at first exposure. Article 50(4) covers deep fakes, content that resembles real people, objects, places or events and would falsely appear authentic, and for evidently artistic work it limits the duty to a lighter disclosure. It does not remove it. The legal text itself is <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Regulation (EU) 2024/1689 on EUR-Lex</a>, and Article 50 alone is easier to read at <a href="https://artificialintelligenceact.eu/article/50/" target="_blank" rel="noopener">artificialintelligenceact.eu</a>.</p>
 <pre><code>AI DELIVERY NOTE (attach to every cut that may reach an EU audience)
@@ -94,7 +131,8 @@ Project: ___________   Cut / version: ___________   Date: ___________
 
 3. Machine-readable marking
    Does the generating tool mark its output? Record what it says.
-   Tools on the market before August 2, 2026 have until December 2, 2026.
+   Since December 2, 2026 every generative tool offered in the EU owes
+   this mark, including the ones launched before August 2.
 
 4. Who signed off
    Name, role, date.
@@ -114,5 +152,5 @@ Not legal advice. Money plus an EU audience means a lawyer reads this first.
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Facts verified August 3, 2026 against independent sources: European Commission ("Safer and more transparent AI", commission.europa.eu, 2026-08-02) and the Commission's digital-strategy notice "Commission starts enforcing AI Act rules and new transparency requirements on 2 August"; the consolidated text of Article 50 at artificialintelligenceact.eu/article/50 (quoted directly for the artistic carve-out in 50(4) and the assistive-editing exemption in 50(2)); Greenberg Traurig (2026-06) and Herbert Smith Freehills Kramer (2026-03) client briefings on Article 50; The AI Journal and Technology.org coverage of the 2 August 2026 application date. All sources independently confirm: general application of the AI Act from 2 August 2026; Article 50 transparency obligations enforceable from that date; machine-readable marking under 50(2) with a 2 December 2026 deadline for generative systems already on the market before 2 August 2026; penalty tiers of up to 35M EUR / 7% (prohibited practices), 15M EUR / 3% (breach of duties including transparency), 7.5M EUR / 1% (incorrect or misleading information); complaints admissible from any person or competitor to the national market surveillance authority. Updated October 30, 2026 against the Commission's Code of Practice page (published 2026-06-10), the Cloud Security Alliance research note on the Article 50(2) deadline and Usercentrics on the Digital Omnibus, which agree that Article 50(4) applies since 2 August 2026 with no delay and that the 50(2) transition ends 2 December 2026. This article is a filmmaker's reading of a public legal text, not legal advice.</p>
+<p>Facts verified August 3, 2026 against independent sources: European Commission ("Safer and more transparent AI", commission.europa.eu, 2026-08-02) and the Commission's digital-strategy notice "Commission starts enforcing AI Act rules and new transparency requirements on 2 August"; the consolidated text of Article 50 at artificialintelligenceact.eu/article/50 (quoted directly for the artistic carve-out in 50(4) and the assistive-editing exemption in 50(2)); Greenberg Traurig (2026-06) and Herbert Smith Freehills Kramer (2026-03) client briefings on Article 50; The AI Journal and Technology.org coverage of the 2 August 2026 application date. All sources independently confirm: general application of the AI Act from 2 August 2026; Article 50 transparency obligations enforceable from that date; machine-readable marking under 50(2) with a 2 December 2026 deadline for generative systems already on the market before 2 August 2026; penalty tiers of up to 35M EUR / 7% (prohibited practices), 15M EUR / 3% (breach of duties including transparency), 7.5M EUR / 1% (incorrect or misleading information); complaints admissible from any person or competitor to the national market surveillance authority. Updated October 30, 2026 against the Commission's Code of Practice page (published 2026-06-10), the Cloud Security Alliance research note on the Article 50(2) deadline and Usercentrics on the Digital Omnibus, which agree that Article 50(4) applies since 2 August 2026 with no delay and that the 50(2) transition ends 2 December 2026. Updated December 6, 2026 against the European Commission's FAQ on Article 50 (last updated July 24, 2026, read today), the Commission guidelines published in the Official Journal as C/2026/6005 on November 12, 2026, and Digital Chiefs (November 17, updated November 30) and L'AItelier Journal (November 20) on the end of the 50(2) transition on December 2. No enforcement decision or fine under Article 50 was found as of today. This article is a filmmaker's reading of a public legal text, not legal advice.</p>
 </section>
