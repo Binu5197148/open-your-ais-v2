@@ -1,10 +1,10 @@
 ---
 id: "art-107"
-title: "Adobe Firefly's New AI Models: What You Need to Know"
-description: "Firefly now runs Kling 4.0, Seedance 2.0, Veo 3.1 and GPT Image 2 on one bill. What each costs in credits, how to reach Seedance, and the clause to read first."
+title: "Adobe Firefly Is Now a Privacy Trap"
+description: "Firefly now runs Seedance 2.5, Kling 4.0 and FLUX 3 on one bill. Which models send your prompts outside Adobe, the credit math, and what the free plan gives."
 pubDate: "2026-03-28"
-updatedDate: "2026-10-22"
-toolVersion: "2026-10"
+updatedDate: "2026-12-06"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Adobe Firefly"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1571173069043-82a7a13cee9f?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Updated December 6, 2026. Adobe's <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html" target="_blank" rel="noopener">partner models page</a> was last updated on December 4 and the list has grown again: Seedance 2.5, Kling 4.0 Flash, FLUX 3 Image and FLUX 3 Video, GPT Image 2.6, Gemini Omni Flash 1.2 and ElevenLabs Eleven v4 are now in it. The list of models that send your prompts and reference files to their developers grew with it, from three names to six. The catalogue section below reflects that page, the Seedance steps carry the new credit table, and two sections are new: how to use Firefly on the free plan, and whether the title of this piece is fair. Nothing here was generated on a Firefly account for this update. It is a reading of Adobe's published pages.</em></p>
 
 <p><em>Updated September 7, 2026. This was written on March 28, 2026, and the phrase "this week" below refers to that week, not to now. Two things have moved since. The third party model list has turned over: Kling 3.0 replaced the 2.5 Turbo named here, and Google shipped Gemini Omni 1.1 Flash on August 27. Bigger than that, on August 20, 2026 Adobe made Firefly's audio tools generally available, so Firefly stopped being an image and video catalog and became a full studio. Treat every version number below as a March snapshot. The part that has not aged is the argument about the licensing clause, which is why the piece is still here.</em></p>
 
@@ -39,10 +41,10 @@ readTime: "7 min read"
 
 <h2>Does Adobe Firefly Work With Multiple AI Models?</h2>
 <p>Yes. Firefly is no longer only Adobe's own model, it is a front end to a catalogue of outside models, and you pick which one runs each generation from the same interface.</p>
-<!-- Updated 2026-10-22: catalogue rewritten from Adobe's partner models page (last updated 2026-10-21). The September version listed Gemini 2.5 as current and did not include Seedance 2.0, Kling 4.0 Omni or GPT Image 2. -->
-<p>As of October 21, 2026, the image side includes Gemini 3 as Nano Banana Pro and Gemini 3.1 as Nano Banana 2. Gemini 2.5, the original Nano Banana, is on its way out: Google began deprecating it on October 2. Next to them sit OpenAI's GPT Image 1.5, GPT Image 2 and two GPT Image 2.5 variants called Flare and Sunburst, the FLUX family from Black Forest Labs, and Topaz upscalers.</p>
-<p>On video the list is longer than it has ever been: Veo 3.1 in three speeds, Runway Gen-4.5 and Runway Aleph 2.0 for editing existing footage, Luma Ray3 and Ray3.14, Kling 2.5 Turbo, Kling 3.0, Kling 3.0 Omni, Kling 4.0 Omni, and ByteDance's Seedance 2.0. Gemini Omni Flash is there too, but only inside Firefly Boards. Adobe also states plainly that your content is never used to train partner or Adobe models, which is the sentence to point at when a client asks.</p>
-<p>Two details on that page deserve more attention than they get. The Chinese-developed models, Seedance 2.0 and the Kling models, are marked as limited to individual and Creative Cloud for individuals accounts, so a team or enterprise seat may not see them. And Adobe says in writing that generating with Seedance 2.0, Kling 3.0 or Kling 3.0 Omni sends your prompts and reference files to the company that built the model. For unreleased client material, that is the line legal will ask about.</p>
+<!-- Updated 2026-12-06: catalogue rewritten from Adobe's partner models help page (last updated 2026-12-04). The October version did not include Seedance 2.5, Kling 4.0 Flash, FLUX 3, GPT Image 2.6, Gemini Omni Flash 1.2 or ElevenLabs Eleven v4, and it stated a limit to individual accounts that is not on the page today. -->
+<p>As of December 4, 2026, the image side includes Gemini 3 as Nano Banana Pro and Gemini 3.1 as Nano Banana 2. The original Nano Banana, which Google began deprecating in October, is no longer in the table. Next to them sit OpenAI's GPT Image 1.5, GPT Image 2, and the Flare and Sunburst variants of GPT Image 2.5 and 2.6, the FLUX family from Black Forest Labs up to FLUX 3 Image, two MAI Image 2.7 models from Microsoft, and Topaz upscalers.</p>
+<p>On video the list is longer than it has ever been: Veo 3.1 in three speeds, Gemini Omni Flash 1.2, Runway Gen-4.5 and Runway Aleph 2.0 for editing existing footage, Luma Ray3 and Ray3.14, FLUX 3 Video, Kling 2.5 Turbo, Kling 3.0, Kling 3.0 Omni, Kling 4.0 Omni, Kling 4.0 Flash, and ByteDance's Seedance 2.0 and Seedance 2.5. Speech now offers ElevenLabs Eleven v4 next to Multilingual v2. Adobe also states plainly that your content is never used to train partner or Adobe models, which is the sentence to point at when a client asks.</p>
+<p>One section of that page deserves more attention than it gets. Adobe says in writing that generating with the Chinese-developed models sends your prompts and reference files to the companies that built them, and it names six: Seedance 2.0, Seedance 2.5, Kling 3.0, Kling 3.0 Omni, Kling 4.0 Omni and Kling 4.0 Flash. For unreleased client material, that is the line legal will ask about. In October the same page marked those models as limited to individual accounts. I could not find that sentence on the page today, so check the model picker on your own seat instead of trusting either version of this paragraph.</p>
 <p>These are not locked inside the Firefly website either. Adobe extends partner models into Photoshop and Express, so the choice follows you into the app where you were already working.</p>
 <h2>The Honest Part, From Someone Who Runs Those Models Elsewhere</h2>
 <p>Here is what that list means to me, and it is the reason I have not moved.</p>
@@ -63,10 +65,45 @@ readTime: "7 min read"
 <li><strong>Check that you can see it.</strong> It needs a Firefly plan or Creative Cloud Pro, it is limited to individual accounts, and Adobe says partner model availability varies by country. A July thread on Adobe's community forum reported it missing for some US accounts, so open the model picker before you plan a job around it.</li>
 <li><strong>Open Generate video</strong> at <a href="https://firefly.adobe.com" target="_blank" rel="noopener">firefly.adobe.com</a> and pick Seedance 2.0 or Seedance 2.0 Fast. It also appears in the Firefly video editor and in Boards.</li>
 <li><strong>Choose text to video or image to video.</strong> For anything with a character, start from an approved frame instead of a prompt.</li>
-<li><strong>Do the credit math first.</strong> Adobe lists Seedance 2.0 at 40 credits per second at 480p, 90 at 720p and 180 at 1080p. Fast costs 30, 50 and 100. A 10 second 1080p take on the full model is 1,800 credits, before the retakes.</li>
+<li><strong>Do the credit math first.</strong> Adobe lists Seedance 2.0 at 40 credits per second at 480p, 90 at 720p and 180 at 1080p. Fast costs 30, 50 and 100. A 10 second 1080p take on the full model is 1,800 credits, before the retakes. Seedance 2.5 joined the list since this was written, at 45, 95 and 230 credits per second. Ten seconds of it at 1080p is 2,300 credits, and the entry paid plan holds 2,000 a month.</li>
 <li><strong>Render low, then decide.</strong> The way I run Seedance 2.5 elsewhere is 720p and an upscale afterwards, and the price table above is the reason that habit transfers.</li>
 </ol>
 <p>Then run the same shot through your usual route on the same afternoon. If Firefly's version holds the character and the motion as well, the single invoice wins. If it does not, you found out on one shot instead of on a whole job.</p>
+
+<h2>How do you use Adobe Firefly for free?</h2>
+<p>You open <a href="https://firefly.adobe.com" target="_blank" rel="noopener">firefly.adobe.com</a>, sign in with an Adobe account and generate. Adobe's <a href="https://www.adobe.com/products/firefly/plans.html" target="_blank" rel="noopener">plans page</a> says you do not need a plan to get free daily generations for images, video and audio, and that the free tier reaches some partner models, naming Nano Banana and Luma Ray 3.14. Everything on the free column of the comparison table reads "Limited," and Adobe does not publish the daily number, so I will not invent one.</p>
+<p>What the free plan is good for is narrow, and it is worth spending on purpose:</p>
+<ol>
+<li><strong>Spend it on the comparison, not on a project.</strong> Take the shot that breaks most often on your usual route and run that one. One hard shot tells you more than ten easy ones.</li>
+<li><strong>Read the model name before you press generate.</strong> The picker decides whose servers see your prompt and your reference file. On the free plan the stakes are low. The habit is what you are building.</li>
+<li><strong>Use nothing from a client.</strong> Test with your own material. The privacy question below does not change with the price.</li>
+<li><strong>Do the paid math before you upgrade.</strong> The paid tiers on that page hold 2,000, 4,000 and 10,000 credits a month, and Adobe describes the first as up to 20 five-second videos. The per second table on the <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html" target="_blank" rel="noopener">partner models page</a> is where that number meets the model you want.</li>
+</ol>
+<pre><code>CREDITS PER SECOND, 1080p (Adobe partner models page, read December 6, 2026)
+
+Kling 2.5 Turbo            15
+Veo 3.1 Fast               20
+Kling 3.0, with audio      35
+Runway Gen-4.5 (720p only) 40
+Veo 3.1                    50
+Kling 4.0, with audio      50
+Gemini Omni Flash 1.2      55
+Seedance 2.0 Fast         100
+Seedance 2.0              180
+Seedance 2.5              230
+
+10 seconds = the number above x 10.
+A 2,000 credit month is thirteen 10 second takes of Kling 2.5 Turbo,
+or less than one 10 second take of Seedance 2.5.
+Several of these rates are marked "for a limited time" by Adobe.
+</code></pre>
+
+<h2>Is Adobe Firefly a privacy trap?</h2>
+<p>Only if you never read one section of one help page, and most people never do. That is the whole case for the word.</p>
+<p>Adobe is not hiding anything. The disclosure is public, it names the six models, and it sits next to two promises: your content is not used to train partner models or Adobe's, and there are contractual protections and technical safeguards on what gets sent. A company that wanted to trap you would not write that down.</p>
+<p>The trap is the interface. Inside Firefly every model is one more line in the same dropdown, under the same logo, on the same invoice. Adobe's brand does the reassuring, and the brand is the one thing that does not travel with the file. Choose Adobe's own video model and the storyboard for an unreleased product stays where the contract says it stays. Choose Seedance 2.5 two lines below and the same prompt and the same reference frames go to ByteDance. Nothing on the surface looks different.</p>
+<p>That is the same thing that happens on any hub, including the one I use every day. The difference is that nobody opens Higgsfield believing the files stay inside Higgsfield. People open an Adobe product believing they stay inside Adobe.</p>
+<p>So the rule I would put in writing for any team working in Firefly is one line: for client material under NDA, the model is chosen by the person who read the disclosure, not by whoever is at the keyboard. The page is <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html" target="_blank" rel="noopener">here</a>. It is a short read.</p>
 
 <h2>How do you prompt Adobe Firefly so the output is usable?</h2><p>The question I see asked most about Firefly is not about features, it is how to prompt it so the result is something you can hand to a client. What works for me is to stop describing the picture and start describing the shot. Lens, camera height, where the light comes from, what the subject is doing. A prompt that says "a product on a table, nice lighting" gives you a different table every time. A prompt that says "35mm, camera at table height, single source from the left, product turned three quarters toward camera" gives you the same table and lets you change one variable at a time when the client asks. The second thing is to stop writing the look into the text once a job passes a handful of shots, and move it into a reference frame instead, because one approved frame holds across a sequence in a way that a repeated sentence never does. Custom Models is the industrial version of that same idea, which is why the clause below matters before you upload anything.</p><h2>What Custom Models Do</h2>
 <p>Brand consistency has been the hardest problem in AI-assisted production. You can generate beautiful images. You cannot reliably generate images that look like they belong to the same visual universe (same lighting logic, same color temperature, same character design, same product representation) unless you're manually prompting for every detail, every time.</p>
