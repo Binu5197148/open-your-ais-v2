@@ -1,6 +1,6 @@
 # Posts da edicao 14, 5 Week Skills
 
-Escritos em 2026-11-30. NAO PUBLICADOS. Esperando o OK do Ulisses no texto exato.
+Escritos em 2026-11-30. APROVADOS pelo Ulisses em 06/12 e agendados no Postiz: LinkedIn 07/12 08h30 BRT, X 08/12 09h00 BRT.
 Artigo no ar, 200 em producao as 10h21m08s UTC:
 https://openyourais.com/blog/5-week-skills-14-someone-elses-desk/
 Publicacao pelo Postiz depois do OK: LinkedIn pessoal `cmve1qx170001qx6hsmscyfs9`, X

@@ -1134,8 +1134,8 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
 
 ```
 | 14 | artigo   | 2026-11-30 | A3 | F4 | -   | -     | 1 axenworks | nenhum |
-| 14 | linkedin | AAAA-MM-DD | -  | -  | P10 | 855   | sim         | nenhum |
-| 14 | x        | AAAA-MM-DD | -  | -  | P8  | 577 (535 na contagem do X) | sim | numero grande na abertura (1x) |
+| 14 | linkedin | 2026-12-07 | -  | -  | P10 | 855   | sim         | nenhum |
+| 14 | x        | 2026-12-08 | -  | -  | P8  | 577 (535 na contagem do X) | sim | numero grande na abertura (1x) |
 ```
 
 - **Direto na main**, pela regra de 10/11: worktree limpa sobre `origin/main`, `npm run build` com
@@ -1183,6 +1183,10 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   contra todas as branches remotas e olhada antes de usar.
 - **Titulo**: "Every Claude Skill Here Was Built on One Person's Desk", 54 caracteres, sem dois
   pontos (quebra o padrao "X: Claude Skills That" vigiado). Descricao com 147.
+
+- **Posts aprovados pelo Ulisses em 06/12** e agendados no Postiz: LinkedIn 07/12 08h30 BRT
+  (post `cmxc7kkdl00u3oz80uzqdwrnt`), X 08/12 09h00 BRT (post `cmxc7kkea00u4oz808p8g1o6c`).
+  Primeiros posts da coluna a sair desde a edicao 5: as travas de formato passam a contar daqui.
 
 ## Leitura das travas para a edicao 15
 
