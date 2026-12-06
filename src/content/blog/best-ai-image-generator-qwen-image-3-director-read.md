@@ -1,10 +1,10 @@
 ---
 id: "art-151"
-title: "Qwen Image 3.0: Why It's Not Open Source"
-description: "Qwen Image 3.0 still has no weights, report or benchmark. Qwen Image 2.1 has weights, but a non-commercial license. What each means for paid client work."
+title: "Why Qwen Image 2.1 Is Your Only Option"
+description: "Qwen Image 3.0 still ships no weights. Qwen Image 2.1 is the one you can download: how to set it up from the model card, and why its licence stops client work."
 pubDate: "2026-07-28"
-updatedDate: "2026-10-12"
-toolVersion: "2026-10"
+updatedDate: "2026-12-06"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI Image Generation"
@@ -20,6 +20,7 @@ readTime: "6 min read"
 
 <section class="article-note note-correction">
 <h2>Update</h2>
+<p>Updated Dec 6, 2026: four and a half months after launch, nothing in the picture below has moved. The Qwen organisation on Hugging Face still has no Qwen-Image-3.0 repository, and the newest image release there is still Qwen-Image-2.1-Turbo from October 9. The hosted page for qwen-image-3.0-pro was last updated on December 4 and keeps the same Singapore prices, now with Frankfurt and US regions listed beside it. Qwen-Image-2.1 is still under the research licence. Since the model you can hold is 2.1, a new section below walks through setting it up from its own model card. Nothing was installed or run for this update.</p>
 <p>Updated Oct 12, 2026: almost three months after launch, Qwen-Image-3.0 still has no public weights, no technical report and no benchmark table. It is now sold as a hosted model on Alibaba Cloud Model Studio, at list prices of USD 0.04 per 1K image and USD 0.075 per 2K image for qwen-image-3.0-pro in the Singapore region. Meanwhile the Qwen team published Qwen-Image-2.1 on Hugging Face in September with downloadable weights, under a research licence that forbids commercial use without a separate licence. A new section below covers both. The argument of the piece is unchanged, and no model was benchmarked for this update.</p>
 </section>
 
@@ -55,7 +56,7 @@ readTime: "6 min read"
 
 <p>Ten pixels of legible type is a wonderful claim. With no benchmark, no weights, and no API, there is no way for me to find out whether it holds on my fonts, in Portuguese, with the accented characters that Brazilian copy is full of, at the aspect ratio the client approved. And I am not going to find that out on a client's clock.</p>
 
-<h2>What I am actually doing about it this week</h2>
+<h2>What I am doing about it this week</h2>
 
 <p>Not switching. Testing, in a sandbox, on my own time, on the ugliest real case I have.</p>
 
@@ -73,7 +74,7 @@ readTime: "6 min read"
 <p>Yes to the first, no to the second without asking. This is the question the Qwen line raises now, because the open release and the strong release are no longer the same model.</p>
 
 <ol>
-<li><strong>Qwen-Image-3.0 is hosted only.</strong> As of October 12, 2026 there is no Qwen-Image-3.0 repository on the <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen Hugging Face page</a>. You reach it through Qwen Chat or through <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio</a>, where the pro model is documented for dense layouts, small text and 12 languages, with prompts up to 4.5k tokens.</li>
+<li><strong>Qwen-Image-3.0 is hosted only.</strong> As of December 6, 2026 there is no Qwen-Image-3.0 repository on the <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen Hugging Face page</a>. You reach it through Qwen Chat or through <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio</a>, where the pro model is documented for dense layouts, small text and 12 languages, with prompts up to 4.5k tokens.</li>
 <li><strong>Qwen-Image-2.1 has weights you can download.</strong> <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">Qwen/Qwen-Image-2.1</a> went up on Hugging Face on September 14, 2026, followed by a Turbo variant on October 9. It runs through diffusers, and ComfyUI workflows exist in the community.</li>
 <li><strong>Read the licence before a client job.</strong> The 2.1 repository uses the Qwen Research licence, not Apache 2.0. Its section 2(b) says you shall not use the materials for any commercial purpose without a separate commercial licence, and section 1 defines non-commercial as research or evaluation only. That is different from the original Qwen-Image of August 2025, which shipped under Apache 2.0.</li>
 <li><strong>Pin what you deliver with.</strong> If you go the hosted route for 3.0, record the exact model ID and date for every delivered frame, because a hosted model can change under the same name.</li>
@@ -81,13 +82,58 @@ readTime: "6 min read"
 
 <p>So the practical map has three squares. Original Qwen-Image: open and commercial. Qwen-Image-2.1: open, research only. Qwen-Image-3.0: commercial, not open. None of them is both newest and checkable, which is exactly the point this piece made in July.</p>
 
+<h2>How do you set up Qwen Image 2.1?</h2>
+
+<p>From the <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">official model card</a>, in four moves. I am relaying what the card says, not reporting a run of my own, and I would read the licence section above before spending an evening on it.</p>
+
+<ol>
+<li><strong>Try it before you install it.</strong> The card links a hosted <a href="https://huggingface.co/spaces/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">demo Space</a>. If the model fails your typography case there, you saved the download.</li>
+<li><strong>Install what the card lists.</strong> PyTorch 2.4 or newer, transformers 5.17 or newer, diffusers from its GitHub main branch instead of the released package, plus accelerate and pillow. The diffusers line is the one people skip, and the pipeline class does not exist without it.</li>
+<li><strong>Load the pipeline.</strong> The class is QwenImage21Pipeline, loaded in bfloat16 and sent to a CUDA GPU. The card's example runs 40 steps at 2048 by 2048 with a fixed seed. Keep the seed. It is what makes a later correction comparable.</li>
+<li><strong>If memory runs out, use the offload switch.</strong> The card's only memory advice is to skip the move to the GPU and call enable_model_cpu_offload instead. It publishes no VRAM figure, so I will not give you one.</li>
+</ol>
+
+<pre><code># Qwen-Image-2.1 quick start, condensed from the official model card
+# (huggingface.co/Qwen/Qwen-Image-2.1, read December 6, 2026)
+# Research licence: no commercial use without a separate licence.
+
+# 1. In the terminal
+pip install "torch&gt;=2.4.0" "transformers&gt;=5.17" accelerate pillow
+pip install git+https://github.com/huggingface/diffusers
+
+# 2. In Python
+import torch
+from diffusers import QwenImage21Pipeline
+
+pipe = QwenImage21Pipeline.from_pretrained(
+  "Qwen/Qwen-Image-2.1", torch_dtype=torch.bfloat16
+)
+pipe.enable_model_cpu_offload()   # or .to("cuda") if it fits
+
+image = pipe(
+  prompt="YOUR PROMPT, WITH THE EXACT TEXT IN QUOTES",
+  width=2752, height=1536,      # 16:9
+  num_inference_steps=40,
+  generator=torch.Generator("cuda").manual_seed(42),
+).images[0]
+image.save("test.png")
+
+# Sizes the card lists:
+# 1:1 2048x2048 | 4:3 2400x1792 | 3:4 1792x2400 | 3:2 2528x1696
+# 2:3 1696x2528 | 16:9 2752x1536 | 9:16 1536x2752
+</code></pre>
+
+<p>Three things on that card matter more to a production than the install. The same model edits as well as generates: pass an image and a prompt to the same pipeline. It accepts up to 10 reference images, which is the feature to test if you hold products or people across frames. And it generates transparent RGBA images natively when the prompt says so, in the wording the card gives. The code and the longer documentation are in the <a href="https://github.com/QwenLM/Qwen-Image-2.1" target="_blank" rel="noopener">GitHub repository</a>.</p>
+
+<p>So is 2.1 your only option? It is the only recent Qwen image model you can download, pin to a version and run again in six weeks, which is the whole argument of this piece. It is also the one you cannot deliver paid work from without a second licence. An option you can check and cannot ship, next to one you can ship and cannot check.</p>
+
 <h2>The claim is the thing you sign</h2>
 
 <p>There is a thread connecting this to nearly everything I have written this month. <a href="/blog/ai-ugc-ads-tiktok-shop-brands-banning-director-read/">When brands started stripping commissions from affiliates using AI-generated product demos</a>, the objection was never that the pixels were synthetic. It was that nobody had taken responsibility for what the image asserted.</p>
 
 <p>Text inside an image is the sharpest version of that problem, because text is an assertion in a way that a landscape is not. A generated forest makes no claim. A generated label that says a product contains something, or costs something, or is certified as something, makes a claim, and somebody is accountable for it. That somebody is you, and the model cannot help you there and never will.</p>
 
-<p>This is what the amplifier argument actually means when it stops being a slogan. The tool amplifies what you bring to it. Bring a decision you can defend and it executes that decision faster than any team you could hire. Bring a claim you have not checked and it will render that claim beautifully, in crisp ten-pixel type, in as many languages as you like, and your name will be on it.</p>
+<p>This is what the amplifier argument means when it stops being a slogan. The tool amplifies what you bring to it. Bring a decision you can defend and it executes that decision faster than any team you could hire. Bring a claim you have not checked and it will render that claim beautifully, in crisp ten-pixel type, in as many languages as you like, and your name will be on it.</p>
 
 <p>So my answer on the best AI image generator has not changed shape in three years, only in detail. The best one is the one whose behavior you can predict on the day the client asks for a change. Right now, Qwen-Image-3.0 might be the strongest text renderer available. It might also be a demo. Alibaba has chosen, for the moment, not to let anyone tell the difference, and until that changes, that is the review.</p>
 
@@ -98,5 +144,6 @@ readTime: "6 min read"
 - Absence of open weights, benchmark scores, parameter count, model card, license, and technical report at launch, and Qwen Chat as the only access route with no public API at announcement: Unite.AI ("Alibaba Launches Qwen-Image-3.0 Without Benchmarks or Weights"), corroborated by digitalapplied and RITS.
 - Qwen-Image 1.0 shipping 20B weights under Apache 2.0 in August 2025 with a same-day technical report, and Qwen-Image-2.0 shipping its own technical report: Unite.AI, RITS.
 Rechecked Oct 12, 2026: <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio, qwen-image-3.0-pro</a> (hosted model, prices, 4.5k-token prompts, 12 languages, no weights or licence listed); <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen on Hugging Face</a> (no Qwen-Image-3.0 repository; Qwen-Image-2.1 created Sep 14, 2026, Turbo Oct 9, 2026); <a href="https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE" target="_blank" rel="noopener">Qwen-Image-2.1 LICENSE</a> (Qwen Research licence, non-commercial).
-NOTE ON FRAMING: the 10-pixel text-rendering figure is Alibaba's own claim. With no published benchmark or weights, it is not independently verifiable, and this article treats it as a claim rather than a measured result. That distinction is the subject of the piece.</p>
+NOTE ON FRAMING: the 10-pixel text-rendering figure is Alibaba's own claim. With no published benchmark or weights, it is not independently verifiable, and this article treats it as a claim rather than a measured result. That distinction is the subject of the piece.
+Rechecked Dec 6, 2026: Hugging Face API listing for the Qwen organisation (no Qwen-Image-3.0 repository; newest image model Qwen-Image-2.1-Turbo, Oct 9, 2026); <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">Qwen-Image-2.1 model card</a> (install lines, QwenImage21Pipeline, aspect ratios, memory switch, 10 reference images, RGBA) and its LICENSE file (Qwen Research licence); Alibaba Cloud Model Studio page for qwen-image-3.0-pro (last updated Dec 4, 2026, same Singapore prices). Nothing was installed or generated.</p>
 </section>
