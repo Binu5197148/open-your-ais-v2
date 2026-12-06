@@ -79,6 +79,7 @@ readTime: "7 min read"
 <li><strong>Use nothing from a client.</strong> Test with your own material. The privacy question below does not change with the price.</li>
 <li><strong>Do the paid math before you upgrade.</strong> The paid tiers on that page hold 2,000, 4,000 and 10,000 credits a month, and Adobe describes the first as up to 20 five-second videos. The per second table on the <a href="https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html" target="_blank" rel="noopener">partner models page</a> is where that number meets the model you want.</li>
 </ol>
+
 <pre><code>CREDITS PER SECOND, 1080p (Adobe partner models page, read December 6, 2026)
 
 Kling 2.5 Turbo            15

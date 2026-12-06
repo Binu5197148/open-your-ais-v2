@@ -184,6 +184,7 @@ python3 -m venv .venv
 <h2>How do you use Claude skills once they are installed?</h2>
 <p>Mostly you do not call them. A skill sits in a folder with a short description at the top of its <code>SKILL.md</code>, and Claude loads it when what you ask matches that description. Skills that come inside a plugin can also bring their own slash commands, like the <code>/plugin install</code> line above, which are called by name. So the way to use a skill well is to ask for the thing it makes, in its own words, and then check the thing.</p>
 <p>That last part is what this column was about. Every one of the five lands a file, and four times the file was not the one the first line made me picture. A short routine for the first run of any skill, paste it into the project note:</p>
+
 <pre><code>Before the first run
   1. Read the description at the top of SKILL.md     what will make Claude load it
   2. Find where it says the output goes              folder, file name, format

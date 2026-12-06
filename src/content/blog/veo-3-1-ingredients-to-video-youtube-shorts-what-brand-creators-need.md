@@ -53,6 +53,7 @@ readTime: "7 min read"
 <li><strong>Through the API.</strong> If your code calls <code>veo-3.1-generate-preview</code>, <code>veo-3.1-fast-generate-preview</code> or <code>veo-3.1-lite-generate-preview</code>, it stopped working on October 22. Migrate to <code>gemini-omni-1.1-flash</code> in the Gemini API, or to the generally available Veo 3.1 models on Google Cloud if you need Veo specifically.</li>
 </ul>
 <p>These surfaces do not take the same inputs. Three references and eight seconds describe Ingredients to Video as Google documented it. Shorts Remix starts from an existing Short and takes prompts or images, and I found nothing saying it is the same three reference flow. So what follows is my recommendation for a creative brief, not a settings sheet for every interface. Write it first, then give each tool only what that tool asks for:</p>
+
 <pre><code>INGREDIENT 1, TALENT
   One clean, front lit photo. Neutral expression. No sunglasses, no hands on face.
   Same person, same wardrobe the brand approved.

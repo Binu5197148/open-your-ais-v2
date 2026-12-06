@@ -61,6 +61,7 @@ readTime: "9 min read"
 <h2>How to fix your AI filmmaking workflow before it costs you the work</h2>
 <p>The losses above are not a reason to stop using the tools. They are a list of things the budget used to buy for free, which now have to be put back on purpose. A crew gave you disagreement without anyone scheduling it. A solo AI pipeline does not, so the disagreement has to become a step.</p>
 <p>This is the check, in the order it runs. Copy it into the project folder and run it before every delivery.</p>
+
 <pre><code>AI FILMMAKING WORKFLOW CHECK (run it before every delivery)
 
 1. List every step of the job. Mark each one EXECUTION or JUDGMENT.

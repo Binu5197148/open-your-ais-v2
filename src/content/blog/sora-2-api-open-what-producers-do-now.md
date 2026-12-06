@@ -61,6 +61,7 @@ featured: true
 
 <h2>Five checks before you build on a video API</h2>
 <p>An API that opened to every developer on March 13 had its removal notice out by March 24. Nobody building on it in those eleven days could have known, but a pipeline can be built so that a notice like that costs a week and not a quarter. This is the list, ready to paste into the project's README:</p>
+
 <pre><code>VIDEO API PREFLIGHT
 
 1. Deprecations page: open the provider's deprecations page and

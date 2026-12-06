@@ -40,6 +40,7 @@ readTime: "8 min read"
 </ol>
 <p>In February 2026, Meta confirmed it was testing a separate Vibes app, first in Brazil and Mexico (<a href="https://www.socialmediatoday.com/news/metas-testing-a-standalone-ai-video-app/811380/" target="_blank" rel="noopener">Social Media Today</a>, <a href="https://www.pymnts.com/meta/2026/meta-challenges-sora-with-standalone-vibes-app/" target="_blank" rel="noopener">PYMNTS</a>). I could not confirm where that test stands now, so check your local app store before you plan around it.</p>
 <p>The image side is further along. Muse Image is live in the Meta AI app, on meta.ai, in Instagram Stories in the US, and in WhatsApp in limited countries, and it carries Content Seal, an invisible watermark. In July, Meta said it plans to extend that to video, and I could not confirm that it has.</p>
+
 <pre><code>Before you put Meta AI video in a client plan
 
 1. Do not write "Muse Video" in a plan unless Meta names it for your tool.

@@ -56,6 +56,7 @@ readTime: "9 min read"
 <h2>How Do You Actually Build One?</h2>
 <p>Lower than people expect. A skill is a folder with a file called SKILL.md inside it. The file opens with YAML metadata carrying a name and a description, and everything under that is plain instructions written for a reader who knows nothing about your job.</p>
 <p>Here is a complete one. Copy it, change the words, put it in your skills folder, and it works.</p>
+
 <pre><code>---
 name: client-delivery-check
 description: Run before sending any cut to a client. Checks

@@ -48,6 +48,7 @@ readTime: "8 min read"
 <p>In March the complaint here was position. The scan ran at the end, as the last thing before publishing. That has moved. The current documentation describes a content protection system that "detects real faces and protected IP" at generation, and a blocked job returns the message "May contain protected content." The check now sits at the earliest point there is, which is what this article asked for.</p>
 <p>What it does not do is tell you a frame is safe. A filter that blocks the obvious cases says nothing about the ones it lets through, and a face that passed can still be close enough to a real person for a client's legal team to refuse it. A pass from the tool is only the absence of a block. The human look at the still, before anything moves and before anyone outside the team sees it, is still the step that carries the weight, and no version of the tool has replaced it.</p>
 <p>Paste this into the approval email that goes with every still:</p>
+
 <pre><code>STILL APPROVAL, LIKENESS AND IP
 
 Frame:

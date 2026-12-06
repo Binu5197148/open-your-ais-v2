@@ -51,6 +51,7 @@ readTime: "8 min read"
 <h2>Which is better for writing, ChatGPT or Claude?</h2>
 <p>For a creative brief or a treatment, "which is better" is the wrong question. A brief has parts, and each part has a shape. The prose that sells the idea, the format the client's procurement team expects, and the visual direction pulled out of a moodboard are three different jobs. Routing each one to the model built for it beats picking a favorite and forcing everything through it.</p>
 <p>This is the checklist, written so it survives the next model release. It routes by task, not by version number.</p>
+
 <pre><code>BRIEF ROUTING CHECKLIST (copy into your project notes)
 
 1. Treatment, script, manifesto, anything where the prose is the pitch

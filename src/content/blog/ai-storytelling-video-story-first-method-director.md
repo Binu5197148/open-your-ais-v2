@@ -35,6 +35,7 @@ readTime: "9 min read"
 
 <h2>The Story Sheet</h2>
 <p>This is the document I fill in before a single generation, and it is the thing I would hand to a crew. Copy it:</p>
+
 <pre><code>WANT: [character] wants [concrete thing]
 OBSTACLE: but [specific force] prevents it
 COST: to get it they must give up [something they value]

@@ -86,6 +86,7 @@ readTime: "7 min read"
 <li><strong>Cutdown:</strong> ask for the strongest 20 seconds.</li>
 </ul>
 <p>Outline and Script are the two that put an editor's decision into the prompt. The other four leave the choice of moment to the tool. Three templates that mix them, to paste and adapt:</p>
+
 <pre><code>Interview, dialogue-driven:
 A calm, reflective 90-second piece. Open on the subject's strongest
 answer about why they started. Keep pauses before important answers.

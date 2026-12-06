@@ -37,6 +37,7 @@ readTime: "9 min read"
 <li><strong>Under pressure:</strong> junior post roles, which is also where people have always learned the craft. That is the part nobody has an answer for.</li>
 <li><strong>Least exposed:</strong> decisions made in the room. What the scene is about, which take is true, how to direct an actor, what to tell a client.</li>
 </ul>
+
 <pre><code>Your own exposure check, in ten minutes
 
 List what you billed for in the last three jobs. For each item:

@@ -62,6 +62,7 @@ readTime: "9 min read"
 
 <h2>The access brief to send, if you want to try Worlds 2</h2>
 <p>Runway's form asks for name, business email, company, company size and a free text field of up to 2,000 characters. The free text is the only part that tells them why you are worth a slot. A brief with a real location problem in it reads differently from curiosity. Copy and fill in:</p>
+
 <pre><code>WHO WE ARE
 Production company, city, and one line on the work we deliver:
 

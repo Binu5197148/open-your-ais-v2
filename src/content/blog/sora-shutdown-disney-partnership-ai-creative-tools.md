@@ -68,6 +68,7 @@ readTime: "9 min read"
 
 <h2>The AI use log, ready to copy</h2>
 <p>The record this article asks for fits in one table per project. Start it on the first day and it costs a line per shot:</p>
+
 <pre><code>AI USE LOG
 
 Project:                 Client:

@@ -113,6 +113,7 @@ Not legal advice.
 
 <h2>EU AI Act explained: the delivery note to copy</h2>
 <p>The law does not hand you a form. This is the one I would attach to any cut that might reach an EU audience. It follows the two duties above: what the tool marked, and what you disclosed. Treat it as your record, not as the disclosure. A private note to the client never reaches the audience, and Article 50(5) asks for clear information to the people exposed, at the latest at first exposure. Article 50(4) covers deep fakes, content that resembles real people, objects, places or events and would falsely appear authentic, and for evidently artistic work it limits the duty to a lighter disclosure. It does not remove it. The legal text itself is <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Regulation (EU) 2024/1689 on EUR-Lex</a>, and Article 50 alone is easier to read at <a href="https://artificialintelligenceact.eu/article/50/" target="_blank" rel="noopener">artificialintelligenceact.eu</a>.</p>
+
 <pre><code>AI DELIVERY NOTE (attach to every cut that may reach an EU audience)
 
 Project: ___________   Cut / version: ___________   Date: ___________

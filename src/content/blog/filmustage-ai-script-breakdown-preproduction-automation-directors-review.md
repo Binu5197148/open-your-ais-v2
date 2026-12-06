@@ -81,6 +81,7 @@ readTime: "8 min read"
 <li><strong>Write down what the scene implies,</strong> using the checklist above. That column is where hand breakdowns beat machines.</li>
 </ol>
 <p>One sheet per scene. Copy this:</p>
+
 <pre><code>SCRIPT BREAKDOWN SHEET
 Project:                 Scene #:        Pages: _/8
 Int / Ext:               Day / Night:

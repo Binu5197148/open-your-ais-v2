@@ -64,6 +64,7 @@ toolVersion: "2026-11"
 
 <h2>Is GPT-6.2 Better Than GPT-6 for Creative Work?</h2>
 <p>Nobody has published an answer, and OpenAI's own launch numbers are about coding, documents and spreadsheets again. The only way to know is the side-by-side from the method above. Here is that test as a block you can paste into two windows, one running the model you use today and one running GPT-6.2 Sol, with the same finished job attached to both.</p>
+
 <pre><code>CONTEXT
 Attached: the original client brief for a job I already delivered,
 plus the final approved version.
