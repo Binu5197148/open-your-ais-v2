@@ -2019,3 +2019,63 @@ https://openyourais.com/blog/davinci-resolve-20-ai-features-production-workflow-
 ```
 
 Feed (lido no Chrome hoje, só leitura): nenhum post novo dele desde o do Adobe MAX (3 semanas). Adobe MAX 6.678 impressões (eram 6.682 ontem, recontagem do LinkedIn), 32 reações, 2 comentários. "Não existe atalho" 8.581 (era 8.580). "IA DEGENERATIVA" 1.932 e parte 2 1.052 (iguais). Cursor 187 (era 186). Toninho 345 (igual). Posts antigos da rotina com link: 69 a 256. Seguidores: 747 (era 746). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs (161 itens na janela até junho, todos de outros canais).
+
+
+## 06/12/2026 (guardião). AGUARDANDO APROVAÇÃO, nada agendado
+
+### LinkedIn, modo 1 (opinião pura, sem link). Entrada pelo número, para não repetir o "fui ler o manual" de ontem. Imagem sugerida: print da seção "Disclosure on Chinese-developed partner models" da página de ajuda da Adobe.
+
+```
+Dez segundos de Seedance 2.5 em 1080p dentro do Adobe Firefly custam 2.300 créditos.
+
+O plano de entrada tem 2.000 por mês.
+
+Mas não é o preço que me incomoda.
+
+Na mesma página de ajuda, lá embaixo, a Adobe escreve com todas as letras: gerar com os modelos chineses exige mandar o seu prompt e os seus arquivos de referência para a empresa que fez o modelo.
+
+São seis. Seedance 2.0, Seedance 2.5 e quatro versões do Kling.
+
+Não é crítica à Adobe. Ela avisa, por escrito, e ainda garante que nada disso treina modelo de ninguém.
+Também não é crítica ao Seedance. É o modelo que eu mais uso, por outro hub.
+
+O problema é o menu.
+No Firefly, o modelo da Adobe e o da ByteDance são duas linhas do mesmo dropdown. Mesma logo em cima. Mesma fatura no fim.
+
+Quem abre um produto Adobe acha que o arquivo fica na Adobe.
+O storyboard do produto que ainda não foi lançado sai pela segunda linha do menu, e ninguém na sala leu a página.
+
+A marca na tela não viaja junto com o arquivo.
+
+Material de cliente sob NDA: quem escolhe o modelo é quem leu o aviso.
+Não quem está no teclado.
+```
+
+### X, modo 3 (entrega, link completo)
+
+```
+The EU AI Act's last Article 50 grace period ended on December 2. Every generative tool offered in the EU now has to mark its output in a machine-readable way.
+
+That mark is not your label.
+
+The Commission's own FAQ says a deepfake disclosure must be visible or audible to a person, without any tool, at first exposure, and that you cannot rely on the mark the provider embedded.
+
+The same FAQ is kinder to film work than most coverage admits: generated backgrounds, effects and standard post are unlikely to pass as authentic to the audience, so they are unlikely to be deepfakes at all.
+
+A three-question test to run on a cut before it leaves the suite:
+
+1. Could a shot pass for a real, or plausibly real, person, place, object or event?
+No: not a deepfake. Yes: go to 2.
+
+2. In this context, would this audience take it as authentic?
+No: background, effects, an audience that expects fiction. Write down why. Yes: go to 3.
+
+3. Is the piece evidently artistic, fictional or satirical?
+Yes: lighter disclosure, in credits or description. Still owed.
+No: clear visible or audible label at first exposure.
+
+Not legal advice. The delivery note to attach to any cut that may reach an EU audience, with the official links:
+https://openyourais.com/blog/eu-ai-act-labelling-rules-filmmakers-director-read/
+```
+
+Feed (lido no Chrome hoje, só leitura): nenhum post novo dele desde o do Adobe MAX (3 semanas). Adobe MAX 6.685 impressões (eram 6.678 ontem), 32 reações, 2 comentários. "Não existe atalho" 8.581 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.052. Cursor 188 (era 187). Toninho 345 (igual). Posts antigos da rotina com link: 79 a 237. Seguidores: 747 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; 159 itens na janela até junho, todos de outros canais (Balba Bossa, Haux, Lit to Watch, Nico's Town).
