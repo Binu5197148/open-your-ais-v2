@@ -1202,3 +1202,69 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   escopo "documentary review, not a hands-on test" e fixa por regra do CLAUDE.md, nao conta.
 - **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 1tb. ProRes
   ja tem quatro usos; descansar ela.
+
+---
+
+## Notas da edicao 15, escritas em 2026-12-07
+
+```
+| 15 | artigo   | 2026-12-07 | A4 | F1 | -   | -     | 1 axenworks | nenhum |
+| 15 | linkedin | AAAA-MM-DD | -  | -  | P6  | 1088  | sim         | nenhum |
+| 15 | x        | AAAA-MM-DD | -  | -  | P7  | 517 (471 na contagem do X) | sim | nenhum |
+```
+
+- **Direto na main**, pela regra de 10/11: worktree limpa sobre `origin/main`, `npm run build` com
+  verify-indexability passando (152 URLs no sitemap, 141 artigos), `site-health` sem bloqueio,
+  push `dab413f` (rebase sobre 42b6c91, que outra rotina empurrou no meio). URL 200 em producao as
+  10h21m53s UTC: https://openyourais.com/blog/5-week-skills-15-the-program-underneath/
+  `id` art-205.
+- **Indexacao NAO solicitada**: Claude in Chrome desconectado nesta execucao. O IndexNow do
+  GitHub Actions roda no push; o sitemap leva o resto.
+- **Abertura A4** (a pergunta sem resposta: o Resolve gratuito 21.1 ainda roda Python pelo menu
+  Scripts?). Duas fontes divergem: a skill do AutoSubs diz que o menu roda em qualquer edicao; o
+  README da davinci-resolve-mcp (commit 68b08b9, L66-L75) relata que no gratuito 21.1 o menu nao
+  lista mais `.py`, so Lua, com base em um relato de usuario. **Fecho F1** (a duvida que ficou:
+  quem avisa a skill quando o programa de baixo muda).
+- **Eixo da semana: o programa de que cada skill depende** (Resolve, Codex/Google Flow, Chrome,
+  jsDelivr/npm, Obsidian aberto). Eixo novo.
+- **As cinco skills**: davinci-resolve-fusion, pasta `.agents/skills` do tmoroney/auto-subs
+  (automacao); kaomei/stickman-video-director (video); JDhruv14/line-art-animation (web e
+  animacao); ddkbs/sketchy (documento e diagrama); obsidianmd/obsidian-skills (organizacao).
+  **Nenhuma do acervo**, decima primeira edicao seguida, mesmo motivo (direitos ou autoria).
+- **Descartadas**: samuelgursky/davinci-resolve-mcp (e servidor MCP, usado so como fonte),
+  bitwize-music-studio/claude-ai-music-skills (depende do Suno, pago), win4r/video-director e
+  artemnovitckii/claude-animation-skills (repetiriam video em codigo), Storybloq (licenca nao
+  identificada), heydamir/unslop (UI web, longe do audiovisual).
+- **Um link para axenworks**, na ficha 3 (line-art-animation), `timecode-calculator`: o script de
+  captura pede contagem de quadros, nao duracao. Sem autobiografia. ProRes descansou.
+- **Vicios**: nenhum. Dois contrastes "X, not Y" do rascunho reescritos antes do build; o
+  "documentary review, not a hands-on test" e frase obrigatoria de escopo.
+- Snapshot unico: 2026-12-07, 10h13m00s a 10h13m02s UTC, `gh` autenticado. 21 URLs do artigo e a
+  capa testadas entre 10h18m04s e 10h18m15s UTC, todas 200.
+- Tom das cinco pegadinhas (trava 8): edicao paga, o runner externo e so Studio e o menu do
+  gratuito 21.1 pode nao listar Python (Resolve); licenca, as 31 musicas sao CC BY 4.0 do Kevin
+  MacLeod e 34 efeitos pedem credito (stickman); setup, "sem npm install" vale so para ler o kit,
+  video pede npm, Chrome e FFmpeg (line-art); atualizacao sozinha, CDN na chat e npx no Code, com
+  zip pinned so para a chat (sketchy); confiabilidade, a CLI sai com status 0 mesmo quando falha
+  (obsidian). Cinco tons.
+- **Regra do contador**: bateu em tudo que contei. 46 arquivos de classe do manual Fusion; 730
+  efeitos + 44 transicoes = 774, 31 musicas, 85 stingers no catalog.json; 18 estilos na galeria
+  (A1 a A9, B1 a B9); 4 modulos em `lib/`; 7 SKILL.md no obsidian-skills.
+- **Comunidade**: Hacker News (Algolia, search_by_date) sem nenhuma historia das cinco; com filtro
+  de data a API devolveu resposta nao JSON. Reddit recusou a requisicao automatizada.
+- **Capa**: pessoa de fone num facho de luz, P&B. A primeira sorteada (photo-1766603065109) ja
+  estava em uso na main (a pasta principal esta defasada, conferir sempre contra origin); a segunda
+  (artista sozinho num palco) foi recusada por lembrar stand-up, claim banido.
+- **Titulo**: "Five Claude Skills and the Program Each One Leans On", 52 caracteres. Descricao 158.
+- **Posts**: em `internal/posts-edicao-15.md`, aguardando aprovacao. Nada agendado.
+
+## Leitura das travas para a edicao 16
+
+- **Aberturas.** A4 acabou de ser gasta: fora ate a 19. A3 fora ate a 18, A9 ate a 17 e
+  obrigatoria ate a 19. A 16 sai de A1, A2, A5, A6, A7, A8 ou A10.
+- **Fechos.** F1 fora ate a 18, F4 ate a 17. F3 volta na 16. A 16 sai de F2, F3, F5 ou F6.
+- **Formatos de post**: publicados so a partir da 14 (P10, P8). Se os da 15 sairem, P6 e P7 ficam
+  fora ate a 18. LinkedIn ainda deve um post abaixo de 400 caracteres na janela de cinco.
+  X ainda deve um abaixo de 200.
+- **Trava 7.** LinkedIn da 15 abre com verbo, X com nome proprio.
+- **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 1tb.
