@@ -1,10 +1,10 @@
 ---
 id: "art-179"
 title: "Why Blender MCP Changes Film Previs Forever"
-description: "Blender MCP now sets up Claude, Codex and Cursor in one command. Why the job worth giving it is blockout, how to connect it, and the security risk first."
+description: "Blender MCP now turns a grey blockout into video and connects to Claude or Codex in one command. How to connect it, the risk, and what to approve first."
 pubDate: "2026-09-02"
-updatedDate: "2026-11-21"
-toolVersion: "2026-11"
+updatedDate: "2026-12-07"
+toolVersion: "2026-12"
 category: "Workflow"
 tags:
   - "Blender"
@@ -21,6 +21,8 @@ featured: false
 ---
 
 <!-- Refresh 2026-10-13: install section added for the open-source MCP for Blender (github.com/ahujasid/blender-mcp, package now mcp-for-blender) and for the Higgsfield add-on and bridge (Blender 5.1+, Higgsfield credits). Security notes taken from the repository README. -->
+
+<p><em>Updated December 7, 2026. The open-source MCP for Blender is now at version 2.5.0 (December 4, <a href="https://pypi.org/project/mcp-for-blender/" target="_blank" rel="noopener">PyPI</a>). The big change came in 2.4.0 on November 29: it can now turn the animation seen through your scene camera into a realistic video with MiniMax H3 Max, and finish a camera frame into a still with Nano Banana. That is the blockout-to-picture step this piece said was not the headline, and it gets its own section below, including why you should still approve the move on the grey version. Since 2.5.0 the paid Premium option bills in credits instead of a fixed number of generations. Still an analysis of the documentation, not a test.</em></p>
 
 <p><em>Updated November 21, 2026. The open-source MCP for Blender is at version 2.3.1 (November 18) and its GitHub repository was renamed to ahujasid/mcp-for-blender. Since October it gained a one-command setup that configures Claude Desktop, Claude Code, Codex, Cursor and other clients for you, the add-on now starts its server when Blender opens, and it added Tripo, World Labs Gaussian-splat worlds (Blender 5.3 or later) and a paid Premium option for model generation. The install section below is rewritten to match, and now answers how to connect it to Codex. The security warning still stands: the README still says the socket has no authentication or encryption.</em></p>
 
@@ -57,7 +59,7 @@ featured: false
 <h2>What It Does Not Replace</h2>
 <p>A blockout is not an asset. Nothing in the blockout workflow I am describing gives you a finished model, a clean topology, a rig you would trust in a hero shot, or lighting that survives a grade. The people who do that work are still doing that work, and if anything they get handed a better brief, because the camera is already decided when the scene reaches them.</p>
 <p>There is also a failure mode worth naming. Plain language is precise about intent and vague about scale. Ask for a room and you will get a room, but the door will be the wrong height and you will not notice until the character walks through it. Fix the scale by hand early, before you build anything on top of it. The reblock is fast, which tempts you to regenerate instead of correct, and regenerating a wrong assumption gives you the same wrong assumption in a new shape.</p>
-<p>And the thing this does not touch at all is the decision. Which move serves the scene. Where the cut wants to be. Whether the shot is saying what the script asked it to say. I wrote about this when I <a href="/blog/higgsfield-cinema-studio-ai-director-control-review/">tested Higgsfield Cinema Studio on three commercial scenarios</a>, and the finding has not moved: the tool is very good at giving you more options and completely uninterested in which one is right.</p>
+<p>And the thing this does not touch at all is the decision. Which move serves the scene. Where the cut wants to be. Whether the shot is saying what the script asked it to say. I wrote about this in my <a href="/blog/higgsfield-cinema-studio-ai-director-control-review/">analysis of Higgsfield Cinema Studio</a>, and the finding has not moved: the tool is very good at giving you more options and completely uninterested in which one is right.</p>
 
 <h2>How Do You Install Blender MCP with Claude?</h2>
 <p>There are two different things called Blender MCP, and the searches mix them up.</p>
@@ -92,6 +94,23 @@ claude mcp add blender uvx mcp-for-blender
 <p>The second is Higgsfield's add-on, the one this piece is about. It needs Blender 5.1 or later on Windows or macOS. You download the zip from Higgsfield, drag it onto an open Blender window without unzipping, and sign in on the bar that appears over the viewport. To let Claude act inside the open scene, you add <code>bridge.higgsfield.ai/mcp</code> as a connector in Claude and sign in. Generations spend Higgsfield credits, the same pool as the web platform, and the cost shows on the button before you run it.</p>
 <p>Now the warning, and it is not a formality. The open-source server includes a tool that runs arbitrary Python inside Blender, and its socket has no authentication or encryption. Anyone who can reach that port can run code on your machine. Keep it on localhost, save your file before you let an agent touch it, and consider the optional safe mode, <code>BLENDER_MCP_SAFE_MODE=1</code>. It checks every script before it runs and blocks risky code, such as reading or writing files directly, running other programs or reaching the network. It is a script check, not a full sandbox: the README says normal Blender work, including saving, import and export, still goes through. The README also says a minimal anonymous usage record is sent by default unless you set <code>DISABLE_TELEMETRY=true</code>.</p>
 <p>For blockout you will never miss what safe mode blocks. Grey boxes do not need the network.</p>
+
+<h2>Can Blender MCP turn a blockout into a video?</h2>
+<p>Yes, since version 2.4.0. The project's <a href="https://github.com/ahujasid/mcp-for-blender#images-and-video-falai" target="_blank" rel="noopener">README</a> describes two new tools. <code>generate_video</code> renders what your scene camera sees as a quick flat-shaded layout clip, up to 15 seconds, and sends it to <a href="https://fal.ai/models/minimax/h3-max/3d-to-video" target="_blank" rel="noopener">MiniMax H3 Max on fal.ai</a>, which returns a realistic video that is meant to keep the camera, the motion, the timing and the placement. <code>generate_image</code> does the same for a single frame with Google's Nano Banana. Both are saved as files in a <code>generated</code> folder next to the .blend; nothing is added to your scene.</p>
+<p>Two details in the documentation matter more than the feature list. First, before any video the agent is told to show you a style frame and key frames to approve, and to ask for the resolution: 480p, 768p or 1080p. Second, fal's own model page says it plainly: "exact geometry, camera paths, and motion are not guaranteed."</p>
+<p>Read that second line as a director. The grey layout is the truth about the move. The realistic video is a guess dressed on top of it. So the order does not change: approve the camera in grey boxes, where a wrong lens or a blocked subject is obvious, and only then pay for the picture. If you approve the move by watching the H3 version, you are approving whatever the model decided to keep.</p>
+<p>It runs two ways. Through Premium, with no key of your own, it spends Premium credits. Or with your own fal.ai key: tick <strong>Images (Nano Banana)</strong> and <strong>Video (H3)</strong> under <strong>3D Blockout to Video</strong> in the add-on sidebar, pick a resolution and paste the key. fal prices the model per request and per token; its own example puts a 5 second 16:9 clip at 768p, with your reference images, at about $0.96. Check that page before a batch, because prices move.</p>
+<p>A request you can paste into Claude once the scene is blocked:</p>
+
+<pre><code>The camera move on Camera_A is approved in grey. Do not change the scene or the camera.
+1. Render one frame from Camera_A at the start, middle and end of the move.
+2. Turn the middle frame into a realistic style frame with generate_image:
+   [describe the location, light and time of day in one line].
+3. Show me the three frames and the style frame. Wait for my approval.
+4. After I approve, run generate_video at 480p first, using the style frame as the look reference.
+5. Tell me where the video drifted from the grey layout: camera height, lens, subject position.</code></pre>
+
+<p>Step five is the one that earns its place. You are not asking the agent whether the video is good. You are asking it to list where the picture stopped obeying the blockout, so you can decide whether the drift matters.</p>
 
 <h2>The Part That Changes</h2>
 <p>Cheap previs is a bigger deal than a new model release, and it will get a fraction of the attention, because it is not photogenic. Nobody makes a launch video about grey boxes.</p>
