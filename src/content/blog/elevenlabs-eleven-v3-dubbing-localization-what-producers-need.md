@@ -1,10 +1,10 @@
 ---
 id: "art-084"
-title: "Why TV Producers Can't Use ElevenLabs Yet"
-description: "ElevenLabs dubbing gives you a preview, not a master: stereo at most, no lip sync. Where Dubbing v2 ships for ads, where broadcast QC stops it, and how."
+title: "ElevenLabs Dubbing: Why It's Not Professional Grade"
+description: "ElevenLabs dubbing hands you a preview, not a master: stereo at most, no lip sync. Where Dubbing v2 works, where broadcast QC stops it, and the subtitle fix."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-23"
-toolVersion: "2026-11"
+updatedDate: "2026-12-07"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "ElevenLabs"
@@ -21,6 +21,8 @@ readTime: "8 min read"
 <p><em>Updated October 5, 2026. This piece describes Eleven v3 as it stood in March 2026. On September 28, 2026 ElevenLabs released Eleven v4 and v4 Turbo, now its current speech models, with more than 90 languages, and professional voice cloning now covers every language in the v4 family. The 70+ figure below is the v3 number. The sync and QC argument has not changed: a new model does not remove the review pass. Sources: <a href="https://elevenlabs.io/blog/eleven-v4" target="_blank" rel="noopener">ElevenLabs, Eleven v4</a> | <a href="https://elevenlabs.io/docs/changelog/2026/9/28" target="_blank" rel="noopener">ElevenLabs changelog, September 28, 2026</a>.</em></p>
 
 <p><em>Updated October 26, 2026. This is a documentary analysis built on ElevenLabs' published documentation, not a hands-on test of the current release. What changed in dubbing itself: <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">the dubbing guide</a>, re-read today, says Dubbing v2 is the default model, covers 90+ languages, and now lets you edit the transcript and translation and regenerate a single segment in the web interface. Dubbing Studio, the older editor, is in maintenance mode and receives critical bug fixes only. The step-by-step section near the end reflects that state.</em></p>
+
+<p><em>Updated December 7, 2026. Rechecked today: the <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">dubbing guide</a> still says 90+ languages, still says Dubbing Studio is in maintenance mode, and still says dubbing does not include lip sync. Nothing on dubbing in the changelog after November 9. One change from the <a href="https://elevenlabs.io/docs/changelog/2026/10/26" target="_blank" rel="noopener">October 26 changelog</a> was missing here and now sits in the steps below: the dubbing project menu downloads target-language transcripts as JSON, and as WebVTT subtitles for recent dubs. The same entry marks the older dubbing API endpoints as deprecated. Still a reading of the documentation, not a test.</em></p>
 
 <p><em>Updated November 23, 2026. No new dubbing model since October: Dubbing v2 is still the default and the <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">dubbing guide</a>, re-read today, still says 90+ languages. Two things are new in this piece. First, three limits the guide states in plain words and that I had not quoted: the dubbed video is a preview and not a production master, audio is stereo at most, and dubbing does not include lip sync. They get their own section below, because they are the real answer to the headline. Second, small changes from the <a href="https://elevenlabs.io/docs/changelog/2026/11/9" target="_blank" rel="noopener">November 9 changelog</a>: a source shorter than 0.1 seconds is now rejected before any charge, a target language that cannot start is marked as failed instead of hanging as pending, and the old manual mode only appears when you pick Dubbing v1. Still a reading of the documentation, not a test.</em></p>
 
@@ -48,15 +50,16 @@ readTime: "8 min read"
 <p>The variable is not whether AI dubbing reaches broadcast quality. It will. The variable is how quickly your production pipeline is positioned to integrate it when it does. The production companies that have piloted the tools now will move faster than those building from scratch when the quality threshold is crossed.</p>
 
 <h2>How to do ElevenLabs dubbing, step by step</h2>
-<p>This is the sequence as ElevenLabs documents it on October 26, 2026. Menu names can move between releases, so treat the <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">official dubbing guide</a> as the reference when something looks different.</p>
+<p>This is the sequence as ElevenLabs documents it on December 7, 2026. Menu names can move between releases, so treat the <a href="https://elevenlabs.io/docs/product-guides/products/dubbing" target="_blank" rel="noopener">official dubbing guide</a> as the reference when something looks different.</p>
 <ol>
 <li><strong>Check the plan before the upload.</strong> Dubbing exists on every plan, including free, but free dubs carry a watermark that cannot be removed. For anything a client will see, that alone decides the plan.</li>
 <li><strong>Prepare the file inside the limits.</strong> On the website, a Dubbing v2 upload has to stay under 2 GB and under 180 minutes, both at once. Long-form work gets split before it gets uploaded.</li>
 <li><strong>Create the dub with the default model.</strong> Dubbing v2 is selected by default. Pick the source language explicitly rather than trusting detection, then pick the target languages.</li>
 <li><strong>Read the transcript before you listen.</strong> Product names, people's names and brand terms are where errors start. Fixing the source text first saves you from correcting the same mistake in every language.</li>
 <li><strong>Fix the line, not the whole dub.</strong> In the v2 interface you can change the transcript or the translation of one segment and regenerate only that segment. This is the feature that turns a dub into a deliverable, because the client note is always about one line.</li>
+<li><strong>Take the subtitles with the dub.</strong> From the dubbing project menu, download the target-language transcript as WebVTT (offered for recent dubs) or as JSON. A subtitle file in each language is the cheapest safety net for a market where the dubbed voice does not land, and it is the one deliverable from this chain that a broadcaster can check line by line.</li>
 <li><strong>Do the sync pass with a person.</strong> Timing and lip sync on picture are still a human review step for anything above social delivery. Budget that time even when the generation took minutes.</li>
-<li><strong>Know the API boundary.</strong> Creating and downloading dubs through the API works on all plans. Editing segments through the API is documented as Enterprise only.</li>
+<li><strong>Know the API boundary.</strong> Creating and downloading dubs through the API works on all plans. Editing segments through the API is documented as Enterprise only. Since October 26 the older <code>/v1/dubbing</code> endpoints outside <code>/v1/dubbing/project</code> are marked deprecated, so a new integration should start from the project endpoints.</li>
 </ol>
 <p>If you need the older line-by-line editor, Dubbing Studio is still reachable by choosing the v1 model, but ElevenLabs states it is in maintenance mode. Planning a recurring client workflow around a tool in maintenance mode is a risk worth naming in the quote. For where voice cloning fits in the same chain, see <a href="/blog/elevenlabs-voice-ai-voice-id-review-2026/">the voice cloning review</a>, and for what the free alternative on YouTube cannot do, <a href="/blog/youtube-ai-dubbing-27-languages-what-it-cannot-do/">the piece on YouTube auto dubbing</a>.</p>
 
