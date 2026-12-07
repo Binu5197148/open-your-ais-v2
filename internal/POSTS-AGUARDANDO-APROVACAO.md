@@ -2079,3 +2079,39 @@ https://openyourais.com/blog/eu-ai-act-labelling-rules-filmmakers-director-read/
 ```
 
 Feed (lido no Chrome hoje, só leitura): nenhum post novo dele desde o do Adobe MAX (3 semanas). Adobe MAX 6.685 impressões (eram 6.678 ontem), 32 reações, 2 comentários. "Não existe atalho" 8.581 (igual). "IA DEGENERATIVA" 1.933 e parte 2 1.052. Cursor 188 (era 187). Toninho 345 (igual). Posts antigos da rotina com link: 79 a 237. Seguidores: 747 (igual). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs; 159 itens na janela até junho, todos de outros canais (Balba Bossa, Haux, Lit to Watch, Nico's Town).
+
+## 07/12/2026 (guardião), aguardando aprovação do texto exato
+
+LinkedIn pessoal, modo 1 (opinião pura, sem link). Imagem sugerida: frame cinza do blockout ao lado do frame "realista" com a câmera fora do lugar.
+
+```
+A ferramenta que transforma blockout cinza em vídeo realista saiu na semana passada, dentro do Blender.
+
+E a página do próprio modelo avisa: geometria, trajetória de câmera e movimento não são garantidos.
+
+Ou seja.
+
+O cinza é a verdade sobre o movimento.
+O vídeo bonito é um palpite vestido por cima.
+
+Se você aprova a câmera olhando o vídeo bonito, você está aprovando o que a máquina resolveu manter.
+
+Aprova no cinza.
+Depois paga pela imagem.
+
+Diretor decide o movimento. A máquina só pinta.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Blender MCP 2.4 now turns a grey blockout into a realistic video (MiniMax H3 Max via fal.ai).
+
+fal's own model page says it: exact geometry, camera paths and motion are not guaranteed.
+
+So approve the camera move in grey boxes. Then pay for the picture.
+
+I wrote the setup (Claude or Codex, one command), the security warning, and a 5-step request you can paste into Claude that makes the agent list where the video drifted from your blockout:
+
+https://openyourais.com/blog/blender-mcp-claude-blockout-previs-director-workflow/
+```
