@@ -1,10 +1,10 @@
 ---
 id: "art-106"
-title: "Why You Should Still Use LTX-Video 2.3"
-description: "LTX 2.3 did not bring 4K or audio, LTX-2 did. What 2.3 changed, how to run it in ComfyUI, and when a working 2.3 pipeline beats jumping to LTX 2.5."
+title: "The LTX-Video 2.3 Myth You Need to Know"
+description: "LTX 2.3 never brought 4K or audio, LTX-2 did. What 2.3 changed, how to run it in ComfyUI or in LTX Desktop without nodes, and when it still beats LTX 2.5."
 pubDate: "2026-03-28"
-updatedDate: "2026-10-24"
-toolVersion: "2026-10"
+updatedDate: "2026-12-08"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "LTX-Video"
@@ -20,7 +20,9 @@ readTime: "8 min read"
 featured: true
 ---
 
-<p><em>Corrected and updated October 24, 2026. The March version of this article said LTX 2.3 added native 4K and synchronized audio. That was wrong. Both arrived with LTX-2, announced by Lightricks in October 2025 with open weights in January 2026. The March text also described hands-on tests that are not documented anywhere, so those passages were removed. What follows is a documentary analysis of the release notes and model card, not a benchmark. LTX 2.5, released in August 2026, is now the current Lightricks model.</em></p>
+<!-- Refresh 2026-12-08 (guardiao): LTX Desktop README on GitHub and the LTX API changelog read today. LTX 2.5 Fast is now the default local model in LTX Desktop; LTX 2.3 Fast stays selectable; 2.3 Pro is API only. No newer LTX base model than 2.5 found. -->
+
+<p><em>Updated December 8, 2026: added how to run LTX 2.3 without ComfyUI, from the LTX Desktop documentation. LTX 2.5 is still the newest Lightricks base model as of today. Corrected and updated October 24, 2026. The March version of this article said LTX 2.3 added native 4K and synchronized audio. That was wrong. Both arrived with LTX-2, announced by Lightricks in October 2025 with open weights in January 2026. The March text also described hands-on tests that are not documented anywhere, so those passages were removed. What follows is a documentary analysis of the release notes and model card, not a benchmark. LTX 2.5, released in August 2026, is now the current Lightricks model.</em></p>
 
 <h2>What LTX 2.3 changed</h2>
 
@@ -74,10 +76,33 @@ featured: true
 
 <p>A practical rule for the prompt: describe what happens in time, in order, the way you would brief a camera operator. The improved connector in 2.3 is specifically about following timing and motion, so a prompt that says what happens first, then second, then third is using the model for what it got better at. My own <a href="/blog/cinematography-vocabulary-ai-video-prompts-director-guide/">cinematography vocabulary guide</a> has the shot language that works across these models.</p>
 
+<h2>Can you use LTX 2.3 without ComfyUI?</h2>
+
+<p>Yes, and it is the question people search most after "how to use LTX 2.3." Lightricks shipped a second way in on the same day as the model: <a href="https://ltx.io/blog/ltx-2-3-release" target="_blank" rel="noopener">LTX Desktop</a>, a free, open source video app that runs the model on your own machine, no node graph. What its <a href="https://github.com/Lightricks/LTX-Desktop" target="_blank" rel="noopener">GitHub documentation</a> says today, read on December 8, 2026:</p>
+
+<ul>
+<li><strong>Which model it runs.</strong> LTX 2.5 Fast is now the default local model. LTX 2.3 Fast is listed as the previous generation and runs the same tools; you pick it in each tool's Model menu. The Pro versions of both are API only.</li>
+<li><strong>Windows and Linux.</strong> An NVIDIA card with CUDA, 24 GB of VRAM or more recommended, 32 GB preferred. The app checks for 9 GiB of VRAM on an fp8-capable card before it allows local generation, and the documentation says it does not recommend running below the recommended specs.</li>
+<li><strong>Mac.</strong> Apple Silicon on macOS 26, 48 GB of memory for every local job, 32 GB as the advertised minimum. Macs under 24 GB and Intel Macs only get the hosted API.</li>
+<li><strong>Disk.</strong> Plan for well over 100 GB once you add LoRAs; the documentation mentions up to 160 GB.</li>
+<li><strong>Privacy.</strong> Generation stays on your machine. Prompts and media leave it only when you turn on an optional cloud feature, such as API text encoding.</li>
+</ul>
+
+<p>That answers the "8 GB" question honestly: neither ComfyUI nor LTX Desktop turns an 8 GB card into a comfortable LTX machine. Below the floor, the practical route is the hosted one. The <a href="https://docs.ltx.io/api-changelog/2026/3/5" target="_blank" rel="noopener">LTX API changelog of March 5</a> made 2.3 the default API model, in a Pro variant that covers audio-to-video, retake and extend, and a Fast variant. You pay per generation instead of buying a card.</p>
+
+<p>A short decision, to paste into your project notes:</p>
+
+<pre><code>LTX 2.3: WHERE TO RUN IT
+NVIDIA 24 GB+ and you like nodes      -> ComfyUI + Comfy-Org/ltx-2.3 + LTXVideo nodes
+NVIDIA 24 GB+ and you want an app     -> LTX Desktop, pick "LTX 2.3 Fast" in the Model menu
+Apple Silicon 32-48 GB, macOS 26      -> LTX Desktop, shorter clips at 1440p and 4K
+Smaller card, Intel Mac, or a laptop  -> LTX API (ltx-2-3-pro or the Fast variant), pay per clip
+Before any paid job                   -> read the LTX-2 Community License on the model card</code></pre>
+
 <h2>The pace is the story, but read the version numbers</h2>
 
 <p>LTX went from LTX-2 to 2.3 to 2.5 in about ten months. That pace does not mean you rebuild every quarter. It means you keep the model name in one place in your pipeline, you read release notes for what changed rather than what is being announced, and you test the new version on a real shot before it touches a client delivery.</p>
 
 <p>The March version of this page got that wrong in the most ordinary way: it took a version number as proof of a new feature. The correction is the lesson. The tool moved fast. The checking has to move with it.</p>
 
-<p><em>Sources: <a href="https://huggingface.co/Lightricks/LTX-2.3" target="_blank" rel="noopener">Lightricks/LTX-2.3 model card</a> | <a href="https://rits.shanghai.nyu.edu/ai/ltx-2-3-sharper-video-native-portrait-and-cleaner-audio-in-lightricks-latest-open-source-model/" target="_blank" rel="noopener">NYU Shanghai RITS on LTX-2.3</a> | <a href="https://www.vp-land.com/stories/lightricks-releases-ltx-2-3-open-source-video-model-with-sharper-detail-and-native-vertical-format" target="_blank" rel="noopener">VP Land, March 7, 2026</a> | <a href="https://www.opensourceforu.com/2025/10/lightricks-launches-ltx-2-to-democratise-4k-ai-video-production/" target="_blank" rel="noopener">LTX-2 announcement coverage, October 2025</a> | <a href="https://arxiv.org/abs/2603.04379" target="_blank" rel="noopener">Helios paper, arXiv 2603.04379</a> | <a href="https://comfyui-wiki.com/en/news/2026-08-11-ltx-2-5-open-weights-release" target="_blank" rel="noopener">ComfyUI wiki, LTX-2.5 release</a></em></p>
+<p><em>Sources: <a href="https://huggingface.co/Lightricks/LTX-2.3" target="_blank" rel="noopener">Lightricks/LTX-2.3 model card</a> | <a href="https://rits.shanghai.nyu.edu/ai/ltx-2-3-sharper-video-native-portrait-and-cleaner-audio-in-lightricks-latest-open-source-model/" target="_blank" rel="noopener">NYU Shanghai RITS on LTX-2.3</a> | <a href="https://www.vp-land.com/stories/lightricks-releases-ltx-2-3-open-source-video-model-with-sharper-detail-and-native-vertical-format" target="_blank" rel="noopener">VP Land, March 7, 2026</a> | <a href="https://www.opensourceforu.com/2025/10/lightricks-launches-ltx-2-to-democratise-4k-ai-video-production/" target="_blank" rel="noopener">LTX-2 announcement coverage, October 2025</a> | <a href="https://arxiv.org/abs/2603.04379" target="_blank" rel="noopener">Helios paper, arXiv 2603.04379</a> | <a href="https://comfyui-wiki.com/en/news/2026-08-11-ltx-2-5-open-weights-release" target="_blank" rel="noopener">ComfyUI wiki, LTX-2.5 release</a> | <a href="https://ltx.io/blog/ltx-2-3-release" target="_blank" rel="noopener">Lightricks, LTX-2.3 and LTX Desktop</a> | <a href="https://github.com/Lightricks/LTX-Desktop" target="_blank" rel="noopener">LTX Desktop on GitHub</a> | <a href="https://docs.ltx.io/api-changelog/2026/3/5" target="_blank" rel="noopener">LTX API changelog, March 5, 2026</a></em></p>
