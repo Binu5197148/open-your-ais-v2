@@ -2115,3 +2115,48 @@ I wrote the setup (Claude or Codex, one command), the security warning, and a 5-
 
 https://openyourais.com/blog/blender-mcp-claude-blockout-previs-director-workflow/
 ```
+
+## 08/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje: Firefly/Seedance (07/12) 114 impressões; 5 Week Skills ed. 14 com lnkd.in 62; Adobe MAX (3 semanas, sem link) 6.688 segue a referência.
+
+LinkedIn pessoal, modo 1 (opinião pura, sem link). Imagem sugerida: print da página de preço do Max, com as quatro linhas do que ele compra marcadas.
+
+```
+O Perplexity Max custa 200 dólares por mês.
+
+Fui ler o que esse dinheiro compra, na página deles.
+Mais limite. Mais arquivo e app gerado. Acesso antecipado. Suporte prioritário.
+
+Nenhuma linha diz que a resposta fica mais certa.
+
+E o problema de buscador com IA é o mesmo no plano grátis e no de 200: um parágrafo confiante, com uma citação que não diz o que o parágrafo diz.
+
+Isso nenhum plano resolve.
+Resolve abrir as duas fontes que seguram a frase principal e ler.
+
+Dez segundos. De graça.
+
+200 dólares compram volume.
+No que acreditar continua sendo decisão sua.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Perplexity Max is $200 a month. Read the plan page: higher limits, more file and app creation, early access, priority support.
+
+Nothing on that list makes an answer more accurate.
+
+The fix is free. After any answer you plan to act on, in Perplexity or Google AI Mode, paste this:
+
+"For each factual claim in your last answer:
+1. Quote the exact sentence from the cited source that supports it.
+2. Give the publication or update date of that source.
+3. Say whether the source is primary or secondary.
+4. Flag any claim you cannot support with a direct quote.
+Do not add new claims."
+
+Full breakdown of every Perplexity plan as of December 2026, and when Max is worth it:
+https://openyourais.com/blog/perplexity-vs-google-search-2026/
+```
