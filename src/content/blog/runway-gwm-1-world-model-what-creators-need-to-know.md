@@ -1,10 +1,10 @@
 ---
 id: "art-072"
-title: "Can You Use Runway GWM-1? The Reality Check"
-description: "Runway's world model in November 2026: Characters is on sale, Worlds 2 is still a 720p preview behind a form, and the newest release went to robots, not film."
+title: "Runway GWM-1 Is Not A Video Generator"
+description: "Runway GWM-1 is a world model, not a clip generator. What that means, what you can use in December 2026, why Worlds 2 is still gated, and a brief to ask for it."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-22"
-toolVersion: "2026-11"
+updatedDate: "2026-12-08"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Runway"
@@ -19,11 +19,12 @@ readTime: "9 min read"
 
 <section class="article-note note-correction">
 <h2>Update</h2>
+<p>Updated Dec 8, 2026: the <a href="https://runway.com/research/introducing-gwm-worlds-2" target="_blank" rel="noopener">GWM Worlds 2 page</a> still calls it a research preview today, and it still says real-time generation "trades fidelity for speed." No newer world model release from Runway was found since Praxis-1. The first section now answers the question people search most on this topic: what a world model is.</p>
 <p>Updated Nov 22, 2026: two things were rechecked on Runway's own pages today. First, GWM Worlds 2 is still a research preview and the only way in is still the contact form, eleven weeks after the announcement. Second, Runway's newest world model release is not for film at all: <a href="https://runway.com/research/introducing-praxis-1" target="_blank" rel="noopener">Praxis-1</a>, an open-weight model for controlling real robots, became available on November 11. A new section below reads what that says about where the company's world model effort is going, and there is now an access brief to copy if you want to ask for Worlds 2.</p>
 <p>Updated Oct 12, 2026: this piece first ran in March, when GWM-1 was mostly a research announcement. Since then GWM Avatars shipped as Runway Characters on the Runway API and web app, and on September 3 Runway announced GWM Worlds 2 as a research preview. The availability section below now describes that state, and a new section answers whether you can use the world model today. Runway is not part of the author's current production stack: this is a documentary analysis of Runway's own pages, and nothing here was tested for the article. An earlier version described the location-scouting idea as part of the author's workflow; that wording was corrected.</p>
 </section>
 
-<h2>A World Model Is Not a Video Generator</h2>
+<h2>What Is a World Model? Not a Video Generator</h2>
 <p>When Runway announced GWM-1, most coverage framed it as a video generation upgrade. It is not. Understanding the difference matters if you want to figure out where it fits in a production workflow.</p>
 <p>A video generator takes a prompt and produces a clip. You get output, you evaluate it, you generate again if needed. The process is linear and disconnected: each generation is independent.</p>
 <p>A world model builds an internal representation of an environment and uses it to simulate what happens next based on actions and inputs. It is persistent, interactive, and controllable in real time. You are not generating a clip. You are navigating a simulated space.</p>
