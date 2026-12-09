@@ -1,9 +1,10 @@
 ---
 id: "art-200"
-title: "GPT Image 2.6: A Director's Take on New Features"
-description: "GPT Image 2.6 adds SVG, animated GIF, a complexity dial and edits you mark with a circle. What each one does, the limits in the docs, and a field sheet to copy."
+title: "GPT Image 2.6: A Deep Dive Into OpenAI's Update"
+description: "GPT Image 2.6 adds SVG, animated GIF, a complexity dial and circle edits. How to use it in ChatGPT, the API and Claude, the limits, and a field sheet to copy."
 pubDate: "2026-11-20"
-toolVersion: "2026-11"
+updatedDate: "2026-12-09"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "GPT Image 2.6"
@@ -20,6 +21,8 @@ readTime: "7 min read"
 <p>GPT Image 2.6 came out on November 4, 2026, as two models, Sunburst and Flare. The API changelog gives it one sentence: adjustable complexity, SVG generation, animated GIF generation, and markup-guided editing.</p>
 
 <p>This is a reading of OpenAI's documentation, opened on November 20, 2026, and of one trade report from launch day. I have not run the model for this article and nothing below is a test result. GPT Image is the model I reach for inside Higgsfield when a frame needs text that survives, so I read the pages with one question: of the four new things, which one changes a working day?</p>
+
+<p><em>Checked again on December 9, 2026.</em> The changelog has no image entry after November 4, so 2.6 is still the newest image model in the API, and its model page still lists no dated snapshot. One thing did happen in between: on December 1 OpenAI shut down gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest, and the deprecations page names 2.6 as the replacement for all three. If an old script of yours stopped answering this month, that is why.</p>
 
 <p>My answer is not the one in the headlines. The GIF and the SVG got the coverage. The circle is the one I would use.</p>
 
@@ -104,6 +107,16 @@ GIF          (generations or edits)
 
 <p>Official pages: the <a href="https://platform.openai.com/docs/guides/image-generation" target="_blank" rel="noopener">image generation guide</a>, the <a href="https://platform.openai.com/docs/models/gpt-image-2.6-sunburst" target="_blank" rel="noopener">Sunburst model page</a> and the <a href="https://platform.openai.com/docs/models/gpt-image-2.6-flare" target="_blank" rel="noopener">Flare model page</a>.</p>
 
+<h2>How do you use GPT Image 2.6 in Claude?</h2>
+
+<p>You do not install it. Claude has no OpenAI image model of its own, so the question people type, how to install GPT Image 2.6 in Claude, has a different answer from the one it expects. You connect a service that already carries the model, and Claude calls it for you.</p>
+
+<p>The one I use is Higgsfield. Its connector goes into Claude's settings as a custom connector, you sign in to your Higgsfield account once, and from then on you ask in plain language and name the model in the request. <a href="https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP" target="_blank" rel="noopener">Higgsfield's own guide</a> lists GPT Image 2.6 among the image models Claude reaches this way, next to Nano Banana Pro. The image is paid in Higgsfield credits, not by your Claude plan and not on an OpenAI bill. The setup steps, the credit math and the rules I paste before spending are in <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the Higgsfield MCP piece</a>.</p>
+
+<p>Two cautions before you expect the whole table above. A hub decides which of the model's fields it passes through, so confirm the format you want, SVG or GIF, is offered there before you plan around it. And the circle edit is documented for OpenAI's own edits endpoint. Whether a hub passes the markup layer along is the hub's choice, so check before you promise a client that round trip.</p>
+
+<p>And free? In ChatGPT, the Free plan includes image creation with its own limit. <a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq" target="_blank" rel="noopener">OpenAI's help page</a>, as read on December 9, 2026, does not print the number. It says tools such as image creation have separate limits and that ChatGPT shows when you can try again. It does not name which image model the Free plan runs, so I will not name it either.</p>
+
 <h2>Three lines the launch coverage skipped</h2>
 
 <p><strong>There is no dated snapshot.</strong> The 2.5 model page lists two names, the alias and <code>gpt-image-2.5-sunburst-2026-09-08</code>. The 2.6 page lists only the alias. A dated snapshot is how you pin a model so the same request behaves the same way next month. Without one, the name stays and what is behind it can move. If a look has to hold across a campaign, write the date next to every file.</p>
@@ -122,12 +135,14 @@ GIF          (generations or edits)
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Read November 20, 2026. This is a documentary analysis. No image was generated for this article.</p>
+<p>Read November 20, 2026, and checked again on December 9, 2026. This is a documentary analysis. No image was generated for this article.</p>
 <ol>
 <li>Release date and feature list: <a href="https://platform.openai.com/docs/changelog" target="_blank" rel="noopener">OpenAI API changelog</a>, entry of November 4, 2026; corroborated by <a href="https://www.marktechpost.com/2026/11/04/openai-gpt-image-2-6-flare-sunburst/" target="_blank" rel="noopener">MarkTechPost, November 4, 2026</a>, which is also the source for the 50 percent and six second figures, attributed there to OpenAI.</li>
 <li>Complexity levels and default, markup layer rules, SVG and GIF fields and limits, the Limitations list and cost notes: <a href="https://platform.openai.com/docs/guides/image-generation" target="_blank" rel="noopener">OpenAI image generation guide</a>.</li>
 <li>Token rates: <a href="https://platform.openai.com/docs/pricing" target="_blank" rel="noopener">OpenAI pricing page</a> and the two model pages linked above.</li>
 <li>Snapshots and Batch support: the GPT-Image-2.6 Sunburst and Flare model pages compared with the <a href="https://platform.openai.com/docs/models/gpt-image-2.5-sunburst" target="_blank" rel="noopener">GPT-Image-2.5 Sunburst model page</a>.</li>
-<li>Shutdown date for gpt-image-2: <a href="https://platform.openai.com/docs/deprecations" target="_blank" rel="noopener">OpenAI deprecations page</a>.</li>
+<li>Shutdown date for gpt-image-2, and the December 1 shutdown of gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest: <a href="https://platform.openai.com/docs/deprecations" target="_blank" rel="noopener">OpenAI deprecations page</a>.</li>
+<li>GPT Image 2.6 inside Claude through a connector: <a href="https://higgsfield.ai/blog/Generate-AI-Videos-From-Claude-with-Higgsfield-MCP" target="_blank" rel="noopener">Higgsfield, Generate AI Videos From Claude with Higgsfield MCP</a>.</li>
+<li>Free plan wording: <a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq" target="_blank" rel="noopener">OpenAI Help Center, ChatGPT Free Tier FAQ</a>.</li>
 </ol>
 </section>
