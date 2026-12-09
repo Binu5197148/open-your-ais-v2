@@ -1,10 +1,10 @@
 ---
 id: "art-196"
-title: "Claude Animation Skills Explained: Paid vs Free"
-description: "No single Claude animation skill exists. Four tools use the name: which to install for 3D, 2D or maps, what each licence costs, and a brief to paste."
+title: "Claude Animation Skill Breakdown: Don't Pay Until You Watch"
+description: "Four tools answer to the name Claude animation skill. Which to install for 3D, 2D or maps, what each licence costs, and a SKILL.md to make your own."
 pubDate: "2026-11-11"
-updatedDate: "2026-11-23"
-toolVersion: "2026-11"
+updatedDate: "2026-12-09"
+toolVersion: "2026-12"
 category: "Workflow"
 tags:
   - "Claude Code"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1595292340185-f8a3c5e8b593?ixid=M3
 author: "Ulisses Balbino"
 readTime: "9 min read"
 ---
+
+<p><em>Updated December 9, 2026. Still the same four tools, and the access rule did not move: Anthropic's <a href="https://claude.com/pricing" target="_blank" rel="noopener">pricing page</a> marks Claude Motion (beta) as No on Free, Pro and both Max plans and Yes on Team and Enterprise today. The claude-animation-skill repository is at 212 stars, still with four commits, all from September 23. What changed is the question. The most typed search on this subject is now how to make a Claude animation skill of your own, so there is a new section for that near the end, with a file to copy.</em></p>
 
 <p><em>Updated November 23, 2026. Nothing was replaced since November 11, so the four tools below are still the four. What I rechecked today: Anthropic's own <a href="https://claude.com/pricing" target="_blank" rel="noopener">pricing page</a> still marks Claude Motion (beta) as No on Free, Pro and both Max plans, and Yes on Team and Enterprise. The claude-animation-skill repository went from 143 to 183 stars and still has four commits, the last one pushed on September 23. Remotion and HyperFrames both shipped new releases this morning. One section is new, because most people who search this want a specific kind of animation: 3D, 2D, stickman or a map.</em></p>
 
@@ -127,6 +129,51 @@ Beats:
 Rules: nothing moves without a reason. Ease in and out on every move.
 Hold the last frame for 1.5 seconds. Show me a preview before rendering.</code></pre>
 
+<h2>How do you make your own Claude animation skill?</h2>
+
+<p>You do not build an engine. The three projects above already did that work. What you make is the thin part on top: a file that tells Claude your format, your style and your rules, so you stop retyping them in every prompt.</p>
+
+<p>Anthropic's <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">skills documentation</a> gives the whole recipe in two parts. A skill is a folder with a file named <code>SKILL.md</code> inside. The file opens with a short header, a name and a description that tells Claude when to use it, and below the header you write the instructions in plain language. A personal skill lives in <code>~/.claude/skills/</code>, in a folder of its own, and the folder name becomes the command you type.</p>
+
+<ol>
+  <li><strong>Install one engine first.</strong> Pick it from the table above. Your skill will lean on it.</li>
+  <li><strong>Make the folder.</strong> In the terminal: <code>mkdir -p ~/.claude/skills/house-animation</code></li>
+  <li><strong>Save the file below</strong> in that folder as <code>SKILL.md</code>, and fill in the brackets.</li>
+  <li><strong>Open Claude Code and ask for an animation,</strong> or type <code>/house-animation</code>. The documentation says Claude Code watches that folder, so an edit to the file is picked up without a restart.</li>
+</ol>
+
+<pre><code>---
+name: house-animation
+description: Makes short animated videos in our house style. Use when the user asks for an animation, a motion graphic, an explainer or an animated short.
+---
+
+# House animation
+
+Engine: use the [Remotion / HyperFrames / claude-animation] skill
+that is already installed. Do not mix engines.
+
+Before writing any code, ask for:
+1. The one sentence the viewer should understand at the end
+2. Format and length (default 1080x1920, 30 fps, 15 seconds)
+3. A beat list with a start and an end second for each beat
+
+House style:
+- Two colors plus white: [#hex] and [#hex]
+- One typeface: [name]
+- Look: [flat shapes / hand-drawn ink / stickman]
+- No stock icons
+
+Rules:
+- Nothing moves without a reason
+- Ease in and out on every move
+- Hold the last frame for 1.5 seconds
+- Show a preview and wait for approval before the full render
+- In a revision, change only what was asked</code></pre>
+
+<p>One limit from the same documentation: a personal skill is on your machine, so it does not follow you into Cowork or cloud sessions. For those, the page explains how to enable the skill on your account or commit it to the project's repository.</p>
+
+<p>Look at what that file is made of. No code. A format, a palette, a typeface and five rules about restraint. That is why two people with the same engine get different films, and it is the part no download gives you.</p>
+
 <h2>The skill gives you motion. It does not give you an idea.</h2>
 
 <p>Watch five of the viral videos in a row and you will see the problem. The same stickman. The same map zoom. The same "what if" premise with a different country in the title. The skill is free, so everyone installed it, and everyone asked it for the first thing that came to mind.</p>
@@ -139,5 +186,5 @@ Hold the last frame for 1.5 seconds. Show me a preview before rendering.</code><
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Read on November 11, 2026. Remotion skills, install commands and skill list: remotion.dev/docs/ai/skills. Remotion licence terms: LICENSE.md in the remotion-dev/remotion repository. HyperFrames description, licence, install commands, requirements and the Pro marking on two core skills: the README at github.com/heygen-com/hyperframes. claude-animation-skill description, licence, requirements, star and commit counts: the repository page at github.com/buildwithhanif/claude-animation-skill, as shown that day. Claude Motion launch date, how it works and plan availability: Digital Trends and TestingCatalog, both dated October 8, 2026; I did not find the feature on a personal plan to confirm it first hand. View count for the YouTube tutorial is the public counter on November 11. No skill was installed or run for this article. Rechecked on November 23, 2026: the plan comparison table at claude.com/pricing for Claude Motion; star and commit counts on the claude-animation-skill repository; the Three.js and 3D lines in the HyperFrames README; remotion.dev/docs/three and the maps skill description at remotion.dev/docs/ai/skills. The three READMEs were searched for the words Roblox and stick, with no result.</p>
+<p>Read on November 11, 2026. Remotion skills, install commands and skill list: remotion.dev/docs/ai/skills. Remotion licence terms: LICENSE.md in the remotion-dev/remotion repository. HyperFrames description, licence, install commands, requirements and the Pro marking on two core skills: the README at github.com/heygen-com/hyperframes. claude-animation-skill description, licence, requirements, star and commit counts: the repository page at github.com/buildwithhanif/claude-animation-skill, as shown that day. Claude Motion launch date, how it works and plan availability: Digital Trends and TestingCatalog, both dated October 8, 2026; I did not find the feature on a personal plan to confirm it first hand. View count for the YouTube tutorial is the public counter on November 11. No skill was installed or run for this article. Rechecked on November 23, 2026: the plan comparison table at claude.com/pricing for Claude Motion; star and commit counts on the claude-animation-skill repository; the Three.js and 3D lines in the HyperFrames README; remotion.dev/docs/three and the maps skill description at remotion.dev/docs/ai/skills. The three READMEs were searched for the words Roblox and stick, with no result. Rechecked on December 9, 2026: claude.com/pricing for Claude Motion; the claude-animation-skill repository through the GitHub API (212 stars, four commits, last push September 23, 2026, MIT); and, for the section on making your own skill, the folder location, the SKILL.md header, the command name, live change detection and the Cowork and cloud limit in Anthropic's skills documentation at code.claude.com/docs/en/skills.</p>
 </section>
