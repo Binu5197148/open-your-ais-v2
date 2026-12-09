@@ -2160,3 +2160,59 @@ Do not add new claims."
 Full breakdown of every Perplexity plan as of December 2026, and when Max is worth it:
 https://openyourais.com/blog/perplexity-vs-google-search-2026/
 ```
+
+## 09/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed NÃO lido hoje: a janela do Chrome que respondeu abriu o LinkedIn na tela de cadastro, sem sessão. Referência continua a leitura de 08/12 (Adobe MAX sem link 6.688; posts com lnkd.in 62 a 114). Postiz conferido: nenhum post futuro no LinkedIn pessoal, na página Open Your AIs nem no X.
+
+LinkedIn pessoal, modo 1 (opinião pura, sem link). Imagem sugerida: print do campo "duration" na documentação da Alibaba, com "Defaults to -1" marcado.
+
+```
+A Alibaba lançou o HappyWan. 45 segundos de vídeo com som numa geração só.
+
+Todo mundo está repetindo o 45.
+
+Eu fui ler a documentação. Tem um campo chamado duração.
+Se você não preenche, o valor é -1.
+Menos um quer dizer: o modelo escolhe quanto tempo dura o plano.
+
+O segundo campo é a resolução. Vazio, ele vai para 1080p, o mais caro.
+
+Junta os dois. Um pedido só com texto pode voltar com 45 segundos em 1080p.
+Pela tabela deles, 9 dólares. Num take que ninguém dimensionou.
+
+Não é o dinheiro que me incomoda.
+
+Quanto tempo dura um plano é a decisão mais antiga do cinema.
+Dois segundos a mais num rosto e a cena é sobre dúvida.
+Dois a menos e é sobre fuga.
+
+O padrão de fábrica entrega isso para a máquina antes de alguém ver um frame.
+
+O modelo já segura 45 segundos.
+Saber por que o plano tem 45 e não 12 continua sendo de quem dirige.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+HappyWan, Alibaba's new video model, makes 45 seconds with sound in one request.
+
+Read the API reference before you send anything. Three fields have defaults that set the bill:
+
+duration: default -1. The model picks the length, anywhere from 2 to 45 seconds.
+resolution: default 1080P, the most expensive tier.
+audio: default on.
+
+A prompt with nothing else can come back as 45 seconds at 1080p. At Alibaba's list price of $0.20 a second, that is $9 for a take you did not size.
+
+Three more lines from the price page:
+The fast version (happywan-prime) costs about 40% more per second.
+Input video is billed too, so editing a 45 second clip costs $18. Trim to the 5 seconds that are wrong and it is $2.
+No free quota. On Higgsfield it is paid plans only.
+
+And the result link lasts 24 hours.
+
+Settings sheet to copy before your first request, every number sourced:
+https://openyourais.com/blog/happywan-45-second-video-what-one-take-costs/
+```
