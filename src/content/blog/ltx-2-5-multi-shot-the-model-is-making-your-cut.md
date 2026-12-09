@@ -1,10 +1,10 @@
 ---
 id: "art-169"
-title: "LTX 2.5: Why a Cut Is an Argument"
-description: "LTX 2.5 returns several connected shots in one pass, so the model picks your cut. How to install it locally, what changed by November, and when to cut by hand."
+title: "Don't Use LTX 2.5 Like This (Use This Instead)"
+description: "LTX 2.5 multi-shot picks your cut for you. Use start and end frames and the new Keyframes workflow instead, plus local install steps and hardware limits."
 pubDate: "2026-08-21"
-updatedDate: "2026-11-20"
-toolVersion: "2026-11"
+updatedDate: "2026-12-09"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "LTX 2.5"
@@ -20,6 +20,7 @@ readTime: "7 min read"
 
 <section class="article-note note-correction">
 <h2>Update</h2>
+<p>Updated Dec 9, 2026: still no newer base model. The newest entry on the Lightricks page on Hugging Face is the marking pack from October 28. LTX Desktop is now at 1.3.3, published on November 23, which added a Keyframes workflow and a Context option for Extend and Retake. The hardware lines in the README read the same today. There is a new section near the end on how to keep the cut in your own hands, which is what the title promises.</p>
 <p>Updated Nov 20, 2026: LTX 2.5 is still the current Lightricks model. I checked the Lightricks page on Hugging Face today and there is no newer base model, only tools around this one. Three things changed since the October note. Lightricks shipped LTX Desktop 1.3.2 on November 11, a free open-source app that installs and runs LTX 2.5 on your own machine, and this article now has the install steps and the hardware it asks for. The family of official LoRAs grew again. And on October 28 Lightricks published an opt-in invisible watermark pack for video and audio. The argument about the cut is unchanged.</p>
 </section>
 
@@ -107,9 +108,9 @@ readTime: "7 min read"
 
 <h2>How do you install LTX 2.5 locally?</h2>
 
-<p>Since October there is a route that does not start with a node graph. <a href="https://github.com/Lightricks/LTX-Desktop" target="_blank" rel="noopener">LTX Desktop</a> is Lightricks' own open-source app, Apache 2.0, and version 1.3.2 came out on November 11, 2026. I have not installed it for this article. These steps and numbers are from its README as it reads today.</p>
+<p>Since October there is a route that does not start with a node graph. <a href="https://github.com/Lightricks/LTX-Desktop" target="_blank" rel="noopener">LTX Desktop</a> is Lightricks' own open-source app, Apache 2.0, and version 1.3.3 came out on November 23, 2026. I have not installed it for this article. These steps and numbers are from its README as it reads today.</p>
 
-<pre><code>INSTALL LTX 2.5 LOCALLY WITH LTX DESKTOP (README, read 2026-11-20)
+<pre><code>INSTALL LTX 2.5 LOCALLY WITH LTX DESKTOP (README, read 2026-12-09)
 
 1. Check the machine first
    Windows or Linux:  NVIDIA GPU, 24 GB VRAM or more (32 GB recommended)
@@ -131,9 +132,32 @@ readTime: "7 min read"
 
 <p>The other October addition is quieter. Lightricks published a <a href="https://huggingface.co/Lightricks/LTX-2-Marking" target="_blank" rel="noopener">marking pack</a> on October 28: invisible watermarks for video frames and for audio, off unless you switch them on. Its own page says the marks are not cryptographic signatures and that a missing mark does not prove a clip was not generated. So it is a courtesy to whoever receives your file, not a proof. I went through what survives an export in <a href="/blog/ai-video-watermark-rules-what-your-export-deletes/">the piece on watermark rules</a>.</p>
 
+<h2>How do you use LTX 2.5 and still make it feel like a film?</h2>
+
+<p>By taking the timing back. The multi-shot pass chooses where each shot ends. Two tools in LTX Desktop hand that choice to you, and both are in the official notes.</p>
+
+<p>The first has been in the app for months. Image to Video takes a start frame and an optional end frame, and the <a href="https://github.com/Lightricks/LTX-Desktop/blob/main/docs/tools-and-options.md" target="_blank" rel="noopener">tools guide</a> describes it in one line: it animates a still image, or interpolates between two frames. A shot with a fixed first and last image is a shot whose beginning and end you decided. The release note for version 1.2.6 adds one condition: the last frame is not available with Auto duration, so you type the length too. That is the other half of the cut.</p>
+
+<p>The second is new. <a href="https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.3.3" target="_blank" rel="noopener">Version 1.3.3</a>, published on November 23, 2026, added Keyframes: you set images at chosen points in time and the app builds the video between them. It sits on Home, under Workflows. The note is two sentences long, and the tools guide had no entry for it when I read it on December 9, so I cannot tell you how many keyframes it takes or how long the clip can run. I have not used it. What the description does tell you is what kind of tool it is. You place the beats on a clock and the model fills the road between them. Multi-shot is the reverse: you describe the road and the model places the beats.</p>
+
+<pre><code>LTX 2.5, KEEP THE CUT
+(LTX Desktop release notes and tools guide, read 2026-12-09)
+
+1. One shot per generation. Do not ask for the sequence in one pass
+2. Image to Video: set the start frame, set the end frame
+3. Turn Auto duration off and type the length (the end frame needs it)
+4. For a beat inside the shot: Home, Workflows, Keyframes (v1.3.3).
+   Place the image at the second where the beat should land
+5. Export each shot on its own and cut them in your editor
+6. Extend and Retake: leave Context on Long. Short is faster
+   and the note says it can drift from the rest of the clip</code></pre>
+
+<p>Step 5 is the one that makes it a film. The others only make sure there is something of yours to cut.</p>
+
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
 <p>Facts verified August 21, 2026 against two or more independent sources per claim.</p>
+<p>Rechecked December 9, 2026: <a href="https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.3.3" target="_blank" rel="noopener">LTX Desktop v1.3.3 release note</a> (November 23, 2026: Keyframes, Context option), the <a href="https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.2.6" target="_blank" rel="noopener">v1.2.6 release note</a> (last frame not available with Auto duration), the <a href="https://github.com/Lightricks/LTX-Desktop/blob/main/docs/tools-and-options.md" target="_blank" rel="noopener">tools and options guide</a>, the README hardware table, and the Lightricks model list on Hugging Face sorted by creation date. Nothing was installed or run for this update.</p>
 <p>Rechecked November 20, 2026: <a href="https://github.com/Lightricks/LTX-Desktop" target="_blank" rel="noopener">LTX Desktop README</a> and <a href="https://github.com/Lightricks/LTX-Desktop/releases" target="_blank" rel="noopener">release list</a> (v1.3.2, November 11, 2026), the <a href="https://huggingface.co/Lightricks">Lightricks model list on Hugging Face</a> sorted by last change, and the <a href="https://huggingface.co/Lightricks/LTX-2-Marking" target="_blank" rel="noopener">LTX-2 Marking Pack page</a> (created October 28, 2026). Nothing was installed or run for this update.</p>
 <p>Rechecked October 6, 2026. Links: <a href="https://blog.comfy.org/">ComfyUI blog</a>, <a href="https://comfyui-wiki.com/en/news/2026-08-11-ltx-2-5-open-weights-release">ComfyUI Wiki release note for LTX-2.5</a>, <a href="https://huggingface.co/Lightricks/LTX-2.5">Lightricks/LTX-2.5 on Hugging Face</a>, <a href="https://github.com/Lightricks/ComfyUI-LTXVideo">ComfyUI-LTXVideo on GitHub</a>. This is a documentary analysis: the model was not benchmarked for this article.</p>
 <ol>
