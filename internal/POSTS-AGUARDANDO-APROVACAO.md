@@ -2216,3 +2216,58 @@ And the result link lasts 24 hours.
 Settings sheet to copy before your first request, every number sourced:
 https://openyourais.com/blog/happywan-45-second-video-what-one-take-costs/
 ```
+
+## 10/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed NÃO lido hoje: o LinkedIn pediu verificação no aplicativo (tela de desafio de login). Referência continua a leitura de 08/12. Postiz conferido: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs (só Balba Bossa, Haux e Lit to Watch na fila).
+
+LinkedIn pessoal, modo 1 (opinião pura, sem link). Imagem sugerida: print da página "Claude & MCP" da Colourlab com a frase do overwrite marcada.
+
+```
+A Colourlab colocou um servidor MCP no Colourlab Ai 4.
+
+Na prática: você escreve para o Claude "busca minha timeline do Resolve, balanceia os planos e devolve".
+Segundo eles, essa sequência já funciona hoje.
+
+Eu uso o Claude como orquestrador de quase tudo. Então li a página inteira.
+
+Tem uma frase lá que vale mais que o recurso:
+devolver para o Resolve sobrescreve a cor dos planos afetados.
+
+Sobrescreve.
+
+Balancear é a parte chata da cor e eu quero mais é que a máquina faça.
+Branco, exposição, contraste. Ótimo.
+
+Mas a cor que está naquela timeline pode ser a única que o cliente aprovou.
+
+O agente não sabe disso.
+Quem sabe é você.
+
+A regra é velha, de ilha de edição: duplica a timeline antes.
+E manda o agente listar o que vai sobrescrever e esperar o seu ok.
+
+A máquina balanceia.
+Decidir o que pode ser apagado continua sendo de quem dirige.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Colourlab Ai 4 now has an MCP server. With Resolve Studio connected, Claude can fetch your timeline, balance the clips and push the result back.
+
+One line on their own page matters more than the feature: pushing overwrites the grade on the affected clips.
+
+So before you let an agent touch a timeline:
+Duplicate it in Resolve first.
+Ask the agent to list every clip it will overwrite and wait for your OK.
+
+What else changed this month:
+Colourlab sells the desktop app alone now, from $29 a month, or the Suite at $49 with six Resolve plug-ins.
+The one-click Balance is back inside Resolve as a plug-in, Suite only.
+14 day trial, no card.
+Magic Mask in Resolve is still Studio only, $295, and has a new Render in Place option that caches the tracked mask so the grade stays real time.
+
+Step by step for Magic Mask, the two-line prompt for the MCP pass, and every price with its source:
+https://openyourais.com/blog/ai-color-grading-davinci-resolve-colourlab-production-guide/
+```
