@@ -1,10 +1,10 @@
 ---
 id: "art-183"
-title: "Higgsfield Genjutsu vs Lite: Which Should You Pick?"
+title: "Genjutsu vs Genjutsu Lite: Which Should You Pick?"
 description: "Higgsfield Genjutsu at 1080p now costs about $14.70 per clip. How to use it step by step, Genjutsu vs Lite, the new prices, and how to run it from Claude."
 pubDate: "2026-09-08"
-updatedDate: "2026-11-24"
-toolVersion: "2026-11"
+updatedDate: "2026-12-10"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI Tools"
@@ -16,6 +16,8 @@ author: "Ulisses Balbino"
 readTime: "9 min read"
 featured: true
 ---
+
+<p><strong>Update, December 10, 2026:</strong> no new prices or models since November. Higgsfield's guide is still the November 2 version and its changelog has nothing newer on Genjutsu, so the table below is the current one. New here: a section on swapping more than one character, a question the guide does not answer.</p>
 
 <p><strong>Update, November 24, 2026:</strong> the prices moved, and the 1080p tier is the one that moved most. Higgsfield's <a href="https://higgsfield.ai/blog/higgsfield-genjutsu" target="_blank" rel="noopener">Genjutsu guide</a>, with prices checked by Higgsfield on November 2, now lists a 15 second Motion Transfer at 45 credits at 480p, 105 at 720p and 300 at 1080p, about $2.21, $5.15 and $14.70. In September the 1080p clip was about $7.20. Object Swap now costs slightly more than Motion Transfer, and Lite is 96 credits at 720p and 192 at 1080p, so it is no longer "about a third" of the full model at 720p: it is about 9 percent cheaper there and about a third cheaper at 1080p. The guide also adds 20 ready made Styles inside Motion Transfer and says both Genjutsu and Lite run through the Higgsfield MCP connector, so you can drive them from Claude. The price sections and the steps below are rewritten for that, and there is a new section on running it from Claude. Still no paid job run on Genjutsu for this piece.</p>
 
@@ -82,6 +84,21 @@ featured: true
 <p>No. Neither model is listed as free. Both run on Higgsfield's credit system, and each generation shows its credit cost before you confirm it. The cheapest documented path is the full model at 480p, 45 credits or about $2.21 for fifteen seconds. Lite does not render at 480p, so it is not the cheapest entry, whatever the "faster and cheaper" label suggests. Free credits from promotions or plan trials can cover a few tests, but those offers rotate, so check the <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">pricing page</a> on the day rather than trusting a video that promised free Genjutsu last month.</p>
 
 <p>If what you want is a free way to learn the idea, the closest thing is to practise with clips you already generated. Genjutsu accepts AI footage as input, so the source costs nothing extra. The spend is only the recast.</p>
+
+<h2>Can Higgsfield Genjutsu swap multiple characters?</h2>
+
+<p>Higgsfield does not say. I read the <a href="https://higgsfield.ai/blog/higgsfield-genjutsu" target="_blank" rel="noopener">guide</a> again on December 10, 2026, and it is still the November 2 version. It describes Object Swap as replacing "the object or element you specify", in the singular, and it allows up to 30 reference images per generation. Nowhere does it promise that two or three people in the same shot can each become someone else in one pass. So nobody should sell you that as a feature, and I will not either.</p>
+
+<p>What I would do on a two-person shot, as a method and not as a tested result:</p>
+
+<ol>
+<li><strong>One person per pass.</strong> Swap the first character, approve it at 480p, then use that render as the source for the second swap. You pay twice, at the cheapest tier, and you always know which change broke what.</li>
+<li><strong>Name each person by position, not by description.</strong> "The man on the left" survives a costume change better than "the man in the blue jacket", which is exactly the thing you are changing.</li>
+<li><strong>Keep the references in separate sets.</strong> Mixing both casts in one upload is the fastest way to get one face on two bodies.</li>
+<li><strong>If both people must change at once, use Motion Transfer instead.</strong> It rebuilds the scene around the motion, so the whole cast is new by design. You lose the original faces, which may be the point.</li>
+</ol>
+
+<p>Before a client job, run the two-pass version once on a test clip. If Higgsfield publishes a multi-character mode, this section changes.</p>
 
 <h2>How do you use Higgsfield Genjutsu from Claude?</h2>
 
