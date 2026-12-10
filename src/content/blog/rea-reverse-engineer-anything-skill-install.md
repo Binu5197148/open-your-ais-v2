@@ -1,10 +1,10 @@
 ---
 id: "art-189"
-title: "Reverse Engineer Anything with REA: Is it Worth It?"
-description: "Download the REA skill free and see how to use Reverse Engineer Anything in Claude Code, Codex or OpenCode. Updated for version 6.10.1, with my worry."
+title: "Is the REA Skill Worth It? (Honest Breakdown)"
+description: "Download the REA skill free and set up Reverse Engineer Anything in Claude Code, Codex or OpenCode. Updated for 7.1.0, with Windows answered, plus my worry."
 pubDate: "2026-10-13"
-updatedDate: "2026-11-23"
-toolVersion: "2026-11"
+updatedDate: "2026-12-10"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Claude Code"
@@ -17,6 +17,8 @@ readTime: "7 min read"
 ---
 
 <!-- Published Oct 13, 2026 -->
+
+<p><em>Updated December 10, 2026. The npm package is now at <a href="https://github.com/morluto/rea/releases">version 7.1.0</a>, published December 9, and the repository shows 495,194 stars and 119,201 forks. Version 7.0.0, on November 30, changed how big answers arrive: when a result is too large, REA can return a summary and keep the complete evidence for the agent to page through, and you ask for <code>detail: "complete"</code> when you want everything inline. The install command and the Node.js versions did not change. A new section answers the question I get most after this one: does it work on Windows.</em></p>
 
 <p><em>Updated November 23, 2026. REA moved fast since I wrote this. The npm package is at version 6.10.1, published November 20, and the <a href="https://github.com/morluto/rea">repository</a> shows 474,775 stars and 115,734 forks today. The supported Node.js versions got stricter, setup now covers 42 agents including OpenCode and Antigravity, and Kuna joined Hopper, Ghidra and IDA as an engine for native apps. Three sections near the end are new: how to use it, whether it is free, and which agents it works with. My test below is still the one from October 13, on version 6.4.0. I did not run it again for this update.</em></p>
 
@@ -128,6 +130,20 @@ Do not build anything yet. Wait for my go.
 <p>The cost shows up on the native side. Hopper and IDA are commercial products with their own licenses, and the README says in bold that you must legally obtain them and that REA grants no license, key or activation. Ghidra is free. So "free" is accurate for the tool, and incomplete if your target is a compiled Mac or Windows app and you have no disassembler.</p>
 
 <p>If you only want the instructions without the MCP server, the <a href="https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md#skill-only-installation">installation guide</a> has a skill-only route: <code>npx skills add morluto/rea --skill reverse-engineer-anything</code>. It installs the agent instructions and references. It does not register the tools.</p>
+
+<h2>Can REA reverse engineer a Windows app?</h2>
+
+<p>REA itself runs on Windows, macOS and Linux, and the <a href="https://rea.tools/faq/">official FAQ</a> says so in one word: yes. What changes from system to system is the disassembler behind it, and that is where a Windows app gets complicated.</p>
+
+<ul>
+  <li><strong>Hopper</strong> runs on macOS and Linux only. It is the one setup offers to install for you, so on a Windows machine that offer does not help.</li>
+  <li><strong>Ghidra</strong> is free. The <a href="https://rea.tools/guides/ghidra-ida-ai-agent/">Ghidra and IDA guide</a> asks for Ghidra 12.2 or newer with a 64-bit JDK 25 or newer, and calls the Windows x64 support experimental.</li>
+  <li><strong>IDA</strong> is commercial. REA works with an installation you already own and does not install or license it.</li>
+</ul>
+
+<p>A Windows program can also be studied from a Mac or a Linux machine, because the file is the target, not the system it runs on. The same guide walks through a full native investigation of a 1996 Windows game. The disclaimer still applies: a program you own, a purpose the law and the license allow.</p>
+
+<p>And the question that usually comes right after: REA does not upload your app. The FAQ says the analysis happens on your own computer. What does leave the machine is the conversation, because your agent sends your questions and what it reads to the company that runs the model. Keep private files out of the chat unless you are fine with that.</p>
 
 <h2>Does REA work with Codex, OpenCode or Antigravity?</h2>
 
