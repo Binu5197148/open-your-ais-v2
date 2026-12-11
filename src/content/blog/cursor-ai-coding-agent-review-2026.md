@@ -1,10 +1,10 @@
 ---
 id: "art-055"
-title: "Don't Switch to Cursor AI Until You Read This"
-description: "Cursor now ships inside one Grok and X plan, Claude costs extra and OpenAI got a reprieve. Current prices, the $8 trap, how to use it and a switch checklist."
+title: "Is Grok Build Worth It? The Truth About the New Pricing"
+description: "Cursor is now Grok Build, and OpenAI models stay after the December 2 deal. Current prices, the $8 Grok-only trap, how to use it, how to cancel, a checklist."
 pubDate: "2026-03-02"
-updatedDate: "2026-11-27"
-toolVersion: "2026-11"
+updatedDate: "2026-12-11"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Cursor"
@@ -20,18 +20,23 @@ readTime: "6 min read"
 
 <!-- Update 2026-11-27 (guardiao): OpenAI page updated Nov 12 says access was temporarily extended beyond Nov 12; OpenAI help center lists own API key, Codex extension and gateways; cursor.com/docs/models still lists GPT-5.6 Sol, Terra and Luna; pricing page reread, unchanged; changelog Nov 5 live apps, Nov 6 voice chat. -->
 
+<!-- Update 2026-12-11 (guardiao): OpenAI announcement page updated Dec 2 (new agreement with SpaceX, models stay in "Grok Build (formerly Cursor)", Astra access expanded), confirmed by TechCrunch Dec 2; rename to Grok Build on Nov 30 per Wikipedia and the "Cursor is now Grok Build" banner on cursor.com; pricing page reread Dec 11, plan prices unchanged, cancel at least 24 hours before renewal; changelog Dec 7 multiplayer cloud agents (@Build in Slack and Microsoft Teams). -->
+
+<p><em>Update, December 11, 2026: two things changed since the last update. On November 30, the Cursor app was renamed Grok Build, and cursor.com now opens with the line "Cursor is now Grok Build". On December 2, OpenAI dropped the cutoff altogether: it announced a new agreement with SpaceX that keeps its models available in Grok Build and expands access to its Astra models. Plan prices on the pricing page are the same as in October. The sections below now use the new name where it matters and add how to cancel.</em></p>
+
 <p><em>Update, November 27, 2026: the OpenAI cutoff did not happen on schedule. On November 12, OpenAI updated its own announcement to say it had temporarily extended Cursor's access to its models beyond that date, with no new end date. Cursor's model docs still list GPT-5.6 Sol, Terra and Luna today. Prices on cursor.com are unchanged since October. This piece now adds a step-by-step section on how to use Cursor AI and two November features.</em></p>
 
 <p><em>Updated October 14, 2026. This piece was rewritten. The earlier hands-on claims could not be substantiated and have been removed. This article is a documentary analysis of Cursor as it stands today, from its own pages and the reporting linked at the end. Two things changed this year that matter more than any feature: who owns Cursor, and how you pay for it.</em></p>
 
-<h2>Cursor AI in November 2026: what changed</h2>
+<h2>Cursor is now Grok Build: what changed by December 2026</h2>
 <p>Cursor is still the same idea it was in March: a code editor forked from VS Code, with agents that read your whole project and change several files at once. What changed is everything around it.</p>
 <p>SpaceX agreed in June to buy Anysphere, the company behind Cursor, for 60 billion dollars, and the deal closed in August. On August 28, OpenAI told SpaceX it would wind down its contract and cut Cursor off from its models on November 12, 2026, saying it could not be confident its technology would be used within its terms. Cursor's CEO, Michael Truell, said OpenAI models were about 5 percent of user traffic, and that Anthropic, Google and Grok models stay available.</p>
-<p>November 12 came and went without the cut. OpenAI added a line to its announcement that day saying it had temporarily extended Cursor's access beyond November 12 and would share updates. So the risk did not go away, it lost its date. OpenAI's help center lists three ways to keep its models in Cursor whatever happens: your own OpenAI API key in local Chat and Agent, billed at API prices, the Codex extension inside the editor, or a gateway such as Amazon Bedrock or Azure.</p>
+<p>November 12 came and went without the cut. OpenAI added a line to its announcement that day saying it had temporarily extended Cursor's access. Then, on December 2, it reversed the decision. Its announcement now says it reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, expands access to its Astra models, and puts stronger protections on how the models and their outputs can be used. TechCrunch reported the same day that OpenAI had changed its mind altogether. If you held off on the editor because of the cutoff, that reason is gone. The other workarounds in OpenAI's help center, your own API key, the Codex extension or a gateway such as Amazon Bedrock or Azure, still exist, but they are no longer an emergency.</p>
+<p>The name changed too. On November 30, the Cursor app was renamed Grok Build. It is the same editor, the same agents and the same company, Anysphere, now part of SpaceXAI. The domain is still cursor.com, and the latest changelog entries already say Grok Build.</p>
 <p>Then, this week, the price list stopped being a Cursor price list. On October 12 and 13, SpaceXAI launched one subscription that bundles Grok, Cursor and X Premium. The pricing page at cursor.com now sells that bundle.</p>
 
 <h2>How much does Cursor cost now?</h2>
-<p>Read on the official page on October 14, 2026, and reread on November 27 with no change:</p>
+<p>Read on the official page on October 14, 2026, and reread on November 27 and December 11 with no change to the plan prices:</p>
 <ul>
 <li><strong>Free, $0.</strong> Limited AI usage, including limited agent requests.</li>
 <li><strong>Plus, $8 a month.</strong> A shared usage pool, but only Grok models.</li>
@@ -48,7 +53,7 @@ readTime: "6 min read"
 
 <h2>What Cursor does well</h2>
 <p>The documented strengths have not moved. Cursor indexes the project, so an instruction can touch every file it needs. Agent mode plans a multi-file change and shows you the diff before anything lands. Tab completion predicts from context, not from a generic pattern.</p>
-<p>The recent changelog points in one direction, toward agents that work while you are not watching. September brought Cursor Projects, a beta in which one agent coordinates others on multi-month work, and a Security Review bot that flags exploitable bugs on pull requests. On October 6 Cursor added remote control of local agents from its iOS app. On October 13 its Origin product opened an app marketplace. In November it went further: on November 5 cloud agents started building and deploying live apps, with a database, login and a shareable link, and on November 6 Cursor added voice chat with agents, running on Grok Voice, so you can describe a change out loud and hear progress while the agent works.</p>
+<p>The recent changelog points in one direction, toward agents that work while you are not watching. September brought Cursor Projects, a beta in which one agent coordinates others on multi-month work, and a Security Review bot that flags exploitable bugs on pull requests. On October 6 Cursor added remote control of local agents from its iOS app. On October 13 its Origin product opened an app marketplace. In November it went further: on November 5 cloud agents started building and deploying live apps, with a database, login and a shareable link, and on November 6 Cursor added voice chat with agents, running on Grok Voice, so you can describe a change out loud and hear progress while the agent works. On December 7, the first changelog entry under the new name made cloud agents multiplayer by default: mention @Build in a Slack or Microsoft Teams thread, or @cursor on a GitHub pull request, and teammates can add context or steer the agent while it runs, under team-owned service accounts that use each person's own login and billing.</p>
 
 <h2>How do you use Cursor AI?</h2>
 <p>The most searched question about Cursor is the simplest one. This is the order that keeps the first week cheap and the code reviewable, based on Cursor's own docs:</p>
@@ -63,7 +68,10 @@ readTime: "6 min read"
 </ol>
 <p>If what you want is a website, the second most searched question, the same order applies: describe the pages, let the agent scaffold, and review before you publish. The new live apps feature can host it for you, which is convenient and is also one more piece of your work living inside one company's subscription.</p>
 
-<h2>Is Cursor AI worth it?</h2>
+<h2>How do you cancel a Cursor AI subscription?</h2>
+<p>It is one of the most searched questions about the product, and the answer on the pricing page is short: you can cancel anytime, at least 24 hours before renewal, to avoid the next charge. Two details are worth knowing before you click. If you moved an old Cursor plan into the unified Grok, Cursor and X subscription, that unification is described as permanent, so canceling ends the bundle, not just the editor. And third-party model usage is billed separately from the plan, so check the usage charges for the current period before you assume the last bill is the plan price.</p>
+
+<h2>Is Grok Build worth it?</h2>
 <p>That depends less on the editor than on your tolerance for one company owning the whole stack: the editor, the default model, and now the subscription that also sells you a social network. The tool did not get worse this year. The ground under it moved twice, and both moves were decided far from the people writing code.</p>
 <p>I have written about this pattern from the film side, when <a href="/blog/sora-api-shutdown-platform-dependency-filmmakers/">Sora's API shut down and took people's pipelines with it</a>. The lesson transfers exactly. If a model switch, a price change or a contract dispute between two companies can stop your work, you do not own your workflow. You rent it.</p>
 <p>That is the reason I build with tools I can swap. This site runs on Claude Code and Codex side by side, and the part that holds the work together is not either agent. It is the <a href="/blog/claude-code-agents-gauntlet-loop-verification/">verification loop that checks whatever the agent produced</a>. Swap the agent and the loop still catches the same mistakes.</p>
@@ -71,7 +79,7 @@ readTime: "6 min read"
 
 <h2>Before you switch to the new plan: a checklist</h2>
 <ol>
-<li><strong>List the models you use every week.</strong> If any of them is from OpenAI, the November 12 date was extended with no new end date, so set up your own API key or the Codex extension now instead of waiting for the notice. If it is Claude or another third party, price it at API list rates, on top of the plan.</li>
+<li><strong>List the models you use every week.</strong> If any of them is from OpenAI, the December 2 agreement keeps them in Grok Build, but they are still third-party models, billed on top of the plan. If it is Claude or another third party, price it at API list rates, on top of the plan.</li>
 <li><strong>Check your current plan before you unify.</strong> The switch is described as permanent. Compare your real monthly usage with the weekly pool, not the monthly price.</li>
 <li><strong>Set a spending cap</strong> on third-party usage before you turn it on.</li>
 <li><strong>Keep your project portable.</strong> Rules, prompts and skills in plain files in the repository move with you to any editor. Settings locked inside one product do not.</li>
@@ -81,6 +89,8 @@ readTime: "6 min read"
 <h2>Who should use it</h2>
 <p>Cursor still makes sense for developers who want an editor first and an agent second, and who are comfortable with Grok as the house model or happy to pay list price for another. It makes less sense if your work depends on one specific outside model, or if a contract between two companies you do not control is a risk you cannot absorb.</p>
 <p>The deciding question was never which editor writes code fastest. It is who is responsible for the code once it ships. That has always been the person reading the diff, and no subscription tier changes it.</p>
+
+<p><em>Sources added December 11, 2026: <a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/" target="_blank" rel="noopener">OpenAI, our decision on Cursor (update of December 2: new agreement, models stay in Grok Build)</a> | <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener">TechCrunch, OpenAI reverses Cursor cutoff after new deal with SpaceX (December 2, 2026)</a> | <a href="https://en.wikipedia.org/wiki/Cursor_(company)" target="_blank" rel="noopener">Wikipedia, Cursor (company): renamed Grok Build on November 30, 2026</a> | <a href="https://cursor.com/changelog" target="_blank" rel="noopener">Cursor changelog, multiplayer agents (December 7, 2026)</a> | <a href="https://cursor.com/pricing" target="_blank" rel="noopener">Pricing page (cancel at least 24 hours before renewal)</a></em></p>
 
 <p><em>Sources added November 27, 2026: <a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/" target="_blank" rel="noopener">OpenAI, our decision on Cursor (update of November 12: access temporarily extended)</a> | <a href="https://help.openai.com/en/articles/20001506" target="_blank" rel="noopener">OpenAI Help Center, using OpenAI models in Cursor</a> | <a href="https://cursor.com/docs/models" target="_blank" rel="noopener">Cursor docs, models and plans (GPT-5.6 still listed, Plus without own API keys)</a></em></p>
 
