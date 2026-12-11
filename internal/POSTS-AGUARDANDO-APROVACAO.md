@@ -2271,3 +2271,57 @@ Magic Mask in Resolve is still Studio only, $295, and has a new Render in Place 
 Step by step for Magic Mask, the two-line prompt for the MCP pass, and every price with its source:
 https://openyourais.com/blog/ai-color-grading-davinci-resolve-colourlab-production-guide/
 ```
+
+## 11/12/2026 (guardião) — aguardando aprovação do texto exato
+
+Feed do LinkedIn não lido hoje: o LinkedIn pediu confirmação no app do celular (checkpoint) ao abrir a página de atividade. Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: um print do anúncio ou um quadro preto com "ENSAIO GRÁTIS. MASTER PAGO."
+
+```
+A Higgsfield liberou hoje rascunho ilimitado do Seedance 2.5.
+480p, até 30 segundos, zero crédito, por um ano.
+
+O Seedance 2.5 é caríssimo.
+Eu rodo em 720p e faço upscale depois, justamente por isso.
+
+Então isso mexe numa coisa que importa: o ensaio.
+
+Em set ninguém roda a câmera cara para ensaiar.
+Ensaia, marca, acerta o tempo.
+Aí roda.
+
+Com IA, até hoje, cada ensaio custava como um take.
+Resultado: todo mundo ensaiava pouco e aceitava o primeiro que ficava bom.
+
+Ensaio de graça é o contrário disso.
+Pode errar vinte vezes o tempo de uma virada de cabeça.
+Paga só o take que vale.
+
+Mas lê o resto antes de comemorar.
+O final continua preço cheio.
+A oferta vale para o plano que você compra até sábado.
+E o rascunho que você não finaliza em 7 dias some.
+
+Rascunho grátis não é vídeo grátis.
+É ensaio grátis.
+
+E ensaio sempre foi onde o filme é feito.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Higgsfield just made Seedance 2.5 drafts free: 365 days of unlimited Draft Mode, 480p, up to 30 seconds, 0 credits.
+
+That kills the one argument against Draft Mode. A paid draft plus a final cost about 18% more than going straight to 1080p. A free draft plus a final costs exactly the final.
+
+What is still paid, and what to check:
+The final, at full 1080p or 4K price.
+The offer is tied to the plan you buy in the sale window, which ends December 14 (UTC). Read the plan card before you pay.
+A draft you don't finalize within 7 days is gone.
+Draft Mode is still listed as unavailable in the US.
+
+The five-step routine for free drafts, and the full cost math:
+https://openyourais.com/blog/seedance-2-5-1080p-what-the-resolution-upgrade-costs/
+```
