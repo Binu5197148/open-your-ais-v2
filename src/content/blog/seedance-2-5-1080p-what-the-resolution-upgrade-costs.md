@@ -1,10 +1,10 @@
 ---
 id: "art-167"
-title: "Why Seedance 2.5 Draft Mode Is a Money Trap"
-description: "Seedance 2.5 Draft Mode costs about 18% more when the first take is the keeper. Now with 4K finals and Flash previews: the math, and when to skip it."
+title: "Why You Should Avoid Seedance 2.5 Draft Mode"
+description: "Higgsfield made Seedance 2.5 drafts free for a year on some plans, but the 1080p final is still full price. When Draft Mode saves money and when to skip it."
 pubDate: "2026-08-16"
-updatedDate: "2026-11-28"
-toolVersion: "2026-11"
+updatedDate: "2026-12-11"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Seedance 2.5"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1486693128850-a77436e7ba3c?ixid=M3
 author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
+
+<p><em>Updated December 11, 2026. Higgsfield announced today, on <a href="https://x.com/higgsfield/status/2131202814986899831" target="_blank" rel="noopener">its official X account</a>, 365 days of unlimited Seedance 2.5 Draft Mode: drafts at 480p for 0 credits, up to 30 seconds each, with the best take finished at 1080p. It runs as a sale on <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">Higgsfield's pricing page</a>, where the offer is scheduled from December 11 to December 14, 2026 (UTC), and it is attached to the plan you buy in that window, so read the plan card before you pay. This changes the math below for anyone who gets it, and the new section "Is Seedance 2.5 free now?" says exactly how. The final is still billed at full price. No generation was run for this update.</em></p>
 
 <p><em>Updated November 28, 2026. Two releases landed the week after the last update, both listed in <a href="https://higgsfield.ai/creator-hub/changelog" target="_blank" rel="noopener">Higgsfield's changelog</a>. On November 11, Seedance 2.5 gained a 4K quality setting that works in standard generation, Extend Video and Draft Mode, so a selected draft can now be finalized in 4K as well as 1080p; <a href="https://openart.ai/blog/seedance-2-5-black-friday-pricing/" target="_blank" rel="noopener">OpenArt's pricing comparison</a> also lists 4K Seedance 2.5 clips. On November 12, Higgsfield added Seedance 2.5 Flash, a lighter ByteDance model for previews at 480p or 720p. Both are listed as not available in the US. The <a href="https://higgsfield.ai/blog/seedance-2-5-pricing-2026" target="_blank" rel="noopener">pricing page</a>, updated November 10, now quotes ten seconds at 30 credits in 480p and 70 in 720p, the same per-second rate as the eight-second figures below. The argument holds and gets sharper: a 4K final makes a wasted draft cheaper by comparison and a wasted final more expensive. The new section on Flash explains why it is not the same thing as a draft. No generation was run for this update.</em></p>
 
@@ -97,7 +99,7 @@ readTime: "6 min read"
 
 <h2>When should you avoid Seedance 2.5 Draft Mode?</h2>
 
-<p>When you expect the first take to be the keeper. That is the part the launch coverage skipped, and it changes how I would budget a job.</p>
+<p>If your plan includes the free drafts announced on December 11, almost never: read the next section first. Everyone else should avoid it when they expect the first take to be the keeper. That is the part the launch coverage skipped, and it changes how I would budget a job.</p>
 
 <p><a href="https://blog.segmind.com/seedance-2-5-draft-final-5-clips-tested-and-the-real-cost-math/" target="_blank" rel="noopener">Segmind ran the cost math on five clips</a> and published its API rates: about $0.1065 per second for the 480p draft and about $0.5876 per second for the 1080p final. The final is billed at the full 1080p rate. The draft is an extra charge on top, not a discount on the final. On their four second example, draft plus final came to $2.78 against $2.35 for rendering straight to 1080p. That is roughly 18 per cent more.</p>
 
@@ -112,9 +114,33 @@ readTime: "6 min read"
   <li><strong>Use it when the blocking is hard.</strong> Two beats and a turn, a subject that has to hit a mark, thirty seconds with an event in the middle. That is where you will re-roll, and from the second take on every draft is saving you money.</li>
 </ul>
 
+<h2>Is Seedance 2.5 free now?</h2>
+
+<p>The drafts can be, the finished clip is not. That is the honest answer to the most searched question about this model, and the December 11 offer makes the split very clean.</p>
+
+<p>The whole money-trap argument above rests on one number: the draft was billed on top of the final. Segmind measured a single draft plus a single final at about 18 per cent more than rendering straight to 1080p. If the draft costs zero, that premium disappears. A draft plus a final then costs exactly what the final costs, and every extra draft is free rehearsal. For an account with the offer, Draft Mode stops being a trap and becomes the default way to shoot.</p>
+
+<p>What stays paid, and what to check before you count on it:</p>
+
+<ul>
+  <li><strong>The final is full price.</strong> The 1080p or 4K pass is billed at the normal rate for its resolution and length. Free drafts make the rehearsal free, not the master.</li>
+  <li><strong>It is tied to a plan bought in the sale window.</strong> The pricing page schedules the offer from December 11 to December 14, 2026 (UTC). Read which plans include the 365 days, and the parallel limit, on the plan card itself before you pay.</li>
+  <li><strong>Drafts are 480p, up to 30 seconds.</strong> Judge timing, blocking and sound on them, never texture.</li>
+  <li><strong>The seven-day rule still applies.</strong> A free draft you do not finalize within seven days costs you nothing, but the take is gone.</li>
+  <li><strong>Region.</strong> Higgsfield's changelog lists Draft Mode in all regions except the US. The announcement does not change that, so check your account before you plan a job around it.</li>
+</ul>
+
+<p>The new routine for an account with free drafts, ready to copy:</p>
+
+<pre><code>1. Beat sheet first: one line per beat, with the second it should land.
+2. Draft at 480p until timing, blocking and sound are right. Drafts are free: re-roll freely.
+3. Pick one take. Finalize it within 7 days.
+4. Finalize at the resolution you deliver: 720p social, 1080p or 4K only for the full-width shot.
+5. Never re-roll the final. If the final is wrong, go back to step 2.</code></pre>
+
 <h2>What is the cheapest way to use Seedance 2.5?</h2>
 
-<p>People ask this more than anything else about the model, usually with the word "free" attached, so here is the honest version. On the date of this update I found no free route to a 1080p Seedance 2.5 clip. Higgsfield's pricing page notes that Dreamina's free account refreshes a small daily credit balance that does not cover one 1080p clip, and that Higgsfield's own unlimited Seedance 2.5 window, on its Scale plan, runs at 720p.</p>
+<p>People ask this more than anything else about the model, usually with the word "free" attached, so here is the honest version. Free drafts exist now on qualifying Higgsfield plans, as the section above explains, but on the date of this update I found no free route to a finished 1080p Seedance 2.5 clip. Higgsfield's pricing page notes that Dreamina's free account refreshes a small daily credit balance that does not cover one 1080p clip, and that Higgsfield's own unlimited Seedance 2.5 window, on its Scale plan, runs at 720p.</p>
 
 <p>The cheap way is not a coupon. It is a routine: draft at 480p for 24 credits, deliver social work at 720p for 56, and pay the 128 for 1080p only on the shot that will be seen at full width. Check the numbers on the pricing page before you plan a month around them, because they have already changed once since August.</p>
 
@@ -139,12 +165,12 @@ readTime: "6 min read"
 <ul>
   <li><strong>Use Flash to choose between ideas.</strong> Several framings, several camera moves, several versions of one beat. You are deciding what the shot is, and you will rewrite the prompt anyway.</li>
   <li><strong>Use Draft Mode to lock a take.</strong> You know what the shot is and you need the version with the right timing to survive into the master. That only works if the final reuses the same seed, which is what Draft Mode does.</li>
-  <li><strong>Skip both on a shot that rarely misses.</strong> The money-trap math above still applies: one take, no re-roll, render straight to the resolution you deliver.</li>
+  <li><strong>Skip both on a shot that rarely misses.</strong> The money-trap math above still applies when you pay for drafts: one take, no re-roll, render straight to the resolution you deliver. With free drafts, a draft before even the easy shot costs nothing.</li>
 </ul>
 
 <p>Higgsfield has not published a Flash credit price on the pricing page I read today, so check the number on the Generate button before you budget a month around it.</p>
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Facts verified August 16, 2026. Higgsfield changelog (higgsfield.ai/creator-hub/changelog), entry dated August 14, 2026, verbatim: "Seedance 2.5 now generates in 1080p on Higgsfield, in early access. It's included with Plus plans and above." Free trial, verbatim from the same entry: "Five 1080p generations, up to 20 seconds each, over 24 hours. No charge, card verification only." Independently corroborated by Alvaro Cintas on X (post dated August 14, 2026, stating Higgsfield is currently the only place to generate Seedance 2.5 in full HD and that new users get free generations for zero credits) and by third-party coverage at clipdance.ai and ugccopilot.ai noting that prior Higgsfield unlimited windows for Seedance 2.5 ran at up to 720p. JSFILMZ (120,000 subscribers) published "Seedance 2.5 1080p Update: Higgsfield Review &amp; Quality Test" on August 14, 2026, confirming the rollout date from a third party. Native generation resolutions of 480p and 720p, and credit costs of 52 credits for 8 seconds at 720p and 24 credits for 8 seconds at 480p, come from Higgsfield's own published pricing page. Seedance 2.5 base specification (30-second single native pass, up to 50 references, region-level editing, audio generated in the same pass) was verified for an earlier article on August 9, 2026 against BytePlus, Morphic, XenoSpectrum, kie.ai and Higgsfield's model page. No claim is made here about model benchmarks or rankings. Update verified September 28, 2026: Draft Mode launch on the Seedance 2.5 API on September 22 reported by PANews and Phemex citing Volcano Engine; Higgsfield changelog entry dated September 23, 2026, verbatim: "1080p final: run the selected draft's prompt, references, seed, aspect ratio, and duration on Seedance 2.5," with the availability note "all regions except the US, where the model is unavailable on the provider's side." The 7-day renderable window and the seed-locking requirement come from comfyui-wiki.com (September 25, 2026) and Picsart's Draft Mode explainer; the "up to 77%" saving is ByteDance's estimate as reported by Picsart and AlphaSignal. 1080p availability on Picsart, OpenArt and ComfyUI confirmed on their model pages. Update verified November 11, 2026: current credit costs (24, 56 and 128 credits for eight seconds at 480p, 720p and 1080p), the Dreamina free balance and the 720p unlimited window on the Scale plan come from Higgsfield's Seedance 2.5 pricing page, dated October 20, 2026. Per second rates, the 18 per cent premium on a single take, the 1.22 take break-even and the two and five take totals come from Segmind's cost test dated October 2, 2026, which measured its own API, so other platforms may differ. No generation was run for this update. Update verified November 28, 2026: 4K in standard generation, Extend Video and Draft Mode (November 11) and Seedance 2.5 Flash at 480p or 720p (November 12), both not available in the US, from Higgsfield's changelog read on this date; 4K Seedance 2.5 also listed in OpenArt's Black Friday pricing comparison. Ten-second costs of 30 credits (480p) and 70 credits (720p) from Higgsfield's pricing page, updated November 10, 2026. No Flash credit price was published on that page.</p>
+<p>Facts verified August 16, 2026. Higgsfield changelog (higgsfield.ai/creator-hub/changelog), entry dated August 14, 2026, verbatim: "Seedance 2.5 now generates in 1080p on Higgsfield, in early access. It's included with Plus plans and above." Free trial, verbatim from the same entry: "Five 1080p generations, up to 20 seconds each, over 24 hours. No charge, card verification only." Independently corroborated by Alvaro Cintas on X (post dated August 14, 2026, stating Higgsfield is currently the only place to generate Seedance 2.5 in full HD and that new users get free generations for zero credits) and by third-party coverage at clipdance.ai and ugccopilot.ai noting that prior Higgsfield unlimited windows for Seedance 2.5 ran at up to 720p. JSFILMZ (120,000 subscribers) published "Seedance 2.5 1080p Update: Higgsfield Review &amp; Quality Test" on August 14, 2026, confirming the rollout date from a third party. Native generation resolutions of 480p and 720p, and credit costs of 52 credits for 8 seconds at 720p and 24 credits for 8 seconds at 480p, come from Higgsfield's own published pricing page. Seedance 2.5 base specification (30-second single native pass, up to 50 references, region-level editing, audio generated in the same pass) was verified for an earlier article on August 9, 2026 against BytePlus, Morphic, XenoSpectrum, kie.ai and Higgsfield's model page. No claim is made here about model benchmarks or rankings. Update verified September 28, 2026: Draft Mode launch on the Seedance 2.5 API on September 22 reported by PANews and Phemex citing Volcano Engine; Higgsfield changelog entry dated September 23, 2026, verbatim: "1080p final: run the selected draft's prompt, references, seed, aspect ratio, and duration on Seedance 2.5," with the availability note "all regions except the US, where the model is unavailable on the provider's side." The 7-day renderable window and the seed-locking requirement come from comfyui-wiki.com (September 25, 2026) and Picsart's Draft Mode explainer; the "up to 77%" saving is ByteDance's estimate as reported by Picsart and AlphaSignal. 1080p availability on Picsart, OpenArt and ComfyUI confirmed on their model pages. Update verified November 11, 2026: current credit costs (24, 56 and 128 credits for eight seconds at 480p, 720p and 1080p), the Dreamina free balance and the 720p unlimited window on the Scale plan come from Higgsfield's Seedance 2.5 pricing page, dated October 20, 2026. Per second rates, the 18 per cent premium on a single take, the 1.22 take break-even and the two and five take totals come from Segmind's cost test dated October 2, 2026, which measured its own API, so other platforms may differ. No generation was run for this update. Update verified November 28, 2026: 4K in standard generation, Extend Video and Draft Mode (November 11) and Seedance 2.5 Flash at 480p or 720p (November 12), both not available in the US, from Higgsfield's changelog read on this date; 4K Seedance 2.5 also listed in OpenArt's Black Friday pricing comparison. Ten-second costs of 30 credits (480p) and 70 credits (720p) from Higgsfield's pricing page, updated November 10, 2026. No Flash credit price was published on that page. Update verified December 11, 2026: "365 days of Unlimited Seedance 2.5 Draft Mode", 480p drafts for 0 credits up to 30 seconds and a 1080p finish, from Higgsfield's official X post dated December 11, 2026; the sale scheduled from 2026-12-11T00:00Z to 2026-12-14T00:00Z under the offer name "seedance_draft_365" read from the code of Higgsfield's pricing page on this date. Which plans include it was not readable outside a logged-in browser and is not stated here. The changelog had no entry for the offer yet (latest entry December 4). No generation was run for this update.</p>
 </section>
