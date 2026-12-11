@@ -1,10 +1,10 @@
 ---
 id: "art-159"
-title: "Grok Imagine Video: A Director's Analysis"
-description: "Grok Imagine moved into the Grok chat on November 14. What changed, how many of its 14 references to lock, a prompt you can copy and what each shot costs."
+title: "Why Grok Imagine Moved: A Director's Analysis"
+description: "Grok Imagine left its own tab on November 14 and now lives in the Grok chat. Where to find it, how to prompt 1.5, how many references to lock, and loops."
 pubDate: "2026-08-08"
-updatedDate: "2026-11-28"
-toolVersion: "2026-11"
+updatedDate: "2026-12-11"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Grok Imagine Video"
@@ -16,6 +16,8 @@ heroImage: "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=fo
 author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
+
+<p><em>Updated December 11, 2026. No new video model since the last update: <a href="https://docs.x.ai/developers/model-capabilities/video/overview" target="_blank" rel="noopener">xAI's video overview</a>, read today, still lists grok-imagine-video-1.5 and 1.5-lite with the same limits and the same per-second prices, and xAI's <a href="https://docs.x.ai/docs/release-notes" target="_blank" rel="noopener">release notes</a>, last updated December 8, list no video change after November. The only Imagine change there is on the image side: on November 2, the older image-quality model was retired and its requests now go to grok-imagine-image-2.0. This update answers two questions people keep searching: where Imagine went when it disappeared from the sidebar, and whether it can make a loop. No generation was run for this update.</em></p>
 
 <p><em>Updated November 28, 2026. Two things changed since the last update. Where you use it: on November 14 the Grok Imagine team announced that image and video creation now live inside the main Grok app, so the separate Imagine tab is gone and creation happens in Grok's Image and Video mode (<a href="https://teslanorth.com/2026/11/15/grok-imagine-image-video-one-app/" target="_blank" rel="noopener">TeslaNorth</a>, <a href="https://grokshelf.com/news/grok-imagine-now-in-grok-chat" target="_blank" rel="noopener">GrokShelf</a>). The model did not change: <a href="https://docs.x.ai/developers/model-capabilities/video/overview" target="_blank" rel="noopener">xAI's video overview</a>, read today, still lists grok-imagine-video-1.5 with up to 14 reference images, 3 voice references and clips of up to 15 seconds, at the same per-second prices quoted below. What the earlier notes left out: the same page now says 1.5 can pin the first frame, the last frame and up to four mid-video frames, and that the Lite model's 1080p is upscaled from 720p, not native. The two new sections near the end cover what happened to Grok Imagine and how to write a prompt for it. No generation was run for this update.</em></p>
 
@@ -109,11 +111,17 @@ readTime: "6 min read"
 
 <p>The current model, its reference behaviour and its pricing are documented on <a href="https://x.ai/news/grok-imagine-video-1-5-references" target="_blank" rel="noopener">xAI's own reference announcement</a>, and the API parameters are in the <a href="https://docs.x.ai/developers/model-capabilities/imagine" target="_blank" rel="noopener">Imagine API documentation</a>. Read the parameter list before you plan the shoot, not after.</p>
 
-<h2>What has happened to Grok Imagine?</h2>
+<h2>Why did Grok Imagine move, and where did it go?</h2>
 
-<p>Nothing was shut down. It moved. On November 14 the Grok Imagine team said image and video creation now live in Grok, and the dedicated Imagine tab was replaced by an Image and Video mode inside the main chat. If you open the app looking for the old tab and cannot find it, that is why. The model underneath is the same grok-imagine-video-1.5 described in this article, and the API was not touched: the model names, the 14 reference limit and the prices on <a href="https://docs.x.ai/developers/model-capabilities/video/overview" target="_blank" rel="noopener">xAI's video overview</a> are unchanged as of today.</p>
+<p>If Imagine is missing from your sidebar, or from your SuperGrok menu, nothing is broken on your account. Nothing was shut down. It moved. On November 14 the Grok Imagine team said image and video creation now live in Grok, and the dedicated Imagine tab was replaced by an Image and Video mode inside the main chat. If you open the app looking for the old tab and cannot find it, that is why. The model underneath is the same grok-imagine-video-1.5 described in this article, and the API was not touched: the model names, the 14 reference limit and the prices on <a href="https://docs.x.ai/developers/model-capabilities/video/overview" target="_blank" rel="noopener">xAI's video overview</a> are unchanged as of today.</p>
 
 <p>Two things the announcement did not answer, so do not plan around them yet: whether your old Imagine gallery keeps every file, and whether the plan that includes video changes again. Download anything you need before you assume it is still there, and check <a href="https://grok.com/plans" target="_blank" rel="noopener">the plans page</a> before a job. Coverage also reported layoffs on the Imagine team the day before the announcement. That rests on a single report, so I am not treating it as a fact about the product.</p>
+
+<p>Why move it at all? The announcement framed it as one place for everything, and the product logic is easy to read: a separate tab is a separate destination people have to remember, while a mode inside the chat is in front of everyone who already opens Grok every day. For a director that changes one habit. Your prompts now sit in the same conversation as everything else you asked Grok, so keep one chat per project, or the history of a shot gets buried under unrelated questions.</p>
+
+<h2>Can Grok Imagine make loopable videos?</h2>
+
+<p>There is no loop switch in xAI's documentation, so the honest answer is: not as a feature. What the docs do give you on grok-imagine-video-1.5 is a pinned first frame and a pinned last frame. Pin the same image at both ends and the clip has to start and finish on the same picture, which is how a loop is usually built with frame-pinned models. I have not run this on Grok, so treat it as a method to try, not a promise. Two things make it more likely to hold: keep the camera locked, because a move has to travel back to where it started, and keep the action cyclical, like smoke, water, a breathing subject or a swinging light. Lite does not support pinned frames, so this needs the full 1.5 model, through the API or wherever your plan exposes first and last frame.</p>
 
 <h2>How do you prompt Grok Imagine video?</h2>
 
@@ -134,6 +142,7 @@ Length: 5 seconds</code></pre>
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
+<p>Update verified December 11, 2026: model list, reference limits, pinned first and last frame, keyframes and per-second prices ($0.08, $0.14 and $0.25 at 480p, 720p and 1080p on 1.5) re-read on xAI's video overview; release notes last updated December 8, 2026, with the November 2 retirement of grok-imagine-image-quality in favour of grok-imagine-image-2.0 and no video model change. The loop method is an inference from the documented first and last frame feature, not a documented loop mode and not tested.</p>
 <p>Facts verified August 8, 2026. Core update (up to seven image references, voice cloning, native 1080p, broader availability) confirmed independently by: TechTimes (August 2, 2026, "Grok Imagine Video Update Adds 1080p, Voice Cloning, and Seven-Reference Scene Control"); CryptoBriefing ("Grok Imagine upgrades bring voice consistency, native 1080p video, and multi-reference support to xAI's creative toolkit"); TestingCatalog ("xAI adds character references and 1080p to Imagine Video 1.5"); AIBase News ("xAI upgrades Imagine Video 1.5: New Image and Voice Reference Features, and Native 1080p Video Generation"). Base model Imagine Video 1.5 launched June 2026; multi-reference/1080p rollout confirmed as August 1, 2026. Access via SuperGrok Heavy/Plus and xAI API (grok-imagine-video-1.5 model).</p>
 <p>RECHECKED September 8, 2026. The seven-reference system, native 1080p and voice reference are still the current state and were reconfirmed against xAI's own reference page on this date. Since publication xAI has also shipped changes on the image side, not the video side: image editing now accepts up to five source images (was three), the quality parameter defaults to auto, and 21:9 and 5:2 aspect ratios were added. Nothing in the argument above has been superseded.</p>
 <p>RECHECKED November 6, 2026. Resolution separated by mode, voice references described as presets, Lite limit added, against xAI's reference to video and video overview pages.</p>
