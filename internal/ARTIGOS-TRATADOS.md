@@ -766,3 +766,19 @@ Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos, validate passou
 Etapa 3: HappyWan (art-206) com os 4 links externos em 200.
 Nunca tratados: 38 dos 142 (igual).
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 12/12/2026 (direto na main)
+
+Search Console 3 meses (09/09 a 09/12, via OpenSEO). Os candidatos de prioridade 1 e 2 foram todos tratados entre 04/12 e 07/12; escolhidos os de trato mais antigo com impressão: kling (prioridade 1, posição 10,4, CTR 0,85%, 28/11), topaz (108 impressões, posição 15,9, zero clique, 25/11) e midjourney (80 impressões, posição 14,3, zero clique, 26/11). adobe-quick-cut (22/11) ficou de fora: "adobe quick cut" tem menos de 750 buscas e a ajuda da Adobe bloqueia leitura automática. vidIQ: 30 créditos.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 12/12 | kling-3-0-motion-control-multi-shot-director-review | Kling Motion Control: What You Need to Know (mantido) | kling motion control | perguntas "how to use kling motion control" 29.991 (-32%), "for free" 7.770, "how to make viral cat kling motion control" 5.722 | 117 impressões, posição 10,4, 1 clique. SEM MUDANÇA DE ESTADO: guia da Kling relido hoje, segue só 3.0 e 2.6, preços iguais. Faltava no texto: 2.6 a 5 e 8 créditos/s (caminho barato para ensaiar), mínimo de 3 s de movimento e crédito não devolvido. H2 novo "Can you make the viral cat videos with Kling Motion Control?" com o aviso da própria Kling (rosto de gato guiando movimento humano degrada) e checklist colável. Título vidIQ: o atual voltou com a maior nota (93), então ficou; description refeita |
+| 12/12 | topaz-video-ai-archival-footage-upscaling-commercial-production | Don't Buy Topaz Video Until You Run This Test (antes: Don't Use Topaz AI Until You See This) | topaz video ai | perguntas "how to use topaz video ai" 67.399, "enhance ai" 59.186, "free download" 40.884 (-78%), "how to upscale edits in topaz video ai" 9.758 | 108 impressões, posição 15,9, zero clique. ESTADO SUPERADO: Black Friday acabou; página de preços hoje: Studio US$ 499/ano ou 79/mês (300 créditos de vídeo em nuvem), Topaz Video 59/mês ou 299/ano (25 créditos), Web Video 29/mês ou 299/ano (200 créditos); sem plano grátis nem teste na página. Corrigido o "Topaz for Web a US$ 199 no primeiro ano" (esse preço é do Web Image). H2 novo "How Do You Upscale an Edit in Topaz Video?" (planos ou master, ordem colável). Título vidIQ nota 94, empatado com o antigo; escolhido o novo porque o antigo teve zero clique e não tinha "Video" |
+| 12/12 | midjourney-v7-honest-review-personalization-draft-mode-video | Don't Use Midjourney V9 Until You Read This (antes: How to Use Midjourney Like a Pro (V8.2 Guide)) | midjourney v9 | 70.475/mês, competição 54; "midjourney" 1.167.274; "how to use midjourney" 58.025 (+73%) | 80 impressões, posição 14,3, zero clique. ESTADO SUPERADO: V9 lançado e padrão desde 09/12 (página Version da documentação, lida no navegador hoje; TutKit confirma a data). Título falava em "V8.2 Guide". Nota datada, H2 novo "What changed in Midjourney V9?" (prompt 4x maior, texto, --thinking, upscaler 4K único, edição no Edit Model 8.2, HD a 2 min de GPU contra 1,3) com bloco de parâmetros colável; rotina e trecho do Niji corrigidos para V9. Título vidIQ nota 92, empatado com "Stop Prompting Like It's V8.2", descartado por não ter "Midjourney" |
+
+Artigo novo: não escrito hoje (limite de 1 produção pesada por vez).
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos.
+Nunca tratados: 38 dos 142 (igual).
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
