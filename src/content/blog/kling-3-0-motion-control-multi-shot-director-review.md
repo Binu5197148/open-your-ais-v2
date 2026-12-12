@@ -1,10 +1,10 @@
 ---
 id: "art-083"
 title: "Kling Motion Control: What You Need to Know"
-description: "Kling Motion Control repeats one movement so you can swap the set or the character. How to use it step by step, what it costs per second, if 4.0 replaces it."
+description: "Kling Motion Control copies one movement onto a new character. The steps, the per-second price, the cheaper 2.6 path and why viral cat videos break at the face."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-28"
-toolVersion: "2026-11"
+updatedDate: "2026-12-12"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Workflow"
@@ -19,6 +19,7 @@ author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
 
+<p><em>Updated December 12, 2026. Kling's <a href="https://kling.ai/quickstart/motion-control-user-guide" target="_blank" rel="noopener">Motion Control guide</a> was reread today. It still covers VIDEO 3.0 and 2.6 only, with the same prices. Two things the guide says that this page did not: the older 2.6 version costs less per second, and a pet face driving a human movement is the case Kling itself warns about. Both are below, including a new section on the viral cat videos. Nothing was generated for this update.</em></p>
 <p><em>Updated November 28, 2026. Rechecked against <a href="https://kling.ai/quickstart/motion-control-user-guide" target="_blank" rel="noopener">Kling's Motion Control guide</a> today: it still covers VIDEO 3.0 and 2.6 only, and it now publishes the price, so there is a new section on cost. Some third-party guides describe a reference video in Kling 4.0 as motion control. Kling's own pages do not call it that, so this page keeps the split below. <a href="https://higgsfield.ai/creator-hub/changelog" target="_blank" rel="noopener">Higgsfield's changelog</a> lists Kling 4.0, Kling 3.0 and Kling Motion Control as separate models, with a provider outage on all three resolved on November 2. Nothing here was tested for this update.</em></p>
 <p><em>Updated November 9, 2026. Kling 4.0 launched on October 15, so this is no longer the newest Kling model. On the date of this note, Kling's own Motion Control guide still covers versions 3.0 and 2.6 only, which is why this page stays useful. The leaderboard positions and rival models below are the March picture. The new section near the end has the current state, read from Kling's and Kuaishou's published pages. Kling 4.0 was not tested for this update. An earlier version of this piece reported test impressions that could not be substantiated; those lines were removed.</em></p>
 <!-- Correction 2026-10-19: removed "I tested it myself" and "From my testing..." comparative results (no evidence of the tests); dated the competitor section to March 2026; added Kling 4.0 note. -->
@@ -60,6 +61,22 @@ readTime: "7 min read"
 <p>Kling bills it by the second, and the guide publishes the rate. VIDEO 3.0 Motion Control costs 9 credits per second in Standard mode and 12 credits per second in Professional mode, rounded to the nearest second. Kling's own example: a 3.4 second Standard clip is billed as 3 seconds, 27 credits; a 3.6 second clip as 4 seconds, 36 credits.</p>
 <p>That rounding is worth knowing when you cut the reference. Trim the movement clip so it ends just under a whole second, not just over it, and you stop paying for a second of nothing. And because the reference does the directing here, the expensive mistake is a bad reference, not a bad prompt: the test in the section above, the same reference against two character stills, is the cheapest insurance you can buy.</p>
 <p>The question people ask most is how to use it for free. Kling's guide lists a credit price, not a free tier for Motion Control, and the plans change often, so check the current plans inside Kling before you count on free generations. If you work inside Higgsfield, Motion Control runs there on your Higgsfield credits.</p>
+<p>There is a cheaper door in the same guide. The older VIDEO 2.6 Motion Control is still listed, at 5 credits per second in Standard and 8 in Professional, rounded the same way. Version 3.0 is the one with the face binding that keeps a character stable across angles, so 2.6 is the place to rehearse a movement, not to deliver it. And read one more line before you spend anything: the model needs at least 3 seconds of continuous, readable movement in the reference, and when it extracts less than you uploaded, the credits it used are not refunded.</p>
+
+<h2>Can you make the viral cat videos with Kling Motion Control?</h2>
+<p>Yes, and the guide tells you where they break. The format is simple: a still of the animal, a clip of a person dancing or walking, and Motion Control moves the animal the way the person moved. Kling's own warning sits right in the face binding section. If the face you bind differs a lot from the face in the first frame, facial quality may degrade, and the example Kling gives is a cat's face referencing a human. So the face is the weak point, not the body.</p>
+<p>A checklist built from the guide, in the order you would use it:</p>
+<pre><code>1. Reference clip: one person, whole body and head visible,
+   nothing blocking them, at least 3 seconds of clean movement.
+2. Keep the movement simple and not too fast. What the model
+   cannot read is cut, and those credits do not come back.
+3. Image: the animal clearly visible, framed like the person
+   in the clip (full body for a dance, half body for a wave).
+4. Orientation: "Matches Video" copies the person's turn and
+   camera; "Matches Image" keeps the animal facing its own way.
+5. Skip the face binding, or test it once at 3 seconds on 2.6
+   before you pay 3.0 Professional prices for the full take.</code></pre>
+<p>That last line is the director's part. The guide says real human movement works best and that stylized bodies can be recognized, which is a polite way of saying a four legged body is outside what it was built for. Rehearse cheap, then commit.</p>
 
 <h2>The Honest Assessment</h2>
 <p>Kling 3.0 Motion Control is a genuinely useful tool for structured, multi-shot short-form content. The director-like workflow (specifying shots, controlling motion, maintaining character consistency across cuts) is the capability I've been waiting to see in AI video. It's not yet at the level where it replaces production for content where quality matters most. But it has crossed the threshold where it's useful for real work, not just demos.</p>
