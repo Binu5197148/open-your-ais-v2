@@ -1,10 +1,10 @@
 ---
 id: "art-090"
-title: "Don't Use Topaz AI Until You See This"
-description: "Topaz Video AI has no free plan, costs $59 a month, and its diffusion model can drift between frames. How to use it on archive footage and what to test first."
+title: "Don't Buy Topaz Video Until You Run This Test"
+description: "Topaz Video AI has no free plan and costs $59 a month. How to upscale a clip or an edit, where the model drifts between frames, and the test to run first."
 pubDate: "2026-03-15"
-updatedDate: "2026-11-25"
-toolVersion: "2026-11"
+updatedDate: "2026-12-12"
+toolVersion: "2026-12"
 category: "Tools"
 tags:
   - "Topaz Video AI"
@@ -20,6 +20,7 @@ readTime: "8 min read"
 
 <!-- Refresh 2026-11-25 (guardiao): pricing page reread in a browser; Topaz Studio list price now $499 a year (was $399), Black Friday first year $299; Topaz for Web Video $29 a month with Starlight Fast 3 and Astra 2. New H2 answering "how to use Topaz Video AI" with a step list. Title from vidIQ (score 94). -->
 
+<p><em>Updated December 12, 2026. The Black Friday price is gone. Topaz's <a href="https://www.topazlabs.com/pricing" target="_blank" rel="noopener">pricing page</a>, read today, lists Topaz Studio at $499 a year or $79 a month, with 300 cloud video credits a month. Topaz Video on its own is $59 a month or $299 a year and now shows 25 cloud video credits a month. The browser version, Topaz for Web Video, is $29 a month or $299 a year with 200 credits. Starlight Precise 2.6 is still the local flagship. The page still names no free plan and no trial. A new section below covers upscaling a finished edit, the question people now ask after "how do I use it". Still a reading of Topaz's own pages, not a new test.</em></p>
 <p><em>Updated November 25, 2026. The pricing page moved again. The plan it now puts first is Topaz Studio, the bundle with every app: list price $499 a year, up from $399 in October, sold at $299 for the first year during the Black Friday sale. Topaz Video on its own is $59 a month, cancel anytime, and the page's plan data still lists it at $299 a year, which means that while the sale runs the whole bundle costs the same as Video alone. The browser version, Topaz for Web Video, is $29 a month with 200 cloud video credits and now lists Starlight Fast 3 and Astra 2, a creative upscaler. Starlight Precise 2.6 is still the local flagship. A new section below walks through how to use it on a clip. Still a reading of Topaz's own pages, not a new test.</em></p>
 <p><em>Updated October 21, 2026. Prices were reread on Topaz's <a href="https://www.topazlabs.com/pricing" target="_blank" rel="noopener">pricing page</a> today: Topaz Video alone is $299 a year, the Pro license for companies above one million dollars in revenue is $699, and Topaz now sells a Topaz Studio bundle with every app for $399 a year, offered at $199.50 for the first year at the time of writing. The model list moved too: Starlight Precise 2.6 replaced 2.5 in Topaz Video 1.7. This update also corrects how the article described Magnific, and softens a claim that Topaz "doesn't hallucinate". It is a reading of Topaz's documentation, not a new test.</em></p>
 <p><em>Updated 9 September 2026. Two things changed since this was first published, and both cost money. Topaz dropped the "AI" from the product name, so what you download today is called Topaz Video. And the buy-it-once perpetual license is gone for new buyers. It is a subscription now. Everything below about models, settings and where the thing fails still holds.</em></p>
@@ -61,6 +62,22 @@ readTime: "8 min read"
 </ol>
 <p>If you are on the browser version, the same order applies. The difference is that every render spends cloud credits, so the five second preview is also the step that saves money.</p>
 
+<h2>How Do You Upscale an Edit in Topaz Video?</h2>
+<p>Decide first whether you are upscaling shots or a master. They are different jobs and they fail in different ways.</p>
+<p>Upscaling a finished edit is one long render of one file. It is simple, and it is where frame drift costs the most, because a model that wanders between frames will wander across your cuts too, and a cut is exactly where an eye looks for a change. Upscaling the shots before the edit takes more renders, but each shot gets its own settings, and a shot that comes back wrong is one shot to redo, not the whole film.</p>
+<p>The order I would use for AI generated material, the same logic as rendering at 720p and bringing it up later:</p>
+<pre><code>1. Lock the cut at the low resolution first. Do not upscale
+   anything that might still leave the timeline.
+2. List the shots that survived. Only those get upscaled.
+3. Export each one as a clean, high quality file, no titles,
+   no grade baked in, handles of a few frames on each side.
+4. Run the test at the end of this page on the
+   hardest shot. Pick the model there, not on the easy one.
+5. Upscale the rest with the same model and settings.
+6. Relink in the editor, then grade, then titles, at the
+   final resolution.</code></pre>
+<p>If you only have the master, upscale it, but watch every cut point at full speed before you deliver. That is where it shows.</p>
+
 <h2>Where It Doesn't Work</h2>
 <p>Topaz Video AI is not a solution for every archival footage problem. Extremely degraded tape transfers with significant signal corruption (dropout artifacts, color bleed, sync damage) produce inconsistent results because the restoration model is working from source data that doesn't have a coherent reference for what the scene should look like. Footage shot with a very narrow depth of field where focus is critically soft produces mixed results depending on the model and settings. And footage that is historically significant in ways where any alteration of the visual record would be inappropriate should be presented as-is, regardless of the technical capability to upscale.</p>
 <p>Two failures show up on exactly the footage people bring to it. Text and logos: signage, lower thirds and product labels in old footage can come back with letters that are sharper but wrong, which is why "upscale without text imperfections" is one of the most searched Topaz questions. Mask the text and treat it separately, or rebuild it as a graphic. And faces at small sizes: a face that is twenty pixels tall in the source has to be guessed, and a guessed face on a real founder is a problem no setting fixes.</p>
@@ -73,7 +90,7 @@ readTime: "8 min read"
 <p>If you generate video with AI, the math is different and it favors the subscription. I render at 720p on purpose, because the 1080p tier of the model I use is expensive enough to change what a project costs, and then I bring the frames up afterwards. The upscale is not a rescue in that workflow, it is a budget decision made at the start. Used that way the subscription pays for itself inside one job.</p>
 <p>What you are renting, concretely, is the model library. Locally you get Starlight Precise (version 2.6 since Topaz Video 1.7), Proteus, Iris, Nyx, Rhea and Rhea XL, Artemis, Gaia, Theia, Apollo, Chronos, Aion, Themis, plus SDR to HDR and stabilization. There are cloud models too, Starlight Mini, Sharp, HQ and Fast, which matter when your machine is the bottleneck rather than the footage.</p>
 <h2>Is There a Free Version of Topaz Video AI?</h2>
-<p>No. There is no free plan, and the perpetual license is gone for new buyers. Whether you get a trial at all is unclear today: Topaz's product and pricing pages, read on October 21, 2026, do not mention one, and third-party guides disagree, some describing a watermarked trial and others saying there is no desktop trial at all. Keep four things apart: downloading the installer, holding a license, having a trial, and being able to export. The installer itself is free to download from Topaz, and its <a href="https://docs.topazlabs.com/topaz-video/download-and-install" target="_blank" rel="noopener">install documentation</a> links the latest installer directly and sends you to your Topaz account page for older versions you own. What the installer does not settle is what your account lets you export. So get it from Topaz, not from a mirror, sign in, and check the license or trial status the app and your account show you before you plan a job around it. The honest options are three: a monthly plan for a single job, the browser version, Topaz for Web, listed at $199 for the first year, or whatever trial or refund terms Topaz shows you at checkout. Read them there, then run the test below inside that window.</p>
+<p>No. There is no free plan, and the perpetual license is gone for new buyers. Whether you get a trial at all is unclear today: Topaz's product and pricing pages, read on October 21, 2026, do not mention one, and third-party guides disagree, some describing a watermarked trial and others saying there is no desktop trial at all. Keep four things apart: downloading the installer, holding a license, having a trial, and being able to export. The installer itself is free to download from Topaz, and its <a href="https://docs.topazlabs.com/topaz-video/download-and-install" target="_blank" rel="noopener">install documentation</a> links the latest installer directly and sends you to your Topaz account page for older versions you own. What the installer does not settle is what your account lets you export. So get it from Topaz, not from a mirror, sign in, and check the license or trial status the app and your account show you before you plan a job around it. The honest options are three: a monthly plan for a single job, the browser version, Topaz for Web Video, at $29 for a month (December 12 price), or whatever trial or refund terms Topaz shows you at checkout. Read them there, then run the test below inside that window.</p>
 
 <h2>Before You Pay, Run This</h2>
 <p>Four steps, in this order. They take an afternoon and they answer the question better than any review.</p>
