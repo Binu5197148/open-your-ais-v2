@@ -2325,3 +2325,47 @@ Draft Mode is still listed as unavailable in the US.
 The five-step routine for free drafts, and the full cost math:
 https://openyourais.com/blog/seedance-2-5-1080p-what-the-resolution-upgrade-costs/
 ```
+
+## 12/12/2026 (guardião) — aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 07/12. Firefly/Seedance (sem link) 127 impressões (eram 114 em 10/12); 5 Week Skills ed. 14 com lnkd.in 71 (eram 62); Adobe MAX (sem link, 4 semanas) segue a referência. Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: print da página Version do Midjourney com "up to four times longer" circulado.
+
+```
+O Midjourney V9 saiu na quarta.
+A novidade que mais me interessa não é o upscale em 4K.
+É que agora o prompt pode ser quatro vezes maior que no V8.2.
+
+Quatro vezes mais espaço para escrever.
+A pergunta é: escrever o quê?
+
+Quem escreve "cinematic, epic, 8k, masterpiece" vai escrever quatro vezes mais disso.
+E vai receber a mesma imagem que todo mundo recebe.
+
+Quem pensa como diretor usa o espaço para outra coisa.
+Lente. Altura da câmera. De onde vem a luz. O que a pessoa está fazendo com as mãos.
+Coisa que se decide antes de ligar a câmera.
+
+Na mesma página tem outra linha: imagem HD no V9 gasta 2 minutos de GPU. No V8.2 eram 1,3.
+Mais espaço para escrever, menos imagem pelo mesmo plano.
+
+Modelo melhor não traz ideia junto.
+Traz mais espaço para a sua.
+Se você tiver uma.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Midjourney V9 has been the default since December 9. What changed, from Midjourney's own version page:
+
+Prompts can be up to four times longer than in V8.2.
+Thinking is now a switch: add --thinking.
+One 4K upscaler replaces Subtle and Creative, in V9 and V8.x.
+Edits still run on the V8.2 Edit Model, updated to hold faces between scenes.
+An HD image now costs 2 GPU minutes instead of 1.3, so the same Fast hours buy fewer HD frames.
+
+The parameters to paste first, the cost line to check before you switch a project, and a 7-step routine for real jobs:
+https://openyourais.com/blog/midjourney-v7-honest-review-personalization-draft-mode-video/
+```
