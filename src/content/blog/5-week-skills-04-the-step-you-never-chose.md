@@ -1,10 +1,10 @@
 ---
 id: "art-186"
-title: "Claude Code Skills: What You Need to Check First"
-description: "Five Claude skills read file by file and re-checked on November 16. One fixed its dead photo address, one publishes your deck. What to check before installing."
+title: "Are Your Claude Code Skills Safe? Run This 6-Step Check"
+description: "Five Claude Code skills read file by file, re-checked December 13. How to install skills, and the 6-step check that finds dead links, deploys and hidden keys."
 pubDate: "2026-09-17"
-updatedDate: "2026-11-16"
-toolVersion: "2026-11"
+updatedDate: "2026-12-13"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI Tools"
@@ -23,6 +23,20 @@ featured: true
 <p>On its own that number is somebody else's outage. It lands in this column because a design skill with almost 29,000 stars on GitHub tells the agent to use that address whenever a page needs a photograph of a real subject. You never pick it. The skill picks it, in a step you do not see, and you find out when the client opens the link.</p>
 
 <p>So this week I read each skill for the same thing: what it does on its own when you do not choose. Every one of the five makes a decision like that, and in each case the decision is written down in a file you can read before installing. That is where I looked.</p>
+
+<section class="article-note">
+<h2>Re-checked December 13, 2026</h2>
+<p>Same requests again, on December 13 at 10:12 UTC, read and not installed. The one real change is in section 4, and it reverses the catch written there.</p>
+<ul>
+<li><strong>shuohao-skills can now make the images without codex.</strong> The repository has grown from five skills to seven. The new <code>character-refs</code> skill, version 2.1.0, first committed on September 26 and missed by the November check, says in its own <code>SKILL.md</code> that it is the only skill in the repository that actually generates images, and it supports four routes: Qwen Image through ComfyUI, codex's built in image tool, the OpenAI Images API with GPT Image 2, and a custom command. It lists Claude Code as a supported runtime. The other skills, <code>novel-art</code> among them, now at 2.0.0, describe themselves as zero API key and prompts only, with images made downstream. So in Claude Code you are no longer left with prompts and no pictures: you choose the image model at Step 0 of <code>character-refs</code>, and two of the four routes need a key or a local ComfyUI. The section 4 catch below describes the September files. 7,682 stars, last push December 9. A seventh skill, <code>novel-staging</code>, blocks out where each character stands in a scene.</li>
+<li><strong>The Unsplash address is still dead.</strong> Portrait, food and random answered 503 three times.</li>
+<li><strong>Hallmark did not move.</strong> Still version 2.0.0, last push November 11, 69,866 stars.</li>
+<li><strong>polysync did not move.</strong> PyPI still lists 0.3.0, repository last pushed May 25. The skills repository that calls it was pushed on December 12.</li>
+<li><strong>Frontend Slides did not move.</strong> Last push June 23, 34,395 stars.</li>
+<li><strong>world-film.</strong> The zip at openyourais.com/skills answered 200.</li>
+</ul>
+<p>Read the install block further down with this in mind. Step 5 of it, the grep for the tools a skill assumes, is what found the codex route in September. Run today on the same repository, it finds three more.</p>
+</section>
 
 <section class="article-note">
 <h2>Re-checked November 16, 2026</h2>
@@ -244,6 +258,7 @@ grep -m1 -i "version" /tmp/skill-read/SKILL.md
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
+<p>UPDATE, December 13, 2026, 10:12 UTC: repository numbers re-read with the authenticated `gh` CLI, polysync with the PyPI JSON API, the Unsplash and world-film addresses with `curl`. The shuohao-skills image routes were read in `skills/character-refs/SKILL.md` and `skills/novel-art/SKILL.md`, and the first commit date of `character-refs` from the GitHub commits API. Nothing was installed.</p>
 <p>VERIFICATION NOTE, September 17, 2026.
 Every repository number in this article was read by me on September 17, 2026, between 13:30 and 13:31 UTC.
 Repository metadata came from the authenticated `gh` CLI, not the public unauthenticated API, which rate limits this machine at 403.
