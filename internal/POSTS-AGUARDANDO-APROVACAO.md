@@ -2369,3 +2369,49 @@ An HD image now costs 2 GPU minutes instead of 1.3, so the same Fast hours buy f
 The parameters to paste first, the cost line to check before you switch a project, and a 7-step routine for real jobs:
 https://openyourais.com/blog/midjourney-v7-honest-review-personalization-draft-mode-video/
 ```
+
+## 13/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 128 impressões (127 ontem); 5 Week Skills ed. 14 com lnkd.in 72 (71 ontem); Adobe MAX (sem link) 6.695; "Não existe atalho" 8.581. Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: um refletor de set apagado, ou o print da tabela de preço com as linhas 480p e 1080p circuladas.
+
+```
+Na publicidade tem uma frase que todo mundo aprende a desconfiar: "a gente arruma na pós."
+
+Agora ela tem preço por segundo.
+
+O Editing Room da Higgsfield troca a luz, o ângulo e o movimento de câmera de um plano que já foi filmado. Li a tabela de preço dele hoje.
+
+Dez segundos de relight em 1080p: 160 créditos.
+Os mesmos dez segundos em 480p: 30.
+
+Não é crítica à ferramenta. É o hub que eu uso, e para o take em que a atuação acertou e a luz errou, seis botões ganham de uma diária de refilmagem.
+
+O problema é o que a frase escondia antes e continua escondendo agora.
+"Arruma na pós" sempre foi uma promessa que outra pessoa tinha que cumprir.
+Antes era o colorista. Agora é a fatura.
+
+E a ferramenta não sabe qual luz está errada.
+Alguém ainda precisa olhar o quadro e dizer, em linguagem de set, o que aquela cena quer.
+
+Filma direito.
+Deixa o botão para o plano que escapou.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Does ComfyUI work offline? The generation does. The conveniences around it don't.
+
+From Comfy's own docs, read today:
+
+Runs on your GPU, free: workflows built on open models you have already downloaded.
+
+Needs a connection: the Desktop app catalog, model and custom node downloads, partner nodes like Flux or Grok, and Comfy Agent. Since the December 9 release the Agent also runs in Comfy Desktop on Windows and Apple Silicon Macs, but it still talks to Comfy's servers and spends credits.
+
+So going offline is a prep routine. Download every model the workflow loads, install every custom node, run it once while online, check that no node is a partner node, then pull the cable and run it again. The second run is the only proof it is local.
+
+The full routine, App Mode, and how to connect Claude to ComfyUI:
+https://openyourais.com/blog/comfyui-app-mode-comfyhub-local-ai-without-node-graph/
+```
