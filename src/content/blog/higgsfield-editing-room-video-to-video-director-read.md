@@ -1,10 +1,10 @@
 ---
 id: "art-203"
-title: "The Truth About Higgsfield Editing Room (Analysis)"
-description: "Higgsfield Editing Room changes the angle, light, location or person in footage you already shot. The six tools, their limits, and a sheet to fill first."
+title: "Is Higgsfield's New Video Editor Worth It?"
+description: "Higgsfield Editing Room relights and reframes footage you shot, now from Claude via MCP. Per-second credit prices, the six tools' limits and a sheet to fill."
 pubDate: "2026-11-23"
-updatedDate: "2026-11-29"
-toolVersion: "2026-11"
+updatedDate: "2026-12-13"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Higgsfield"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1587050007609-d9686b217bd6?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Update, December 13, 2026: two things in this piece were overtaken. Claude can now drive Editing Room: the <a href="https://higgsfield.ai/mcp" target="_blank" rel="noopener">Higgsfield MCP page</a> lists it as a command, /editing-room, "Edit a video shot by shot on the timeline", and the connection's own instructions describe opening a project, marking moments and sending a generation from the chat. And there is now a price: the Editing Room price table, read through that connection today, charges per second of edited footage. The changelog has no new Editing Room entry since November 20. The new section "How do you edit a Higgsfield video with Claude?" has both, and the checklist below is corrected.</em></p>
 
 <p><em>Update, November 29, 2026: I reread the changelog and the pricing page today. There is no Editing Room change since the November 20 release, and the pricing page, updated today, still lists no cost per edit. A new section below answers the two questions people search most: whether Higgsfield can edit a video you already shot, and whether Claude can drive it.</em></p>
 
@@ -79,7 +81,38 @@ readTime: "7 min read"
 
 <p>That difference matters on a real edit. A shot fixed alone often stops matching the shots around it. Working on the timeline keeps the neighbours in view while you decide.</p>
 
-<p>Can Claude drive it? Not that I can confirm. I drive Higgsfield generations from Claude through <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the MCP connection</a>, but the Editing Room release entry says nothing about MCP or the API, and the page is a desktop editor with a timeline you mark by hand. Until Higgsfield says otherwise, the useful split is this: Claude writes the sheet below for every moment, and you place the marks and press the buttons yourself.</p>
+<p>Can Claude drive it? On November 29 I could not confirm it. Since then Higgsfield has listed it in <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the MCP connection</a> I already use from Claude, so the answer is now yes, with the limits in the next section.</p>
+
+<h2>How do you edit a Higgsfield video with Claude?</h2>
+
+<p>Through the Higgsfield MCP, with the command /editing-room. What follows is what the connection's own instructions say, read on December 13, 2026. I read them and the price table; I have not sent an edit through it, so this is the documented path, not a report of a job.</p>
+
+<ol>
+<li><strong>Connect Higgsfield MCP in Claude</strong> (setup in <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">this guide</a>), then type <code>/editing-room</code>. A bare command opens the editor and your saved projects.</li>
+<li><strong>Give it the clip.</strong> Attach the video; Claude uploads it and opens a new project, which is cut into scenes automatically. Ask for it uncut if you want to set the cuts yourself.</li>
+<li><strong>Name the moment and the change in one message.</strong> A time range in the source video and one action: relight, camera move, angle, swap person, change location or brush. For an angle, the instructions say your own words are passed as given, not converted into degrees.</li>
+<li><strong>Swap person and change location need a reference image</strong> you upload first. The editor will not generate those two without one.</li>
+<li><strong>Generating spends credits</strong> and happens in the open editor. Removing a cut or an edit is confirmed by you, in the editor, not by Claude.</li>
+<li><strong>Export</strong> the saved project as MP4, also from the chat.</li>
+</ol>
+
+<p>What it charges, per second of the marked moment, in Higgsfield credits, from the price table the connection reads:</p>
+
+<table>
+<thead>
+<tr><th>Row in the table</th><th>480p</th><th>720p</th><th>1080p</th><th>4K</th></tr>
+</thead>
+<tbody>
+<tr><td>Relight</td><td>3</td><td>7</td><td>16</td><td>28 or 34</td></tr>
+<tr><td>Camera move</td><td>3</td><td>7</td><td>16</td><td>28 or 34</td></tr>
+<tr><td>Edit</td><td>3.5</td><td>7.5</td><td>20</td><td>34</td></tr>
+<tr><td>Genjutsu</td><td>2 (was 3)</td><td>7</td><td>12 (was 20)</td><td>not listed</td></tr>
+</tbody>
+</table>
+
+<p>Two lines in that table need care. The 4K rows for relight and camera move carry two prices, under labels the table does not explain, so check the number the editor shows before you press Generate. And the instructions say an angle sent as a full video edit of the clip is priced as an Edit, the more expensive row. A 10-second relight at 1080p is 160 credits by this table; the same moment at 480p is 30. That gap is the whole argument for testing the look small before you commit the master.</p>
+
+<p>The split I would use did not change: Claude fills the sheet below for every moment and sends the marks, and you look at the before and after at full size before anything is exported.</p>
 
 <h2>The six buttons are six jobs</h2>
 
@@ -118,10 +151,10 @@ Judge:           [who compares before and after, against which reference]
 <h2>What I would check before trusting it on a job</h2>
 
 <ul>
-<li><strong>The price.</strong> The page shows no cost before you upload, and I did not run an edit. The demo tags its seven example edits as "Free generation". I do not know what that covers, so I am not calling the tool free. Look at what it charges before the first Generate, and if you drive Higgsfield from Claude, keep <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the credit rules</a> close.</li>
+<li><strong>The price.</strong> It is per second of the marked moment and climbs fast with resolution, from 3 credits a second at 480p to 16 at 1080p for a relight, per the table above. The web page still shows no price before you upload, so read the number in the editor before the first Generate, and if you drive Higgsfield from Claude, keep <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the credit rules</a> close.</li>
 <li><strong>Continuity across the limit.</strong> A 40-second take with dialogue is three moments. Three separate relights have to match each other, and nothing on the page promises they will.</li>
 <li><strong>Faces and logos.</strong> Any tool that redraws a frame can drift on the two things a client checks first. Compare view exists for this. Use it at full size.</li>
-<li><strong>The export.</strong> Neither the changelog nor the page states an output resolution or codec. Test with one short clip before you promise a delivery format.</li>
+<li><strong>The export.</strong> The price table lists generations from 480p to 4K, and export is an MP4, per the MCP instructions. Neither the changelog nor the page states a codec or bitrate. Test with one short clip before you promise a delivery format.</li>
 </ul>
 
 <p>"We fix it in post" was always a promise somebody else had to keep. Now there is a tool that keeps part of it. The part it leaves out is the one that was never technical: deciding, before the camera rolls, what the shot is for.</p>
@@ -131,8 +164,10 @@ Judge:           [who compares before and after, against which reference]
 <li>Higgsfield changelog, "Editing Room", release entry dated November 20, 2026: <a href="https://higgsfield.ai/creator-hub/changelog" target="_blank" rel="noopener">higgsfield.ai/creator-hub/changelog</a></li>
 <li>Editing Room product page, tool list, scope and length labels, upload limit, three-step panel, opened on November 23, 2026: <a href="https://higgsfield.ai/editing-room" target="_blank" rel="noopener">higgsfield.ai/editing-room</a></li>
 <li>Higgsfield pricing page, updated November 29, 2026, with no Editing Room price listed: <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">higgsfield.ai/pricing</a></li>
+<li>Higgsfield MCP page listing Editing Room as the /editing-room command, read on December 13, 2026: <a href="https://higgsfield.ai/mcp" target="_blank" rel="noopener">higgsfield.ai/mcp</a></li>
+<li>Editing Room price table and /editing-room instructions, read through the Higgsfield MCP connection on December 13, 2026 (the connection itself, not a public web page)</li>
 <li>Higgsfield site index listing the Video Edit surface, read on November 29, 2026: <a href="https://higgsfield.ai/llms.txt" target="_blank" rel="noopener">higgsfield.ai/llms.txt</a></li>
 <li>Higgsfield Miracle page, marked "coming soon" with a waitlist on November 23, 2026: <a href="https://higgsfield.ai/miracle" target="_blank" rel="noopener">higgsfield.ai/miracle</a></li>
 <li>Higgsfield, "How to Edit Videos with AI (Full Guide)", October 24, 2026, for the editing tools that existed before Editing Room: <a href="https://higgsfield.ai/blog/how-to-edit-videos-with-ai" target="_blank" rel="noopener">higgsfield.ai/blog</a></li>
 </ul>
-<p>No independent review of Editing Room was found on November 23, 2026. Nothing in this article was tested by me.</p>
+<p>No independent review of Editing Room was found on November 23, 2026. Nothing in this article was tested by me, including the MCP path added on December 13.</p>
