@@ -1268,3 +1268,82 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   X ainda deve um abaixo de 200.
 - **Trava 7.** LinkedIn da 15 abre com verbo, X com nome proprio.
 - **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 1tb.
+
+---
+
+## Notas da edicao 16, escritas em 2026-12-14
+
+```
+| 16 | artigo   | 2026-12-14 | A6 | F5 | -   | -     | 1 axenworks | nenhum |
+| 16 | linkedin | AAAA-MM-DD | -  | -  | P2  | 266   | sim         | nenhum |
+| 16 | x        | AAAA-MM-DD | -  | -  | P3  | 174   | NAO         | nenhum |
+```
+
+- **Direto na main**, pela regra de 10/11: worktree limpa sobre `origin/main`, `npm run build` com
+  verify-indexability passando (154 URLs no sitemap, 143 artigos), `site-health` sem bloqueio,
+  push `5476bd7` (rebase sobre 5bc3c64, que outra rotina empurrou no meio). URL 200 em producao as
+  10h18m11s UTC: https://openyourais.com/blog/5-week-skills-16-who-made-the-demo/
+  `id` art-207 (art-206 ja existia na main, de outra rotina).
+- **Indexacao solicitada no Search Console** as ~10h20 UTC; o painel confirmou "Indexacao
+  solicitada". Os links diretos `/search-console/inspect?...` deram 404 com e sem `/u/0/`. Funcionou
+  abrindo `https://search.google.com/search-console?resource_id=sc-domain:openyourais.com` e colando
+  a URL no campo de inspecao do topo.
+- **Abertura A6** (a recusa: banana3-25d-parallax, lida e deixada de fora porque a divisao em
+  camadas e feita por um modelo de imagem embutido no Google Antigravity e a pagina nao diz o que
+  faz esse passo no Claude Code). "Lida", nao "testada": nada foi instalado. **Fecho F5**
+  (aforismo, primeira vez na coluna): o demo e o registro de uma rodada na maquina de quem fez.
+- **Eixo da semana: quem ou o que fez o demo do README** (agente escrevendo shader, jogo pronto,
+  modelo de imagem, a empresa autora, um desenho). Eixo novo.
+- **As cinco skills**: make-the-film (video em codigo com som), papercraft (web e animacao),
+  Visualize (documento, explicador interativo em HTML), Wrap Anything (video a partir de dados),
+  walle (organizacao, limpeza de disco no macOS). **Nenhuma do acervo**, decima segunda edicao
+  seguida, mesmo motivo (o que sobra esta travado por direitos ou autoria).
+- **Descartadas**: maobao-ai/banana3-25d-parallax (virou a abertura), blotato/contentskills
+  (presa a servico pago), itsthecsguy/ratchet (publico de dev), danielwh2/sprite-stacking e
+  patch-gg/pixelfx (jogo em pixel art, longe do audiovisual; README baixado e nao lido a fundo),
+  ibelick/skills (nao lida), Jaksenc/icon-design (repetiria a kubai-icons da 14),
+  erkamyaman/unslop-anything (UI web), doorlessai/explainer-video (mesmo autor da stickman da 15,
+  que mudou de kaomei para doorlessai; fica para outra semana).
+- **Um link para axenworks**, na ficha 5 (walle), `how-many-hours-of-video-can-512gb-hold`,
+  primeira vez da pagina. A pergunta nasce do disco cheio do notebook que tambem recebe os cartoes.
+  Sem autobiografia.
+- **Vicios**: nenhum. O unico "X, not Y" fora de citacao e a frase obrigatoria de escopo. Nove
+  frases do rascunho foram corrigidas antes do build por passarem do que a fonte diz, entre elas:
+  "os looks do banner vem da rota de GPU" (o README nao diz em que maquina o filme foi feito),
+  "o jogo foi feito pelo autor ao longo do tempo" (nao esta escrito) e "Butter, a video company".
+- Snapshot unico: 2026-12-14, 10h09m25s a 10h09m40s UTC, `gh` autenticado. 25 URLs do artigo e a
+  capa testadas entre 10h17m02s e 10h17m15s UTC, todas 200.
+- Tom das cinco pegadinhas (trava 8): hardware, GPU NVIDIA recomendada, 0,39 ms contra 66 ms por
+  quadro, e som que o agente nao ouve (make-the-film); procedencia da vitrine, as imagens sao de um
+  jogo pronto e de um modelo de imagem, e os prompts foram escritos depois (papercraft);
+  verificacao, o cadastro de revisores humanos esta vazio e o recibo de custo le contadores do
+  Codex (Visualize); destino dos dados, o ultimo passo leva a um zip do projeto no butter.video, e
+  o export sai sem audio (Wrap Anything); seguranca, pasta de render de uma semana e 1 GB entra na
+  lista, e o instalador baixa binario pronto e tira a quarentena (walle). Cinco tons.
+- **Regra do contador**: bateu em tudo que contei. 57 linhas no SKILL.md do make-the-film; 5
+  mundos (11 stills), 16 frames em `gallery/range` e 6 modulos em `assets/lib` no papercraft; 21
+  sketches de referencia no Wrap Anything; 12 itens no showcase do Visualize (8 com licao, 4 so
+  imagem) e 8 registros de revisao, todos `independent`.
+- **Comunidade**: nenhuma busca no Hacker News nem no Reddit nesta execucao. Dito no bloco 5.
+- **Capa**: equipe com camera e microfone num set, P&B (photo-1655401435639). O `--pick` roda na
+  pasta principal, que esta defasada, e devolveu varias ja usadas; conferi cada uma contra todas
+  as branches remotas. Recusadas: um artista sozinho no palco (lembra stand-up, claim banido), duas
+  ruas a noite e um retrato com cigarro. Atencao: em zsh, lista de refs guardada em variavel nao se
+  divide em palavras e o `git grep` devolve zero para tudo; usar a substituicao direta no comando.
+- **Titulo**: "Who Made the Demo? Five Claude Skills, Read to the End", 54 caracteres. Descricao 150.
+- **Posts**: em `internal/posts-edicao-16.md`, aguardando aprovacao. Nada agendado. Os da 15
+  seguem aguardando tambem.
+
+## Leitura das travas para a edicao 17
+
+- **Aberturas.** A6 acabou de ser gasta: fora ate a 20. A4 fora ate a 19, A3 ate a 18. A9 volta na
+  17 e e obrigatoria ate a 19. A 17 sai de A1, A2, A5, A7, A8, A9 ou A10.
+- **Fechos.** F5 fora ate a 19, F1 ate a 18. F4 volta na 17. A 17 sai de F2, F3, F4 ou F6.
+- **Formatos de post**: publicados so os da 14 (P10, P8). Rascunhos pendentes: 15 (P6, P7) e
+  16 (P2, P3). Se os da 16 sairem, a trava 4 fica paga nas duas pontas de baixo (LinkedIn 266,
+  X 174) e a trava 5 tambem (X sem link).
+- **Trava 7.** LinkedIn da 16 abre com sintagma nominal, X com adverbio interrogativo.
+- **Candidatos a vigiar.** (1) Titulo: a 15 e a 16 trazem "Five Claude Skills"; na 17, outra
+  forma. (2) O bloco 5 abre ha tres edicoes com "I did not install or run any of the five"; e fato
+  de escopo, mas vale variar a redacao.
+- **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 512gb e 1tb.
