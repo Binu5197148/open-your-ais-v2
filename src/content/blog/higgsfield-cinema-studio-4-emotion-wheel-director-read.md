@@ -3,8 +3,8 @@ id: "art-166"
 title: "Why 'Be Sad' Ruins Your AI Film"
 description: "How to make a movie with Higgsfield Cinema Studio 4.0: 30 second scenes, 50 references, Tempo, and why the Emotion Wheel note 'be sad' fails. Scene sheet."
 pubDate: "2026-08-13"
-updatedDate: "2026-11-22"
-toolVersion: "2026-11"
+updatedDate: "2026-12-14"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Higgsfield"
@@ -19,6 +19,7 @@ readTime: "8 min read"
 
 <section class="article-note note-correction">
 <h2>Update</h2>
+<p>Updated Dec 14, 2026: still no new version. Cinema Studio 4.0 is the current release 124 days after launch, and the <a href="https://higgsfield.ai/cinema-studio">product page</a> still carries that number. The <a href="https://higgsfield.ai/creator-hub/changelog">Higgsfield changelog</a> was read today and every entry since November 22 is a model or a contest around the tool: MAGI-2 (November 24), Happy Wan (December 7), FLUX 3.1 Video (December 9) and Nano Banana 3 (December 8) joined the platform, and the $500,000 Runtime Contest, whose entries were made in Cinema Studio, closed on December 13. None of them changes the controls described below. One date worth keeping if the film section is why you came: Higgsfield lists a free live stream called The $2M AI Film Workshop on its YouTube channel for December 16 at 18:00 UTC. The scene sheet below is the thing to have filled in before you watch it.</p>
 <p>Updated Nov 22, 2026: no new version. Cinema Studio 4.0 is still the current release, 102 days after launch. The <a href="https://higgsfield.ai/blog">Higgsfield blog</a> was read again today and everything published since October is built around it, not on top of it: Mangaka (November 3), Shorts Studio (November 4), Short Drama Studio (November 15) and another $1,000,000 contest (November 12). The specifications below were rechecked against Higgsfield's announcement and still match. New in this version of the article: a section on building a whole film scene by scene, with the Tempo control the earlier text skipped and a scene sheet to copy.</p>
 <p>Updated Oct 6, 2026: Cinema Studio 4.0 is still the current version, with no new release of the tool on the <a href="https://higgsfield.ai/blog">Higgsfield blog</a> since August 12. The specifications below were rechecked against <a href="https://higgsfield.ai/blog/cinema-studio-4-0">Higgsfield's Cinema Studio 4.0 announcement</a>. Two changes: Magnific is now described correctly as an AI hub rather than an enhancement tool, and a step by step section on using the Emotion Wheel was added.</p>
 </section>
