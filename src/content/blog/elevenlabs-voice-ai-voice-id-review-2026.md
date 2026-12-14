@@ -1,10 +1,10 @@
 ---
 id: "art-059"
 title: "ElevenLabs vs. Real Voice Actors: Can It Compete?"
-description: "How to clone a voice in ElevenLabs on Eleven v4: the 10 second minimum, the new clone strength slider, which plan you need, and where a clone falls short."
+description: "How to clone a voice in ElevenLabs on Eleven v4: the 10 second minimum, where to set clone strength, which plan you need, and where a clone falls short."
 pubDate: "2026-03-02"
-toolVersion: "2026-11"
-updatedDate: "2026-11-24"
+toolVersion: "2026-12"
+updatedDate: "2026-12-14"
 category: "AI"
 tags:
   - "ElevenLabs"
@@ -15,6 +15,8 @@ heroImage: "https://images.unsplash.com/photo-1717842919359-3e92e2d37651?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Updated December 14, 2026. No change of state on cloning. The ElevenLabs <a href="https://elevenlabs.io/docs/changelog" target="_blank" rel="noopener">changelog</a> was read again today: the entries of November 30, December 1, 2 and 7 touch agents, speech to text, SDKs and billing, and none touches Instant or Professional Voice Cloning. Eleven v4 is still the newest speech model. What did change is the price of getting in: the Black Friday offer ended, and the <a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">pricing page</a> today shows a first month of Starter for 1 dollar and of Creator for 11 dollars, usable once, with no end date stated. Regular prices and credits are the same. Two details from the professional cloning guide were missing here and are now in the steps: where ElevenLabs says to set clone strength, and how long fine-tuning can really take.</em></p>
 
 <p><em>Updated November 24, 2026. Two changes on cloning since the last check, both from the ElevenLabs <a href="https://elevenlabs.io/docs/changelog" target="_blank" rel="noopener">changelog</a>. On November 2, Professional Voice Clone fine-tuning for Eleven v4 and v4 Turbo opened to every workspace: an existing professional clone is trained on v4 from My Voices, with the plus button next to Eleven v4. And since late October every voice fine-tuned for a v4 model has a clone strength slider next to stability and similarity. The plans are unchanged: free has no cloning, Starter at 6 dollars is the first with instant cloning, Creator at 22 dollars the first with professional cloning. The one dollar first month mentioned below ended; until December 1 ElevenLabs is running a Black Friday price on Creator and Pro with annual billing, so read the <a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">pricing page</a> on the day. The step by step section now carries the exact upload minimums and a recording checklist to copy.</em></p>
 
@@ -50,8 +52,8 @@ readTime: "7 min read"
 <li><strong>Open Voices and choose Instant Voice Cloning.</strong> Upload the file, name the voice, and confirm you have the right to clone it. That checkbox is a legal statement, not a formality.</li>
 <li><strong>Generate a test line in Text to Speech</strong> with the new voice, then move the three sliders one at a time: stability, similarity and style. Lower stability gives more expressive but less predictable reads.</li>
 <li><strong>Test in the target language</strong> before you promise it to anyone. Coverage across 90+ languages is not the same quality in each.</li>
-<li><strong>Go professional only when the voice has to carry hours.</strong> Professional Voice Cloning asks for 30 minutes to 3 hours of recordings and a verification step, and you can only create one of your own voice. Fine-tuning usually takes 3 to 6 hours, longer when the queue is full, so it is not something to start the morning of a delivery.</li>
-<li><strong>Train it on Eleven v4.</strong> In My Voices, hover over the clone and click the plus button next to Eleven v4. Then test the clone strength slider on the same line at two settings before you lock it for the job.</li>
+<li><strong>Go professional only when the voice has to carry hours.</strong> Professional Voice Cloning asks for 30 minutes to 3 hours of recordings and a verification step, and you can only create one of your own voice. Fine-tuning usually takes 3 to 6 hours, and the <a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning" target="_blank" rel="noopener">professional cloning guide</a> says it can take up to 24, so it is not something to start the morning of a delivery.</li>
+<li><strong>Train it on Eleven v4.</strong> In My Voices, hover over the clone and click the plus button next to Eleven v4. Then set clone strength. The same guide recommends 0% for most uses and 50% for a voice with a unique accent, so start at zero, generate the line, move to 50 and compare before you lock it for the job.</li>
 </ol>
 <p>A checklist to keep next to the microphone, built from the same guide:</p>
 <pre><code>VOICE CLONE SESSION
@@ -60,13 +62,14 @@ readTime: "7 min read"
 [ ] Same mic, same distance, same level for every take
 [ ] Read in the register the job needs (narrator, ad, calm)
 [ ] Instant clone: 1 to 2 min clean audio (floor: 10 s total, 5 s per file)
-[ ] Professional clone: 30 min to 3 h, plus verification
+[ ] Professional clone: 30 min to 3 h, plus verification, own voice only
+[ ] Clone strength on v4: start at 0%, try 50% for a strong accent
 [ ] Plan: Starter or above for instant, Creator or above for professional
 [ ] First test line in the target language, not only in English
 [ ] Note the slider values you approved, per project</code></pre>
 
 <h2>Can You Get ElevenLabs Voice Cloning for Free?</h2>
-<p>No. The free plan includes text to speech, speech to text, sound effects, voice design and music on 10,000 credits a month, but neither kind of cloning. Instant Voice Cloning starts on Starter, 6 dollars a month. Professional Voice Cloning starts on Creator, 22 dollars a month. Until December 1, 2026 ElevenLabs shows a Black Friday price on Creator and Pro for the first year on annual billing; promotions change, so check the page on the day you subscribe. Without a subscription, the closest you get is Voice Design, which builds a new synthetic voice from a text description. It is not your voice, and for a lot of narration work that is fine.</p>
+<p>No. The free plan includes text to speech, speech to text, sound effects, voice design and music on 10,000 credits a month, but neither kind of cloning. Instant Voice Cloning starts on Starter, 6 dollars a month. Professional Voice Cloning starts on Creator, 22 dollars a month. As read on December 14, 2026, the first month costs 1 dollar on Starter and 11 dollars on Creator, once per account, and annual billing gives two months free; promotions change, so check the page on the day you subscribe. One dollar is the cheapest honest test of an instant clone there is: record, clone, generate your real script, and decide before the second month bills. Without a subscription, the closest you get is Voice Design, which builds a new synthetic voice from a text description. It is not your voice, and for a lot of narration work that is fine.</p>
 <p>Two things worth knowing before you pay. The commercial license also starts on Starter, so anything you make on the free plan should stay off client work. And per ElevenLabs' <a href="https://elevenlabs.io/docs/help-center/account/general/what-happens-to-my-cloned-voices-when-i-downgrade-the-tier" target="_blank" rel="noopener">help center</a>, a clone is kept on the account after a downgrade but stops working below the plan that unlocks it: a professional clone sits unusable on Starter or free until you return to Creator. Budget the subscription for the length of the job, not just the week you record.</p>
 
 <h2>Three Kinds of Voice Work, Three Different Answers</h2>
