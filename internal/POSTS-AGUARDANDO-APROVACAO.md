@@ -2415,3 +2415,52 @@ So going offline is a prep routine. Download every model the workflow loads, ins
 The full routine, App Mode, and how to connect Claude to ComfyUI:
 https://openyourais.com/blog/comfyui-app-mode-comfyhub-local-ai-without-node-graph/
 ```
+
+## 14/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 130 impressões (128 ontem); 5 Week Skills ed. 14 com lnkd.in 74 (72 ontem); Adobe MAX (sem link) 6.698; "Não existe atalho" 8.581. Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: print do trecho do anúncio da OpenAI com a frase do "creative work" grifada.
+
+```
+A OpenAI lançou o GPT-6.3 Astra na sexta e escreveu que é o melhor modelo dela até hoje para acelerar trabalho criativo.
+
+Fui procurar a prova.
+
+Tem duas.
+Uma: em 855 pedidos de site, avaliadores preferiram os sites dele aos do modelo anterior em quase quatro de cada cinco comparações.
+Outra: 90,6% num teste de responder perguntas sobre vídeos de uma hora.
+
+Site. E pergunta sobre vídeo.
+
+A novidade é boa. Pela primeira vez o Astra recebe vídeo e áudio direto, sem transcrição no meio. Ouve o tom de quem fala, ouve o ruído de fundo, volta em alguns segundos de um vídeo de uma hora para olhar de novo.
+
+Isso é um assistente de montagem que não cansa. Decupa, marca timecode, acha onde o som muda.
+
+Mas saber o que acontece no minuto 41 não é saber que o take está morto.
+Ninguém publicou nota para isso. Nem a OpenAI.
+
+Deixa ele decupar.
+Quem assiste o material é você.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+GPT-6.3 Astra shipped Friday and it takes video and audio as direct input. OpenAI calls it its best model yet for creative work.
+
+The proof offered: a website preference study and a benchmark for answering questions about hour-long videos. Neither grades a cut.
+
+So test it on the job it can do, assistant editor. Upload a cut you already delivered and paste this:
+
+1. Log it. One line per shot: timecode in, timecode out, what is in frame, what is on the soundtrack.
+2. Mark every place where the sound changes character: room tone jumps, music entries, a line recorded somewhere else.
+3. Name the three weakest moments, one line each, with timecode.
+
+Rules: if you cannot see or hear something clearly, say so. Do not describe a shot you did not look at. Do not tell me what the film means.
+
+If the log matches your edit list, you have a logger. Task 3 tells you whether it is watching or summarising.
+
+The full prompt, the current GPT-6 lineup and which tier to use:
+https://openyourais.com/blog/gpt-6-astra-benchmarks-creative-director-review/
+```

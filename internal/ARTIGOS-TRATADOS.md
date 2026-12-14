@@ -797,3 +797,19 @@ Artigo novo: não escrito hoje (limite de 1 produção pesada por vez; os três 
 Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
 Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; build e verify-indexability passaram (153 URLs, 142 artigos).
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 14/12/2026 (direto na main)
+
+Search Console 3 meses (11/09 a 11/12, via OpenSEO). Prioridade 1 (posição 5 a 15, CTR abaixo de 2%), escolhidos os de trato mais antigo: higgsfield-cinema-studio-4 (40 impressões, posição 7,4, zero clique, 22/11), elevenlabs-voice-ai-voice-id (51 impressões, posição 8,7, zero clique, 24/11) e gpt-6-astra (197 impressões, posição 12,8, 1 clique, 26/11). **vidIQ SEM CRÉDITO (0 de 6.000, renova 27/12): nenhum título foi trocado hoje, porque título só vem do vidIQ. Pesquisa de termo e de perguntas também não rodou; a demanda veio só das consultas reais do Search Console.**
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 14/12 | gpt-6-astra-benchmarks-creative-director-review | The GPT-6 Model You Should Be Using (Not Astra) (mantido, sem vidIQ) | consultas reais: "gpt 6.3 astra benchmark", "gpt 6 astra benchmarks", "gpt6 review" | sem vidIQ | 197 impressões, posição 12,8, 1 clique. ESTADO SUPERADO: GPT-6.3 Astra lançado em 11/12 (post da OpenAI, página de modelos e changelog da API lidos hoje; VentureBeat confirma). Entrada de vídeo e áudio direta, persistent mode em Codex e Responses API, preço igual ao 6.2 Astra (US$ 8 / 40), sem 6.3 Sol. Nota datada, seção de comparação parte do 6.3, H2 novo "What Can GPT-6.3 Astra Do With Video and Audio?" com as duas provas que a OpenAI dá (855 prompts de site, LVBench 90,6% via VentureBeat), prompt colável de decupagem e aviso de segurança do próprio post. Description refeita |
+| 14/12 | elevenlabs-voice-ai-voice-id-review-2026 | ElevenLabs vs. Real Voice Actors: Can It Compete? (mantido, sem vidIQ) | consulta real: "elevenlabs voice id" | sem vidIQ | 51 impressões, posição 8,7, zero clique. SEM MUDANÇA DE ESTADO em clonagem: changelog relido (30/11, 01/12, 02/12, 07/12), nada de IVC/PVC, Eleven v4 segue o mais novo. Estado superado só no preço de entrada: Black Friday acabou; página hoje mostra 1º mês Starter US$ 1 e Creator US$ 11, uma vez. Acrescentado do guia de PVC: clone strength 0% para a maioria e 50% para sotaque forte, fine-tuning até 24 h, só a própria voz |
+| 14/12 | higgsfield-cinema-studio-4-emotion-wheel-director-read | Why 'Be Sad' Ruins Your AI Film (mantido, sem vidIQ) | consulta real: "higgsfield" "cinema studio 4.0" | sem vidIQ | 40 impressões, posição 7,4, zero clique. SEM MUDANÇA DE ESTADO: página do produto e changelog lidos hoje, 4.0 segue a versão atual (124 dias); desde 22/11 só modelos (MAGI-2, Happy Wan, FLUX 3.1 Video, Nano Banana 3) e concursos. Nota datada com o workshop gratuito de 16/12 às 18:00 UTC. Specs não puderam ser relidas na página do produto (carrega dentro do app), o texto não foi mexido |
+
+Artigo novo: não escrito hoje (sem vidIQ não há Portão 1 nem título; a notícia do dia, GPT-6.3 Astra, entrou pelo artigo existente).
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (153 URLs, 142 artigos).
+Etapa 3: 198 links externos dos artigos mexidos nos últimos 7 dias testados; nenhum 404, só bloqueio a robô (403/429) em 10.
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
