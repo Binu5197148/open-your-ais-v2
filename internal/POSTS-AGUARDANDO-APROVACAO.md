@@ -2464,3 +2464,59 @@ If the log matches your edit list, you have a logger. Task 3 tells you whether i
 The full prompt, the current GPT-6 lineup and which tier to use:
 https://openyourais.com/blog/gpt-6-astra-benchmarks-creative-director-review/
 ```
+
+## 15/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 131 impressões (130 ontem); 5 Week Skills ed. 14 com lnkd.in 75 (74 ontem); Adobe MAX (sem link) 6.699 (6.698). Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: uma mão de verdade com creme de verdade, foto simples.
+
+```
+Nos Estados Unidos, o TikTok Shop não deixa mais a IA passar creme no rosto de ninguém.
+
+A regra vale desde 19 de outubro, para beleza e saúde. Vídeo curto não pode usar IA para mostrar o produto sendo usado, nem o efeito dele.
+
+Mão de IA: fora.
+Pele de IA: fora.
+Médico de IA recomendando: fora.
+
+É a mesma empresa que colocou um gerador de vídeo com IA no painel do vendedor.
+
+Eu faço filme com IA e achei a regra certa.
+
+Cenário, luz, movimento de câmera, personagem. Gera à vontade, isso é direção de arte.
+O creme na pele é outra coisa. Ali o anúncio está dizendo: funciona.
+
+E uma pele que não existe não prova nada.
+
+Publicidade sempre teve truque. Purê de batata já fez papel de sorvete em muita foto.
+Mas o sorvete existia. Alguém provou.
+
+Gera o mundo inteiro em volta.
+O produto funcionando, você filma.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Kling 4.5 Preview has a new Draft Mode: a cheap 480p version before you pay for 1080p.
+
+The part to know before you press it: the draft is not a discount. On Higgsfield you pay for the draft and then for the final.
+
+A 45 second clip, quoted this morning:
+
+Draft: 45 credits
+1080p: 112.5 credits
+Draft, then final: 157.5
+
+So if the shot lands on the first try, drafting made it 40% more expensive. From the second attempt on, it saves:
+
+2 attempts: 225 all in 1080p, 202.5 with drafts
+3 attempts: 337.5 against 247.5
+5 attempts: 562.5 against 337.5
+
+Simple rule. Locked shot of a product on a table, go straight to 1080p. Two people, dialogue and a camera move, draft it.
+
+I have not run the model yet. This is the math from the price pages, plus what 4.5 can't do that 4.0 can, and a shot brief to copy:
+https://openyourais.com/blog/kling-4-5-preview-draft-mode-cost/
+```

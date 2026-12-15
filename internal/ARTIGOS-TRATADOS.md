@@ -813,3 +813,21 @@ Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma desc
 Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (153 URLs, 142 artigos).
 Etapa 3: 198 links externos dos artigos mexidos nos últimos 7 dias testados; nenhum 404, só bloqueio a robô (403/429) em 10.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 15/12/2026 (direto na main)
+
+Search Console 3 meses (12/09 a 12/12, via OpenSEO). vidIQ: renováveis zerados até 27/12, mas havia 540 créditos avulsos; gastos 35. Notícia do dia: Kling 4.5 Preview (14/12). Escolhidos os dois artigos que ela deixou velhos (kling-4-0 e happywan, este nunca tratado) e um de prioridade 1 (ai-ugc-ads, 42 impressões, posição 8,5, zero clique, 25/11).
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 15/12 | kling-4-5-preview-draft-mode-cost | NOVO (art-208): Kling 4.5: Don't Use Draft Mode Until You See This (vidIQ 97, o maior de 8, nenhum descartado) | kling 4.5 | 302.265/mês, competição 25, +362% no dia 13/12; "kling ai" 1.844.376; pergunta "how to use kling ai" 128.011 (+34,7%) | Análise documental, nada gerado. Release note da Kling, guia e página da Higgsfield, fal (texto e draft-to-video) lidos hoje; créditos cotados no estimador da Higgsfield. Ângulo: rascunho e final são cobrados separados, o rascunho encarece 40% quem acerta de primeira e compensa da segunda tentativa em diante. Tabela de tentativas, 4.5 contra 4.0, pontos fracos admitidos pela Higgsfield, brief colável. Capa: operador de câmera em silhueta; recusadas três (borrão noturno, retrato genérico, fumante) |
+| 15/12 | kling-4-0-30-second-long-take-what-directors-get | The Truth About Kling 4.0: Is It Still Worth It? (antes: The Truth About Kling 4.0: A Director's Analysis) | kling 4.0 | 751.308/mês (-35%), competição 62; "how to use kling 4.0" 22.718; "how to prompt kling 4.0" 7.421 | ESTADO SUPERADO: dizia que 4K, 1080p, 21:9 e API estavam por vir e que o modelo não estava na Higgsfield. Tudo corrigido com fonte lida hoje; extensão de 2 minutos segue sem confirmação. H2 novo "Kling 4.0 or Kling 4.5?", preços de hoje (30 s: 75 / 112,5 / 270 créditos em 720p / 1080p / 4K). vidIQ 96, o maior, nenhum descartado |
+| 15/12 | ai-ugc-ads-tiktok-shop-brands-banning-director-read | TikTok Shop AI UGC: What You Can't Do (antes: Don't Get Your Commissions Stripped: AI UGC Guide) | ai ugc ads | perguntas "how to create ai ugc ads" 183.649, "how to make ai ugc ads" 179.877 (+32,7%), "for free" 82.477 (+72%) | CORREÇÃO DE ERRO NOSSO: a nota de 25/11 dizia que não havia regra oficial nova. Havia: política de AIGC do TikTok Shop US (atualizada em 02/09) e restrição para beleza, cuidado pessoal e saúde em vigor desde 19/10 (Policy Pulse), as duas abertas e lidas hoje. H2 novo com o que é proibido e permitido, passo 4 e brief ajustados. vidIQ 95, o maior, nenhum descartado |
+| 15/12 | happywan-45-second-video-what-one-take-costs | Don't Run a HappyWan Take Without This (mantido, de 09/12) | happywan | medido em 09/12 | Deixou de ser o único com 45 s. H2 novo "HappyWan or Kling 4.5 for a 45 second take?" e o preço em créditos da Higgsfield (45 / 90 / 180), que faltava. Tabela da Alibaba relida: sem mudança |
+
+Também: nota datada em kling-3-0-motion-control (o 4.5 não aceita vídeo de referência, Motion Control segue no 3.0 e 2.6).
+DEFEITO ANTIGO CORRIGIDO: no celular, artigo com bloco de código ficava mais largo que a tela (504 a 775 px numa coluna de 327) e cortava o texto. 101 dos 144 artigos têm bloco de código. Causa: .prose centrado por margem automática dentro da grade. Uma linha de CSS em BlogPost.astro; desktop idêntico (775 px antes e depois).
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; build e verify-indexability passaram (155 URLs, 144 artigos).
+Nunca tratados: 39 dos 144.
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
