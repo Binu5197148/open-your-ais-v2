@@ -279,6 +279,11 @@ const latestHref = all[0] ? `/blog/${all[0].id}/` : '/blog/';
      which resolves to its min-content, so the ad would still push the column
      wider than the track it sits in. */
   .post-body__grid > * { min-width: 0; }
+  /* .prose centres itself with auto margins, and a grid item with auto margins is
+     sized to its content instead of its track. One long line of code was widening
+     the whole article on a phone. A definite width keeps it inside the track;
+     its own max-width still sets the measure on desktop. */
+  .post-body__grid > .prose { width: 100%; }
   [data-post-layout="toc"] .post-body__grid { grid-template-columns: 240px minmax(0, 1fr) 240px; }
   [data-post-layout="narrow"] .prose { max-width: var(--measure-narrow); }
   .post-toc { display: none; }
