@@ -3,7 +3,7 @@ id: "art-083"
 title: "Kling Motion Control: What You Need to Know"
 description: "Kling Motion Control copies one movement onto a new character. The steps, the per-second price, the cheaper 2.6 path and why viral cat videos break at the face."
 pubDate: "2026-03-15"
-updatedDate: "2026-12-12"
+updatedDate: "2026-12-15"
 toolVersion: "2026-12"
 category: "AI"
 tags:
@@ -19,6 +19,7 @@ author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
 
+<p><em>Updated December 15, 2026. Kling 4.5 Preview launched on December 14 and does not change this page. Its <a href="https://kling.ai/release-note/release-notes/Kling_4_5_Preview" target="_blank" rel="noopener">release note</a> lists text and first or last frame as the only inputs, with no reference video, so repeating a movement still means 3.0 or 2.6. What 4.5 is for is in <a href="/blog/kling-4-5-preview-draft-mode-cost/">the Draft Mode piece</a>.</em></p>
 <p><em>Updated December 12, 2026. Kling's <a href="https://kling.ai/quickstart/motion-control-user-guide" target="_blank" rel="noopener">Motion Control guide</a> was reread today. It still covers VIDEO 3.0 and 2.6 only, with the same prices. Two things the guide says that this page did not: the older 2.6 version costs less per second, and a pet face driving a human movement is the case Kling itself warns about. Both are below, including a new section on the viral cat videos. Nothing was generated for this update.</em></p>
 <p><em>Updated November 28, 2026. Rechecked against <a href="https://kling.ai/quickstart/motion-control-user-guide" target="_blank" rel="noopener">Kling's Motion Control guide</a> today: it still covers VIDEO 3.0 and 2.6 only, and it now publishes the price, so there is a new section on cost. Some third-party guides describe a reference video in Kling 4.0 as motion control. Kling's own pages do not call it that, so this page keeps the split below. <a href="https://higgsfield.ai/creator-hub/changelog" target="_blank" rel="noopener">Higgsfield's changelog</a> lists Kling 4.0, Kling 3.0 and Kling Motion Control as separate models, with a provider outage on all three resolved on November 2. Nothing here was tested for this update.</em></p>
 <p><em>Updated November 9, 2026. Kling 4.0 launched on October 15, so this is no longer the newest Kling model. On the date of this note, Kling's own Motion Control guide still covers versions 3.0 and 2.6 only, which is why this page stays useful. The leaderboard positions and rival models below are the March picture. The new section near the end has the current state, read from Kling's and Kuaishou's published pages. Kling 4.0 was not tested for this update. An earlier version of this piece reported test impressions that could not be substantiated; those lines were removed.</em></p>
