@@ -3,6 +3,7 @@ id: "art-206"
 title: "Don't Run a HappyWan Take Without This"
 description: "HappyWan makes 45 seconds of video with sound in one request. The three defaults that set the bill, the official price per second, and a sheet to copy first."
 pubDate: "2026-12-09"
+updatedDate: "2026-12-15"
 toolVersion: "2026-12"
 category: "AI"
 tags:
@@ -16,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1758771816404-d4de53a775fc?ixid=M3
 author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
+
+<p><em>Updated December 15, 2026. HappyWan is no longer the only model with a 45 second take: Kling 4.5 Preview reached the same length on December 14. There is a new section comparing the two, and Higgsfield's credit price for HappyWan, which its page did not print, is now here as quoted by its cost estimator. Nothing was generated for this update.</em></p>
 
 <p>HappyWan is Alibaba's new video model, and the number attached to it everywhere is 45. One request returns up to 45 seconds of video with sound, where Wan 3.0 stopped at 30. Alibaba Cloud's API reference for it is dated December 8, 2026, and Higgsfield, the hub I work in, put it live the same week under the line "HappyWan, formerly Black Falcon."</p>
 
@@ -76,6 +79,27 @@ readTime: "7 min read"
 
 <p>Higgsfield charges in credits, and its page prints no number for HappyWan. It says the cost depends on length and resolution and is shown before you generate. On a hub, that figure on the button is the quote. Read it every time.</p>
 
+<p>I asked its cost estimator on December 15 for a full 45 seconds in 16:9. The answer was 45 credits in 480p, 90 in 720p and 180 in 1080p, which is 1, 2 and 4 credits a second.</p>
+
+<h2>HappyWan or Kling 4.5 for a 45 second take?</h2>
+
+<p>Same length, different tools. These are Higgsfield's numbers on December 15, for the full 45 seconds.</p>
+
+<table>
+<thead>
+<tr><th></th><th>HappyWan</th><th>Kling 4.5 Preview</th></tr>
+</thead>
+<tbody>
+<tr><td>480p</td><td>45 credits</td><td>45 credits, as a draft</td></tr>
+<tr><td>720p</td><td>90 credits</td><td>not offered</td></tr>
+<tr><td>1080p</td><td>180 credits</td><td>112.5 credits</td></tr>
+<tr><td>Reference images, video, audio</td><td>yes</td><td>no, only first and last frame</td></tr>
+<tr><td>Edit or extend a clip</td><td>yes</td><td>no</td></tr>
+</tbody>
+</table>
+
+<p>Kling is cheaper at 1080p, and its 480p draft can be turned into the 1080p version of the same clip. HappyWan takes your character and your product as references. If the person in the shot has to be a specific person, that row decides it before the price does. When the Kling draft pays off and when it does not is worked out in <a href="/blog/kling-4-5-preview-draft-mode-cost/">the piece on Kling 4.5 Draft Mode</a>.</p>
+
 <h2>How do you use HappyWan, and is there a free way?</h2>
 
 <p>I could confirm two doors on official pages.</p>
@@ -131,11 +155,12 @@ the video link lasts 24 hours. Download it the same day</code></pre>
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Read December 9, 2026. This is a documentary analysis. No video was generated for this article, and every number is the publisher's own.</p>
+<p>Read December 9, 2026, with the Higgsfield credits and the Kling comparison added December 15. This is a documentary analysis. No video was generated for this article, and every number is the publisher's own.</p>
 <ol>
 <li>Modes, 2 to 45 seconds, 24 fps, 70 reference inputs and their limits, model names, the defaults for duration, resolution, audio, ratio and watermark, the workspace address rule and the 24 hour result link: <a href="https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-api-reference" target="_blank" rel="noopener">Alibaba Cloud Model Studio, HappyWan video generation API reference</a>, last updated December 8, 2026.</li>
 <li>Price per second for happywan and happywan-prime in the Singapore region, the billing of input video, no free quota and no charge for failed requests: <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noopener">Alibaba Cloud Model Studio, model pricing</a>. The dollar totals for 45 seconds, the edit example and the 40 percent figure are my arithmetic on those rates.</li>
 <li>Availability on Higgsfield, paid plans, the 10 free credits, Black Falcon as the code name on Higgsfield Arena and the 30 second limit of Wan 3.0: <a href="https://higgsfield.ai/happy-wan" target="_blank" rel="noopener">Higgsfield, HappyWan model page</a>.</li>
+<li>Kling 4.5 Preview length, inputs and draft: <a href="https://kling.ai/release-note/release-notes/Kling_4_5_Preview" target="_blank" rel="noopener">Kling, 4.5 Preview release note</a>. Its credit price: <a href="https://higgsfield.ai/blog/kling-4-5-on-higgsfield" target="_blank" rel="noopener">Higgsfield, Kling 4.5 guide</a>.</li>
 <li>For the three names in one place, an independent summary that reaches the same facts from the same primary pages: <a href="https://www.yottalabs.ai/post/black-falcon-happywan-wan-4-0-specs-pricing" target="_blank" rel="noopener">Yotta Labs, Black Falcon, HappyWan, and Wan 4.0</a>.</li>
 </ol>
 </section>
