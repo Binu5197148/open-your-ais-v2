@@ -1,10 +1,10 @@
 ---
 id: "art-137"
-title: "Can You Run Seedance 2.5 Locally? The Truth"
-description: "Seedance 2.5 has no public weights, so it only runs on hosted platforms. Where to use it, what 8 seconds costs, and why the unbroken 30-second take matters."
+title: "Seedance 2.5 vs. Local Models: What You Need to Know"
+description: "Seedance 2.5 does not run locally: ByteDance never released the weights. What 30 seconds costs by credit and by API, and which open models run at home."
 pubDate: "2026-07-16"
-updatedDate: "2026-11-13"
-toolVersion: "2026-11"
+updatedDate: "2026-12-16"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Seedance"
@@ -18,7 +18,9 @@ author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
 
-<p><em>Updated November 13, 2026. The question people type about this model now is whether it can run on their own machine. It cannot. ByteDance has not published Seedance 2.5 weights, and ComfyUI reaches it through a hosted partner node. The two sections right below answer that and list where to use it and what it costs today. The rest of the piece, on why the unbroken take is the real change, stands as written in July. This is a reading of documentation and published pricing, not a test log. I found no announcement of a newer Seedance version as of this date, so 2.5 is still the current model.</em></p>
+<p><em>Updated December 16, 2026. ByteDance unveiled <a href="/blog/seedance-2-6-price-length-what-bytedance-published/">Seedance 2.6</a> today, and the local answer stays the same: the launch pages talk about an app and an API, not about weights. The price section now has credits and API dollars for a full 30 second take, and there is a table for choosing between Seedance and a model on your own machine. Nothing was generated for this update.</em></p>
+
+<p><em>Updated November 13, 2026. The question people type about this model now is whether it can run on their own machine. It cannot. ByteDance has not published Seedance 2.5 weights, and ComfyUI reaches it through a hosted partner node. The two sections right below answer that and list where to use it and what it costs today. The rest of the piece, on why the unbroken take is the real change, stands as written in July. This is a reading of documentation and published pricing, not a test log. </em></p>
 
 <h2>Can you run Seedance 2.5 locally?</h2>
 
@@ -28,9 +30,40 @@ readTime: "6 min read"
 
 <p>If local is a hard requirement, for a client under NDA or a machine with no network, you are choosing a different model. The open-weight lines are Lightricks LTX and Alibaba's Wan, and I covered both: <a href="/blog/ltx-video-2-honest-review-commercial-director/">what changed from LTX 2 to LTX 2.5 and how to install it</a>, and <a href="/blog/wan-3-0-ships-closed-open-line-stopped-at-2-2/">why Wan's open line stopped at 2.2</a>.</p>
 
+<h2>Seedance 2.5 or a local model: how do you choose?</h2>
+
+<table>
+<thead>
+<tr><th>Your situation</th><th>Go with</th></tr>
+</thead>
+<tbody>
+<tr><td>The client's files cannot leave the building</td><td>Local, an open-weight model</td></tr>
+<tr><td>No suitable GPU, or no time to set one up</td><td>Seedance 2.5, hosted</td></tr>
+<tr><td>One 30 second take with sound and many references</td><td>Seedance 2.5, hosted</td></tr>
+<tr><td>Hundreds of short variations where each attempt has to cost nothing extra</td><td>Local</td></tr>
+<tr><td>You need the same model to exist next year, unchanged</td><td>Local. A file on your disk does not get retired</td></tr>
+</tbody>
+</table>
+
+<p>The first row decides more jobs than quality does. A hosted model means the storyboard, the product and the face of the actor travel to somebody else's server. Read the contract before you read the benchmark.</p>
+
+<p>Seedance 2.6 does not move any of these rows. Neither its <a href="https://dreamina.capcut.com/seedance/seedance-2-6" target="_blank" rel="noopener">Dreamina page</a> nor its API price list mentions weights to download.</p>
+
 <h2>Where can you use Seedance 2.5, and what does it cost?</h2>
 
 <p>Through ByteDance's own apps and its developer cloud, BytePlus ModelArk outside China, or through a hub that resells access. I run it on Higgsfield, so that is the price I can point to. <a href="https://higgsfield.ai/blog/seedance-2-5-pricing-2026" target="_blank" rel="noopener">Higgsfield's pricing page</a> lists eight seconds at 24 credits in 480p, 56 in 720p and 128 in 1080p. Check it before you plan a month, because those numbers already moved once since August.</p>
+
+<p>For the full 30 seconds in one take, on December 16, 2026:</p>
+
+<table>
+<thead>
+<tr><th>30 seconds, 16:9</th><th>480p</th><th>720p</th><th>1080p</th></tr>
+</thead>
+<tbody>
+<tr><td>Higgsfield</td><td>90 credits</td><td>210 credits</td><td>480 credits</td></tr>
+<tr><td>BytePlus, by API</td><td>$3.08</td><td>$6.94</td><td>$17.06</td></tr>
+</tbody>
+</table>
 
 <p>A routine to copy, built on that price ladder:</p>
 
@@ -92,5 +125,5 @@ readTime: "6 min read"
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Published Jul 16, 2026. Corrected Jul 23, 2026: rollout date softened to "early July" (sources support a target window, not a July 3 start); "same latent space" architecture claim replaced with the documented "same generation pass"; Runway workflow mention updated per current tool stack. Corrected Aug 9, 2026: this article was written during the staged pre-release window, and the rollout timeline is now confirmed. Seedance 2.5 was released on July 31, 2026, with the public developer API and Experience Center opening August 7, 2026 (sources: BytePlus/Lumina, kie.ai, Morphic, EvoLink, Apiframe). The opening paragraph has been updated to the confirmed dates. Resolution claim clarified: platform documentation describes 4K as delivered through upscaling, with the base model generating at lower resolution internally, so "in 4K" has been qualified rather than stated as a single-pass output. The craft argument is unchanged. Updated Nov 13, 2026: added the sections on local use, access and cost. Sources: ComfyUI partner node documentation for Seedance 2.5 (docs.comfy.org) for the hosted route, duration, resolutions and reference limits; Krea (krea.ai, October 26, 2026) for the absence of public weights and the BytePlus ModelArk route; Higgsfield's pricing page (higgsfield.ai) for credits per eight seconds. The line that claimed native 4K output was corrected to match the documentation, and a line stating a number of years of career was removed.</p>
+<p>Published Jul 16, 2026. Corrected Jul 23, 2026: rollout date softened to "early July" (sources support a target window, not a July 3 start); "same latent space" architecture claim replaced with the documented "same generation pass"; Runway workflow mention updated per current tool stack. Corrected Aug 9, 2026: this article was written during the staged pre-release window, and the rollout timeline is now confirmed. Seedance 2.5 was released on July 31, 2026, with the public developer API and Experience Center opening August 7, 2026 (sources: BytePlus/Lumina, kie.ai, Morphic, EvoLink, Apiframe). The opening paragraph has been updated to the confirmed dates. Resolution claim clarified: platform documentation describes 4K as delivered through upscaling, with the base model generating at lower resolution internally, so "in 4K" has been qualified rather than stated as a single-pass output. The craft argument is unchanged. Updated Nov 13, 2026: added the sections on local use, access and cost. Sources: ComfyUI partner node documentation for Seedance 2.5 (docs.comfy.org) for the hosted route, duration, resolutions and reference limits; Krea (krea.ai, October 26, 2026) for the absence of public weights and the BytePlus ModelArk route; Higgsfield's pricing page (higgsfield.ai) for credits per eight seconds. The line that claimed native 4K output was corrected to match the documentation, and a line stating a number of years of career was removed. Updated Dec 16, 2026: credits from Higgsfield's cost estimator; API figures are six times the 5 second examples on <a href="https://docs.byteplus.com/en/docs/ModelArk/1544106" target="_blank" rel="noopener">BytePlus ModelArk pricing</a>, 16:9 with no video input; the choosing table is editorial judgment, not a benchmark.</p>
 </section>
