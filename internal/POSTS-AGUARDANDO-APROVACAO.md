@@ -2520,3 +2520,54 @@ Simple rule. Locked shot of a product on a table, go straight to 1080p. Two peop
 I have not run the model yet. This is the math from the price pages, plus what 4.5 can't do that 4.0 can, and a shot brief to copy:
 https://openyourais.com/blog/kling-4-5-preview-draft-mode-cost/
 ```
+
+## 16/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 133 impressões (131 ontem); 5 Week Skills ed. 14 com lnkd.in 77 (75 ontem); Adobe MAX (sem link) 6.701 (6.699). Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Mesmo dispositivo do post do Adobe MAX (palco contra o que está escrito). Pede imagem: captura da tabela de preços com a coluna 480p "Not supported".
+
+```
+Hoje de manhã saiu o Seedance 2.6. No palco, em Xangai, com o Jet Li lutando contra os próprios personagens.
+
+Seedance é o modelo que eu mais uso. Fui ler o que está escrito.
+
+No palco: 45 segundos por tomada.
+Na página da própria ByteDance: de 4 a 30.
+
+No palco: 70 referências.
+Na página: 50. Igual ao anterior.
+
+A API ainda não abriu. Mas a tabela de preço já está no ar.
+6% mais caro por segundo.
+
+E não é isso que me incomoda.
+
+Na tabela da API, sumiu o 480p.
+Era ali que eu ensaiava barato. Roda pequeno, vê se a cena funciona, joga fora, roda de novo. Só a boa vai pro tamanho grande.
+
+Tirar o ensaio e vender a estreia mais cara.
+Quem já pisou num set sabe onde isso termina.
+
+Não é crítica ao modelo. Pode ser ótimo, e eu vou querer usar.
+É que a luta do Jet Li funciona porque um dia ele lutou aquilo de verdade, na frente de uma câmera. E ensaiou muito antes.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Seedance 2.6 was unveiled this morning. The API isn't open yet, but the price list already is.
+
+Everyone will quote the small number: about 6% more per second than 2.5.
+
+These two matter more:
+
+1. There is no 480p on the API list. That was the cheap rehearsal. A 30 second shot with three rehearsals and a 1080p final goes from $26.31 on 2.5 to $32.46 on 2.6. That's 23%, not 6.
+
+2. You pay for the video you upload too. A new 5 second shot at 1080p is $3.01. The same 5 seconds made from a 30 second clip is $12.59. Trim before you upload.
+
+And the 45 second takes from the stage? ByteDance's own Dreamina page says 4 to 30 seconds.
+
+I haven't run it. This is the price list and the product page, read today, plus a one-shot test to copy before you move a project:
+https://openyourais.com/blog/seedance-2-6-price-length-what-bytedance-published/
+```

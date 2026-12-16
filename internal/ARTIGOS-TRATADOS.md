@@ -831,3 +831,21 @@ Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma desc
 Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; build e verify-indexability passaram (155 URLs, 144 artigos).
 Nunca tratados: 39 dos 144.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 16/12/2026 (direto na main)
+
+Search Console 3 meses (13/09 a 13/12, via OpenSEO). vidIQ: 130 créditos avulsos, gastos 35. Notícia do dia: Seedance 2.6, apresentado hoje em Xangai. Tratados os três artigos do Seedance 2.5 que ela (e o fim da promoção da Higgsfield em 14/12) deixou velhos.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 16/12 | seedance-2-6-price-length-what-bytedance-published | NOVO (art-209): Why Seedance 2.6 Is More Expensive Than You Think (vidIQ 96, o maior de 8) | seedance 2.6 | 61.484/mês no primeiro dia, competição 42; "seedance 2.5" 5.913.953 | Análise documental, nada gerado. Preço lido no BytePlus (página atualizada hoje), Dreamina (4 a 30 s e 50 arquivos, contra 45 s e 70 do palco), catálogos Ark, BytePlus e Higgsfield ainda sem o 2.6. Ângulo: some o 480p na API, ensaio fica 23% mais caro; edição cobra o vídeo enviado. Teste colável. Capa: operador de steadicam; recusadas rua à noite e fumante |
+| 16/12 | seedance-2-5-1080p-what-the-resolution-upgrade-costs | Why Seedance 2.5 Draft Mode Costs More (antes: Why You Should Avoid Seedance 2.5 Draft Mode) | seedance 2.5 | 5.913.953/mês, competição 54 | 102 impressões, posição 6,5, zero clique. ESTADO SUPERADO: rascunho grátis acabou em 14/12 e o post da Higgsfield saiu do ar (link morto removido). Tabela nova de tentativas com cotação de hoje (90 / 210 / 480 créditos por 30 s), Flash com preço (150), H2 "Seedance 2.5 or 2.6 for rehearsing?". Título nota 94; o de 95 ("Don't Use ... Yet!") não foi usado porque o texto não paga o "Yet" |
+| 16/12 | how-to-use-seedance-2-5-director-prompting-method | Can You Get Seedance 2.5 For Cheap? (Truth) (antes: Pro-Level Seedance 2.5 Results: A Simple Guide) | how to seedance 2.5 free | 233.823/mês, competição 28; "how to use seedance 2.5" 296.468 | 27 impressões, posição 6,6, zero clique. Resposta real sobre acesso barato (Dreamina, US$ 0,29 no primeiro mês para contas elegíveis nos EUA, cerca de 42 s em 720p), H2 sobre o 2.6, créditos corrigidos (70 por 10 s e 56 por 8 s em 720p). vidIQ 94, o maior |
+| 16/12 | seedance-2-5-30-second-4k-single-pass-director-take | Seedance 2.5 vs. Local Models: What You Need to Know (antes: Can You Run Seedance 2.5 Locally? The Truth) | seedance 2.5 | idem | Menos de 25 impressões. Tabela para escolher entre hospedado e local, preço de 30 s em créditos e em API. vidIQ 94; o de 98 tinha 64 caracteres |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; build e verify-indexability passaram (156 URLs, 145 artigos).
+Etapa 3: 240 links externos dos artigos mexidos desde 09/12 testados; um morto de verdade (o post da Higgsfield no X), corrigido; o resto é bloqueio a robô.
+AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10).
+Nunca tratados: 38 dos 145 (o novo não conta).
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
