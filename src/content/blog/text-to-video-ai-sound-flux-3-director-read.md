@@ -1,10 +1,10 @@
 ---
 id: "art-147"
 title: "FLUX 3 Video: What You Need to Know"
-description: "FLUX 3 Video makes dialogue and room tone in the same pass as the picture. Is it out, how to get access, and why sound is the right test, not 20 seconds."
+description: "FLUX 3.1 Video is out, with sound included and half price until December 23. What changed from FLUX 3, what it costs, and how to judge sound you got for free."
 pubDate: "2026-07-25"
-updatedDate: "2026-10-09"
-toolVersion: "2026-10"
+updatedDate: "2026-12-17"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Text to Video"
@@ -20,7 +20,8 @@ readTime: "6 min read"
 
 <section class="article-note note-correction">
 <h2>Update</h2>
-<p>Updated Oct 6, 2026: this article was written on July 25, during gated early access. Since then FLUX 3 Video became <a href="https://bfl.ai/blog/flux-3-video">generally available through the BFL API and select partners</a> (Black Forest Labs, August 4), <a href="https://bfl.ai/blog/flux-video-upscale">FLUX Video Upscale</a> added regeneration up to 4K (August 20), and the robotics variant <a href="https://bfl.ai/blog/flux-3-action">FLUX 3 Action shipped with open weights</a> (September 23). FLUX 3 Image and an open-weight FLUX 3 Dev are still on the roadmap with no date. The Sora API mentioned below did go dark on September 24. Where the text says "early access" or "later this year", read it as the July state. A new section answers whether FLUX 3 is out and how to get access.</p>
+<p>Updated Dec 17, 2026: <a href="https://bfl.ai/blog/flux-3-1-video">FLUX 3.1 Video</a> became the current model on December 9. It takes images, clips and audio as references in one request, and there is a new section below with what changed and what it costs. We also got something wrong here. Our October check said FLUX 3 Image had been announced and not released. It had been in the API since October 1, according to <a href="https://docs.bfl.ai/release-notes">Black Forest Labs' release notes</a>. The list of what is out has been corrected.</p>
+<p>Updated Oct 6, 2026: this article was written on July 25, during gated early access. Since then FLUX 3 Video became <a href="https://bfl.ai/blog/flux-3-video">generally available through the BFL API and select partners</a> (Black Forest Labs, August 4), <a href="https://bfl.ai/blog/flux-video-upscale">FLUX Video Upscale</a> added regeneration up to 4K (August 20), and the robotics variant <a href="https://bfl.ai/blog/flux-3-action">FLUX 3 Action shipped with open weights</a> (September 23). The Sora API mentioned below did go dark on September 24. Where the text says "early access" or "later this year", read it as the July state. A new section answers whether FLUX 3 is out and how to get access.</p>
 </section>
 
 <h2>What does FLUX 3 change about text to video AI?</h2>
@@ -70,20 +71,61 @@ readTime: "6 min read"
 
 <p>Second, when the sound arrives for free, listen to it as an editor rather than an owner. Mute the clip and watch it once. Decide what it should sound like before you hear what the model decided. Then unmute. If the two agree, you got lucky and you kept your judgment. If they disagree, you just found the actual creative decision in the shot, and it was hiding in a track you would otherwise have accepted without noticing.</p>
 
-<p>An open-weight video release, which Black Forest Labs still lists only as roadmap, is when this genuinely changes for people who cannot depend on one hosted API. That is the version worth preparing for, because that is the version that ends up in everyone's pipeline.</p>
+<p>An open-weight video release, which had not happened as of December 17, is when this genuinely changes for people who cannot depend on one hosted API. That is the version worth preparing for, because that is the version that ends up in everyone's pipeline.</p>
 
 <p>The models keep getting better at filling rooms. None of them has learned what a room is for. That question still walks in with a person, and it is still the whole job.</p>
 
+<h2>What changed in FLUX 3.1 Video, and what does it cost?</h2>
+
+<p>Three things changed for someone who makes scenes.</p>
+
+<ul>
+<li><strong>References.</strong> One to eight in a single request, in any mix of images, video clips and audio. A character sheet, a location, a clip for the movement and a voice can go in together.</li>
+<li><strong>Editing.</strong> Pass an existing clip as a video reference and ask for the change: swap a subject, relight, reframe the camera.</li>
+<li><strong>Size.</strong> From 720p up to 4K in the same endpoint, at 24 frames per second, still with a 20 second limit.</li>
+</ul>
+
+<p>Sound comes in the price, and references are not billed separately. These are the list prices per second of finished video, for the quality mode.</p>
+
+<table>
+<thead><tr><th></th><th>720p</th><th>1080p</th><th>2K</th><th>4K</th></tr></thead>
+<tbody>
+<tr><td>From text or a first frame</td><td>$0.12</td><td>$0.22</td><td>$0.28</td><td>$0.41</td></tr>
+<tr><td>From references, or an edit</td><td>$0.13</td><td>$0.23</td><td>$0.30</td><td>$0.44</td></tr>
+</tbody>
+</table>
+
+<p>Until December 23 the launch discount takes 50 percent off, then 25 percent until January 6, 2027. A faster mode costs two cents less per second at list price. At list price, a ten second shot with references at 1080p is $2.30.</p>
+
+<p>One comparison worth having in mind this week: Meta's <a href="/blog/muse-video-2-vs-seedance-price-limits-director-read/">Muse Video 2</a>, released on December 16, charges $0.08 a second with sound, but stops at 720p and bills the video you send in. FLUX does not charge for references. If your work starts from existing footage, do the math on both before choosing.</p>
+
+<p>To test the sound, use the same habit I describe above, written as a routine:</p>
+
+<pre><code>SOUND TEST FOR ANY MODEL WITH NATIVE AUDIO
+
+1. Generate the shot. Do not unmute it.
+2. Watch it three times, silent.
+3. Write one line for each:
+   What room is this?
+   What is the one sound the scene needs?
+   Where should it go quiet?
+4. Unmute. Compare with your three lines.
+5. Match: keep the track.
+   Close: keep the ambience, replace the one sound.
+   No match: mute it and build your own.
+6. Never deliver a track you did not write step 3 for.</code></pre>
+
 <h2>Is FLUX 3 out, and how do you get access?</h2>
 
-<p>Partly. As of October 8, 2026, two members of the family are out and two are not. FLUX 3 Video has been generally available since August 4, and FLUX 3 Action, the robotics model, shipped with open weights on September 23. FLUX 3 Image and an open-weight FLUX 3 Dev are still presented as roadmap items, with no date on the <a href="https://bfl.ai/blog">Black Forest Labs blog</a>.</p>
+<p>Yes, as of December 17, 2026, with one piece missing. Video, image and robotics models are all available. What has not shipped is open weights for video.</p>
 
 <ol>
-<li><strong>FLUX 3 Video:</strong> generally available since August 4, 2026 through the <a href="https://bfl.ai/blog/flux-3-video">BFL API and select partners</a>. Clips run up to 20 seconds, with dialogue, effects and ambience generated alongside the picture, at HD with Full HD through upscaling.</li>
+<li><strong>FLUX 3.1 Video:</strong> the current one, generally available through the <a href="https://docs.bfl.ai/release-notes">BFL API</a> since December 9, 2026.</li>
+<li><strong>FLUX 3 Video:</strong> the version this article was written about, available since August 4, 2026 through the <a href="https://bfl.ai/blog/flux-3-video">BFL API and select partners</a>. Clips run up to 20 seconds, with dialogue, effects and ambience generated alongside the picture, at HD with Full HD through upscaling.</li>
 <li><strong>Higher resolution:</strong> <a href="https://bfl.ai/blog/flux-video-upscale">FLUX Video Upscale</a> regenerates a clip at roughly 1080p, 2K or 4K, in a Precise or a Creative mode, through the same API and the BFL playground.</li>
 <li><strong>Through a tool you already use:</strong> several platforms list FLUX 3 in their model menus, <a href="https://invideo.io/blog/flux-3-ai-video-generator/">invideo among them</a>. Check the partner you work with before opening a new account.</li>
-<li><strong>Open weights:</strong> not for video yet. Black Forest Labs lists an open-weight FLUX 3 Dev on its roadmap. The only FLUX 3 weights published so far are FLUX 3 Action, a robotics model, under separate non-commercial and self-hosted commercial terms.</li>
-<li><strong>FLUX 3 Image:</strong> announced, not released.</li>
+<li><strong>Open weights:</strong> not for video. The published ones are <a href="https://bfl.ai/blog/flux-3-image-klein">FLUX 3 Image Klein</a>, an image model that runs on consumer GPUs (October 15), and FLUX 3 Action, for robotics. Check the license of each before client work.</li>
+<li><strong>Images:</strong> FLUX 3 Image has been in the API since October 1, and FLUX 3.1 Image since December 3.</li>
 </ol>
 
 <p>The practical rule from the client section above still holds. The video model that was gated in July is now an API model, which is better ground. It is still one company's API, and the weights that would put it in everyone's pipeline have not shipped.</p>
@@ -91,6 +133,7 @@ readTime: "6 min read"
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
 <p>Published Jul 25, 2026. FLUX 3 launch date, architecture, variant availability, and early access partner list verified against Black Forest Labs' own announcement on GlobeNewswire (Jul 23, 2026). The 20-second native-audio specification verified against VentureBeat, The Decoder, Decrypt, and TechTimes. Sora shutdown dates verified against The Decoder and TechCrunch.</p>
+<p>Rechecked Dec 17, 2026: <a href="https://bfl.ai/blog/flux-3-1-video">FLUX 3.1 Video</a>, <a href="https://docs.bfl.ai/release-notes">release notes</a> (dates, prices, references and discounts) and <a href="https://bfl.ai/pricing">pricing page</a>. Muse Video 2 price from <a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing</a>.</p>
 <p>Rechecked Oct 8, 2026 against Black Forest Labs: <a href="https://bfl.ai/blog/flux-3">FLUX 3 announcement</a>, <a href="https://bfl.ai/blog/flux-3-video">FLUX 3 Video</a>, <a href="https://bfl.ai/blog/flux-video-upscale">FLUX Video Upscale</a>, <a href="https://bfl.ai/blog/flux-3-action">FLUX 3 Action</a>, <a href="https://bfl.ai/models/flux-3-action">FLUX 3 Action model page</a>; and OpenAI's <a href="https://developers.openai.com/api/docs/deprecations">API deprecations page</a> for the September 24 Sora 2 shutdown. This is a documentary analysis, not a hands-on test.</p>
 <p>Corrected Jul 27, 2026, by the daily fact-check pass: the article originally stated FLUX 3 Video outputs "up to 20 seconds at 720p" and built the comparison paragraph on that figure. Black Forest Labs has published no output resolution ceiling for FLUX 3 Video. The 720p figure comes from its human-preference benchmark, which used 10-second clips at 720p (confirmed against The Decoder, MarkTechPost, and TestingCatalog). The two affected sentences were rewritten to attribute 720p to the benchmark rather than to the model's output specification. The argument, that sound matters more than resolution, is unchanged.</p>
 </section>
