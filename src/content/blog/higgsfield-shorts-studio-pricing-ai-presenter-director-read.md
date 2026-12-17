@@ -1,10 +1,10 @@
 ---
 id: "art-197"
 title: "Higgsfield Shorts Pricing: What They Don't Tell You"
-description: "How to make shorts with Higgsfield Shorts Studio, step by step, and what each take costs: 6 credits a second on Basic, 16 on High, and a brief to paste first."
+description: "Higgsfield Shorts Studio costs 90 credits for 15 seconds. The same seconds cost 15 on Muse Video 2, without the assembly. What each price buys, and a brief."
 pubDate: "2026-11-12"
-updatedDate: "2026-11-30"
-toolVersion: "2026-11"
+updatedDate: "2026-12-17"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Higgsfield"
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1649583501954-c2dcf50e0553?ixid=M3
 author: "Ulisses Balbino"
 readTime: "8 min read"
 ---
+
+<p><strong>Update, December 17, 2026:</strong> the price table is still the same in Higgsfield's guide, and the changelog has no new entry for Shorts Studio. What changed is around it. Cheap models with their own voice arrived in Higgsfield this month, so there is a new section below on when it makes sense to skip Shorts Studio and generate the presenter directly.</p>
 
 <p><strong>Update, November 30, 2026:</strong> the price table below is unchanged in Higgsfield's guide, and no later change to Shorts Studio appears in the <a href="https://higgsfield.ai/changelog" target="_blank" rel="noopener">Higgsfield changelog</a>. Two things are worth knowing that the first version of this piece did not cover. The changelog entry for the launch, dated November 3, describes length as a slider from 10 seconds to 2 minutes, while the guide still lists four fixed lengths, so trust the cost on the Generate button over either. And the product page now names three features for the footage route: motion transfer, personalized edits and style transfer, with a button that sends your assets and prompt to Claude. The step by step for making a short is in the new section below.</p>
 
@@ -60,6 +62,31 @@ readTime: "8 min read"
 <p>Put against a monthly allowance, the picture changes. A thousand credits is 11 Basic shorts of 15 seconds, or 4 on High. A single 2 minute short on High costs 1,920 credits, which is nearly two months of Plus credits spent on one generation.</p>
 
 <p>Two things the guide does not say. It gives no output resolution. And it does not say which plans include Shorts Studio or whether any unlimited offer applies to it. The exact cost appears on the Generate button before you press it, and that is the only figure that applies to your account. I went through how the unlimited offers behave across the rest of the platform in <a href="/blog/higgsfield-ai-tutorial-how-a-director-uses-it-on-real-jobs/">what Higgsfield costs for client work</a>.</p>
+
+<h2>Is there a cheaper way to make an AI presenter short?</h2>
+
+<p>Yes, if you are willing to do the assembly. These are the costs for 15 vertical seconds. The first two lines are from Higgsfield's guide. The third is a quote I asked for on December 17, for a text prompt with no references.</p>
+
+<table>
+<thead><tr><th>Route</th><th>15 seconds</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>Shorts Studio, High</td><td>240 credits</td><td>A finished short, built from your references and script</td></tr>
+<tr><td>Shorts Studio, Basic</td><td>90 credits</td><td>The same route, faster and cheaper</td></tr>
+<tr><td>Muse Video 2</td><td>15 credits</td><td>A raw 720p clip with voice and sound</td></tr>
+</tbody>
+</table>
+
+<p>Six to one against Basic. What the difference pays for is the work around the clip: the script step, the voice picker, the motion lifted from a reference video, the presets. With the raw clip, captions, graphics and the cut are yours to do in an editor.</p>
+
+<p>There is a second route for people who already have the voice recorded. Higgsfield's model catalog lists Intone, a talking-head model that takes one or two character images and 2 to 30 seconds of recordings, and makes the character say them, up to 1080p. If the performance is the reason the short works, start there: record a person, and let the picture follow the voice.</p>
+
+<ul>
+<li><strong>One short, no editor on the team:</strong> Shorts Studio.</li>
+<li><strong>Many variations of one idea, and you cut your own videos:</strong> the raw clip. Read <a href="/blog/muse-video-2-vs-seedance-price-limits-director-read/">the limits of Muse Video 2</a> first, because 720p is its only size.</li>
+<li><strong>A real voice you want to keep:</strong> a talking-head model fed with the recording.</li>
+</ul>
+
+<p>I have not compared the three side by side. The prices are comparable, the results are for you to judge on one product before you commit a catalogue to any of them.</p>
 
 <h2>The price of a short is not the price of a generation</h2>
 
@@ -134,4 +161,4 @@ FINAL PASS: High, once. Cost shown on the button: ___ credits</code></pre>
 
 <p>Shorts Studio is inside Higgsfield at <a href="https://higgsfield.ai" target="_blank" rel="noopener">higgsfield.ai</a>, and the <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">official guide</a> has the step by step with the full price table. If you already run Higgsfield from Claude, the guide lists the MCP as a place to generate from, which puts the brief above and the generation in the same conversation.</p>
 
-<p><em>Sources: <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">Higgsfield, guide to Shorts Studio (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/shorts-studio-intro" target="_blank" rel="noopener">Higgsfield, Shorts Studio product page</a> | <a href="https://runtimewire.com/article/higgsfield-shorts-studio-ai-presenter" target="_blank" rel="noopener">RuntimeWire, Higgsfield launches Shorts Studio for AI presenter-led product videos (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/changelog" target="_blank" rel="noopener">Higgsfield changelog, Shorts Studio entry (Nov 3, 2026), read Nov 30, 2026</a></em></p>
+<p><em>Sources: <a href="https://higgsfield.ai/blog/higgsfield-introduces-shorts-studio" target="_blank" rel="noopener">Higgsfield, guide to Shorts Studio (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/shorts-studio-intro" target="_blank" rel="noopener">Higgsfield, Shorts Studio product page</a> | <a href="https://runtimewire.com/article/higgsfield-shorts-studio-ai-presenter" target="_blank" rel="noopener">RuntimeWire, Higgsfield launches Shorts Studio for AI presenter-led product videos (Nov 4, 2026)</a> | <a href="https://higgsfield.ai/changelog" target="_blank" rel="noopener">Higgsfield changelog, Shorts Studio entry (Nov 3, 2026), read Nov 30 and Dec 17, 2026</a> | Muse Video 2 quote and Intone specification: Higgsfield model catalog and cost estimator, through its MCP connection, Dec 17, 2026</em></p>
