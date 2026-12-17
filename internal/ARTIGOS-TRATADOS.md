@@ -849,3 +849,20 @@ Etapa 3: 240 links externos dos artigos mexidos desde 09/12 testados; um morto d
 AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10).
 Nunca tratados: 38 dos 145 (o novo não conta).
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 17/12/2026 (direto na main)
+
+Search Console 3 meses (14/09 a 14/12, via OpenSEO). **vidIQ SEM CRÉDITO (0 de 6.000 e 0 avulsos, renova 27/12).** Nos três antigos o título ficou como estava. No artigo novo o título foi escrito sem nota, pela orientação dele de 14/12 (sem vidIQ, pesquisar no YouTube), no molde "Don't ... Until You See This" que deu 94 a 97 em dezembro. Demanda: YouTube da semana (yt-dlp), autocomplete do Google e volume do OpenSEO. Notícia do dia: Muse Video 2, da Meta, lançado em 16/12.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 17/12 | muse-video-2-vs-seedance-price-limits-director-read | NOVO (art-210): Muse Video 2 vs Seedance: Don't Switch Until You See This (sem nota vidIQ) | muse video 2 | autocomplete do Google já traz "vs seedance", "pricing", "review", "higgsfield"; vídeos da semana com 81 mil, 28 mil e 26 mil views; "meta muse" 110.000 buscas em novembro no Google EUA | Análise documental, nada gerado. Docs, preço, guia de prompt, termos e política geográfica da Meta lidos hoje; cotações no estimador da Higgsfield. Ângulo: um sétimo do preço do Seedance 2.5, só em 720p, vídeo enviado também é cobrado, ponto ideal de 10 s e exclusão de Illinois e Texas. Teste colável. Capa: set com trilho de câmera; recusadas fumante, retrato de moda, borrão e rua à noite |
+| 17/12 | meta-mango-video-image-model-2026-what-creators-need-to-know | Meta AI Video: Is Your Plan Ready? (mantido, sem vidIQ) | meta ai video generator | 1.300 em novembro no Google EUA (22.200 em julho); autocomplete "is meta ai video generator free" | ESTADO SUPERADO: dizia que não havia API e que a Meta não nomeava o modelo. Tabela de qual app faz vídeo hoje, H2 "Is the Meta AI Video Generator Free?", os pontos fracos de julho conferidos contra a doc nova, checklist refeita. Description refeita |
+| 17/12 | text-to-video-ai-sound-flux-3-director-read | FLUX 3 Video: What You Need to Know (mantido, sem vidIQ) | flux 3 video | 390 em novembro no Google EUA | CORREÇÃO DE ERRO NOSSO: a checagem de outubro dizia que o FLUX 3 Image não tinha saído; estava na API desde 01/10. ESTADO SUPERADO: FLUX 3.1 Video saiu em 09/12. H2 novo com mudanças e preços, teste de som colável, lista do que saiu corrigida. Description refeita |
+| 17/12 | higgsfield-shorts-studio-pricing-ai-presenter-director-read | Higgsfield Shorts Pricing: What They Don't Tell You (mantido, sem vidIQ) | higgsfield pricing | 5.400 em novembro no Google EUA, dificuldade 10 | 112 impressões, posição 15,4, zero clique. SEM MUDANÇA DE ESTADO no produto (guia e changelog relidos). H2 novo "Is there a cheaper way to make an AI presenter short?": 15 s custam 90 créditos no Basic e 15 no Muse Video 2 cru, mais a rota Intone. Description refeita |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (157 URLs, 146 artigos).
+Etapa 3: 181 links externos dos artigos mexidos desde 10/12 testados; nenhum morto.
+AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10).
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.

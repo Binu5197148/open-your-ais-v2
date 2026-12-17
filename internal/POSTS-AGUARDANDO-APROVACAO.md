@@ -2571,3 +2571,51 @@ And the 45 second takes from the stage? ByteDance's own Dreamina page says 4 to 
 I haven't run it. This is the price list and the product page, read today, plus a one-shot test to copy before you move a project:
 https://openyourais.com/blog/seedance-2-6-price-length-what-bytedance-published/
 ```
+
+## 17/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 139 impressões (133 ontem); 5 Week Skills ed. 14 com lnkd.in 83 (77 ontem); Adobe MAX (sem link) 6.703 (6.701). Postiz: nenhum post futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Ângulo novo, de ofício: luz. Pede imagem: um rosto com metade no escuro, preto e branco.
+
+```
+O modelo de vídeo que a Meta lançou ontem já está em primeiro lugar no voto do público.
+
+No manual dele tem uma frase que vale mais que o ranking: o modelo tende a colocar luz de preenchimento.
+
+Em português de set: ele clareia a sombra. Você pede escuro e ele acende um refletorzinho que ninguém pediu.
+
+Parece detalhe. Não é.
+
+Metade de um rosto no escuro é um personagem escondendo alguma coisa.
+Acende a outra metade e ele não esconde mais nada.
+Acabou a cena.
+
+No voto do público aparecem dois vídeos e a pessoa escolhe o mais bonito. Ninguém ali leu o roteiro. Ninguém sabe que aquele rosto era pra ficar no escuro.
+
+Não é crítica à Meta. Ela escreveu o defeito com todas as letras, e ensinou o jeito: faça antes uma imagem parada, com a luz que você quer, e mande junto.
+
+Ou seja, alguém tem que decidir a luz antes de ligar a câmera.
+
+Esse cargo já existia.
+Chama diretor de fotografia.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Meta's Muse Video 2 came out yesterday. On Higgsfield, 10 seconds at 720p costs 10 credits. The same 10 seconds on Seedance 2.5 costs 70.
+
+Before you move a project, three things from Meta's own pages:
+
+1. 720p is the only size on the API. No 1080p button. If you deliver Full HD, the upscale goes in the budget.
+
+2. You pay for the video you send in, too. One minute built from a 30 second opening and three 10 second extensions is $8.80, not $4.80.
+
+3. The launch says 30 seconds. Meta's prompting guide says the sweet spot is about 10. Past that it drops shots, reorders events and can add a cut you never asked for.
+
+Also, the API policy excludes Illinois and Texas for this model. Check where your client sits.
+
+I haven't run it yet. This is the documentation read to the end, the price table against Kling, Happy Wan and Seedance, and a test to copy before you switch:
+https://openyourais.com/blog/muse-video-2-vs-seedance-price-limits-director-read/
+```
