@@ -1,8 +1,10 @@
 ---
 id: "art-122"
 title: "AI Copyright: What Filmmakers Lose If Courts Get It Wrong"
-description: "Courts keep splitting on whether AI can train on your work. A São Paulo director who has shot for Disney and Nestlé on what the rulings cost creators."
+description: "Newsweek just sued OpenAI, and an appeals court has ruled on AI training. Who is winning, what it means for a film, and a project rights folder to copy."
 pubDate: "2026-04-18"
+updatedDate: "2026-12-18"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI"
@@ -15,31 +17,85 @@ tags:
   - "Ulisses Balbino"
 heroImage: "https://images.unsplash.com/photo-1612012803315-9a5ad7cd5d57?ixid=M3w5MzA3NTd8MHwxfHNlYXJjaHwyNnx8bmVvbiUyMGNpdHklMjBuaWdodCUyMHN0cmVldHxlbnwxfDB8fHwxNzg3NjEyNDExfDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1800&q=85&sat=-100&con=10"
 author: "Ulisses Balbino"
-readTime: "5 min read"
+readTime: "6 min read"
 ---
 
-<p>The legal landscape around generative AI and copyright is a mess right now. According to a report from AI Multiple today, April 18, 2026, lawsuits are piling up in U.S. federal courts, all challenging whether AI models can be trained on copyrighted material without permission. We're seeing high-stakes cases, like The New York Times against OpenAI and Microsoft, and the Supreme Court has already refused to recognize AI as a legal author. This isn't just legal jargon; this is a fundamental threat to every creator, every artist, every filmmaker. It's about who owns the story, the image, the music, after it's been "digested" by a machine.</p>
+<p><em>Updated December 18, 2026. This page was written in April, when there was almost nothing decided. Since then an appeals court ruled on AI training, a $1.5 billion settlement started paying, and Newsweek sued OpenAI yesterday. The text below was rebuilt around what the courts have said so far. I am a director, not a lawyer, and this is not legal advice.</em></p>
 
-<p>For someone like me, who started Pichorra Filmes in São Paulo in 2012 and has spent 14 years directing, editing, and even acting in commercials for brands like Disney, Nestlé, and Yamaha, this news hits hard. I've always believed that creativity is born from human effort, from sweat and sleepless nights, from the unique vision of an artist. To see that effort potentially devalued, absorbed, and re-spun by machines without clear compensation or attribution, feels like a betrayal of the creative spirit.</p>
+<p>On December 17, 2026, <a href="https://www.pymnts.com/cpi-posts/newsweek-sues-openai-over-alleged-scraping-of-news-content/" target="_blank" rel="noopener">Newsweek filed a proposed class action against OpenAI</a> in federal court in New York, asking for up to $150,000 per work. The day before, a group of regional publishers had sued OpenAI and Microsoft. That is one week.</p>
 
-<h2>The Invisible Hand vs. The Human Touch</h2>
+<p>If you make films, the AI copyright fight looks like somebody else's problem. Books, newspapers, legal databases. It is the same question that will reach your footage: can a company train on what you made without asking you?</p>
 
-<p>When I first heard about AI's capabilities, my reaction wasn't fear of being replaced. It was excitement. I's worn every hat on a film set – composer, actor, editor, writer, director. I never wanted to be a programmer; my passion was always the story, the visual, the human connection. AI, for me, was a way to amplify what I could do with the budget and small teams that often characterize independent productions in Brazil. It promised to democratize filmmaking, to open doors that my previous limitations didn't allow.</p>
+<h2>Who is winning the AI copyright lawsuits?</h2>
 
-<p>But this copyright debate changes the game. It's not about AI helping me write a better script or generate storyboards faster. It's about whether the very 'data' it uses for training is stolen. We're not talking about inspiration here. Inspiration is human. Inspiration comes from watching a classic film, reading a book, experiencing life. This is about machines ingesting vast libraries of human-made content, learning patterns, and then generating new works without a clear lineage or proper licensing. This isn't augmentation; it's appropriation if done without consent or fair compensation.</p>
+<p>Nobody yet. These are the decisions that exist in the United States, and they point in different directions.</p>
 
-<h2>Not About Stopping Progress. About Defining Value.</h2>
+<table>
+<thead>
+<tr><th>Case</th><th>What the court said</th><th>Where it stands</th></tr>
+</thead>
+<tbody>
+<tr><td>Bartz v. Anthropic, June 2025</td><td>Training on books was fair use. Downloading and keeping pirated copies was not</td><td>Settled for $1.5 billion, payments started in November 2026</td></tr>
+<tr><td>Kadrey v. Meta, June 2025</td><td>Fair use on that record, because the authors did not show market harm. The judge said a better record could win</td><td>Remaining claims go to a hearing in February 2027</td></tr>
+<tr><td>Thomson Reuters v. ROSS, September 2026</td><td>Not fair use, confirmed on appeal. The product competed with the source</td><td>ROSS asked for a rehearing in November</td></tr>
+<tr><td>New York Times v. OpenAI</td><td>No ruling on fair use</td><td>Both sides have asked the judge to decide</td></tr>
+<tr><td>Disney, Universal and Warner v. Midjourney</td><td>No ruling on fair use</td><td>Still exchanging evidence</td></tr>
+</tbody>
+</table>
 
-<p>Some people might say this debate is just about artists trying to stop progress. They're wrong. This isn't about fear of innovation; it's about ensuring innovation respects the bedrock of creativity. Not because we want to restrict AI's power. But because we need to define the fundamental value of human intellectual property in an age where machines can mimic it so convincingly. If the source material is used without permission, then the entire structure of creative rights, which has protected artists for centuries, collapses.</p>
+<p>The status column comes from <a href="https://ailawsuittracker.com/fair-use-ai/" target="_blank" rel="noopener">AI Lawsuit Tracker</a>, as of December 8, and <a href="https://datapacts.com/cases/disney-midjourney/" target="_blank" rel="noopener">DataPacts</a> for Midjourney, as of November 16. The appeals ruling is reported by <a href="https://www.courthousenews.com/ai-training-of-copyrighted-material-not-fair-use-third-circuit" target="_blank" rel="noopener">Courthouse News</a>.</p>
 
-<p>Imagine I direct a commercial for Starbucks or Kopenhagen. The final output is the result of countless hours of pre-production, shooting, and post-production, all involving human talent and vision. Every frame, every sound, is copyrighted. If an AI model can simply 'learn' from that commercial, or from hundreds like it, and then produce similar content for another brand without any form of licensing or acknowledgement, what does that do to the value of my original work? What does it do to the future of commissioned creative work? It doesn't diminish the human effort, no. On the contrary, it makes the value of that human effort even clearer. But it also makes it vulnerable.</p>
+<p>Read the middle column again. The courts are not arguing about whether machines can learn. They keep coming back to two practical questions. How did you get the work? And does your product take the place of the original?</p>
 
-<h2>The Filmmaker's Stand: Protecting the Soul of Our Stories</h2>
+<p>ROSS lost on the second one. It was a legal research tool trained on a competitor's legal research. The judge called it "an ordinary copyright case". It was also not a generative model, so nobody should sell that ruling as the end of Midjourney or OpenAI.</p>
 
-<p>The legal experts predict a decade of uncertainty. That's a long time for small production companies like Pichorra Filmes, for independent artists, to exist in limbo. While I continue building tools like Soul Symple for business automation and running Open Your AIs to explore these new frontiers, the core issue remains: How do we protect the unique, inimitable soul of human creativity?</p>
+<h2>What does this mean for a film or a commercial?</h2>
 
-<p>I believe the solution isn't to ban AI, but to mandate transparency and ethical training data. It means advocating for robust licensing frameworks that compensate creators fairly when their work is used to train these powerful models. It means courts must clearly define "substantial human involvement" not as a loophole for AI to claim authorship, but as a recognition of the original human spark. We need to demand that AI companies create models that can <em>opt-in</em> to copyrighted data rather than <em>opt-out</em>, placing the burden on them to respect existing rights.</p>
+<p>There are two sides, and most of us are standing on both.</p>
 
-<p>My work, whether for Ronald Rios Talk Show or a global beauty brand like Benefit Cosmetics, is about telling stories, evoking emotions. AI has the potential to help us tell those stories more efficiently, to reach wider audiences. But it cannot and must not erase the value of the human hand that crafts them. We must push for clarity and justice now, before the foundation of creative ownership is permanently eroded.</p>
+<p><strong>Your work as raw material.</strong> I have directed and edited commercials for brands like Nestlé and Yamaha. Every one of those films has an owner, and in advertising it is usually the client, not the director. If a model learned from that campaign, the person with the right to complain may not be the person who made it. Know who owns your reel before you get angry on its behalf.</p>
 
-<p>The future of filmmaking, and all creative arts, depends on it. We must fight for a world where AI serves human creativity, not consumes it without permission.</p>
+<p><strong>The output on your timeline.</strong> If you use generated images, the Midjourney case is the one to watch, because it asks about recognizable characters coming out of the tool. Until there is an answer, I treat a character that looks like somebody's character as a rejected take. It does not matter that the machine made it.</p>
+
+<p>And there is a third point that did get an answer. On March 2, 2026, the Supreme Court <a href="https://www.mayerbrown.com/en/insights/publications/2026/03/supreme-court-denies-review-in-ai-authorship-case" target="_blank" rel="noopener">declined to hear Thaler v. Perlmutter</a>, which leaves standing the rule that a work needs a human author. What is still open is how much human work is enough when you and the machine did it together.</p>
+
+<h2>What to keep in your files, starting now</h2>
+
+<p>You cannot control the courts. You can control what you are able to prove. This is the folder I would want to have on the day somebody asks.</p>
+
+<pre><code>PROJECT RIGHTS FOLDER
+
+1. WHO OWNS IT
+   Contract, or the email that says who owns the finished film
+   Who owns the raw footage (often a different answer)
+
+2. WHAT IS HUMAN
+   Script versions with dates
+   Storyboards, shot list, set photos
+   Project file with the edit, not only the export
+
+3. WHAT IS GENERATED
+   Tool, model, plan and date for each generated shot
+   The prompt and the reference images you fed it
+   Where each reference came from, and your right to use it
+
+4. WHAT YOU CHANGED
+   First output next to the final frame
+   A line on what you did: cut, comp, grade, repaint
+
+5. WHAT THE CLIENT KNOWS
+   One written line saying AI was used, and where</code></pre>
+
+<p>Item 4 is the one people skip. If human authorship is the line, the difference between the first output and the final frame is your evidence. It is also, by the way, the job.</p>
+
+<h2>Defining value is not stopping progress</h2>
+
+<p>I started Pichorra Filmes in São Paulo in 2012. I have been composer, actor, editor, writer and director, because small teams work that way. AI opened doors that my budget never did, and I use it every day. So I am not asking for a ban.</p>
+
+<p>What I want is simple to say. Ask before you take. Pay when it has value. Tell people what you used. A model that learned from a thousand filmmakers owes those filmmakers at least a conversation.</p>
+
+<p>Inspiration is a person who watched a film at fifteen and never got over it. That person carries one film, badly remembered, mixed with their own life. A copy of everything is another thing, and the law is slowly finding words for the difference.</p>
+
+<p>While it does, the part that stays yours is the part nobody can download: why this shot, why this silence, why this face. Keep doing that. And keep the project file.</p>
+
+<p>For the settlement in detail, including what authors received, read <a href="/blog/anthropic-settlement-approved-3000-per-book/">the Anthropic settlement</a>. For the label question, see <a href="/blog/ai-copyright-battle-human-made-mark-future-creators/">the case for a human-made mark</a>.</p>
