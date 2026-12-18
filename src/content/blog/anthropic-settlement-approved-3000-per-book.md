@@ -1,10 +1,10 @@
 ---
 id: "art-144"
 title: "Anthropic Settlement: Fair Use Won, Piracy Cost $1.5B"
-description: "The court called training on books fair use and the piracy the crime. A price of 3,000 per book covers the theft. It does not cover the writing itself."
+description: "The Anthropic settlement is paying: $2,203.56 per book now, the rest later. Who gets what, why it is not a ruling on AI, and what the court decided."
 pubDate: "2026-07-22"
-updatedDate: "2026-08-16"
-toolVersion: "2026-07"
+updatedDate: "2026-12-18"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Anthropic"
@@ -17,23 +17,50 @@ author: "Ulisses Balbino"
 readTime: "6 min read"
 ---
 
+<p><em>Updated December 18, 2026. The money is moving. The first payments were scheduled for the week of November 23 and a second round for the week of December 14, at about 70 percent of each work's share. A new section below has the numbers. Since this was published, an appeals court has also ruled against AI training in another case, so the fair use part was updated. The rest is the text from July.</em></p>
+
 <h2>The largest copyright settlement in history is now final</h2>
 
-<p>On July 20, 2026, Judge Araceli Martínez-Olguín of the Northern District of California gave final approval to the Anthropic settlement: 1.5 billion dollars to authors and publishers whose books were taken from pirate libraries while Anthropic built Claude. Roughly 500,000 works. About 3,000 dollars each. It is the largest settlement in the history of United States copyright law, and as of this week it is no longer a proposal. It is a check.</p>
+<p>On July 20, 2026, Judge Araceli Martínez-Olguín of the Northern District of California gave final approval to the Anthropic settlement: 1.5 billion dollars to authors and publishers whose books were taken from pirate libraries while Anthropic built Claude. Roughly 500,000 works. About 3,000 dollars each. It is the largest settlement in the history of United States copyright law, and since that day it is no longer a proposal. It is a check.</p>
 
 <p>I have a specific reason to read this one closely. Claude is the model I work with every day. It sits inside my production pipeline the way an editing system sits inside a cutting room. So when a court puts a final number on the books that model learned from, I am not reading industry news. I am reading the receipt for a tool on my own desk.</p>
 
+<h2>How much are authors getting from the Anthropic settlement?</h2>
+
+<p>The round number is 3,000 dollars. The number in the first payment is smaller, and the reasons are worth knowing before you compare it with anything.</p>
+
+<table>
+<thead>
+<tr><th>Question</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td>First installment per work</td><td>$2,203.56, about 70 percent of the share</td></tr>
+<tr><td>The other 30 percent</td><td>After Anthropic makes its final deposit, due 30 days after its IPO</td></tr>
+<tr><td>Works claimed</td><td>440,490 of 482,460, or 91.3 percent</td></tr>
+<tr><td>Default split, trade and university press</td><td>50/50 between author and publisher</td></tr>
+<tr><td>Author's half of the first installment</td><td>About $1,100, before any co-author</td></tr>
+<tr><td>Self-published, or rights reverted</td><td>The full amount</td></tr>
+<tr><td>Deadline to file a claim</td><td>Closed on March 30, 2026</td></tr>
+</tbody>
+</table>
+
+<p>All of it comes from the <a href="https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/" target="_blank" rel="noopener">Authors Guild page on the settlement</a>, updated on December 10, and its <a href="https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/" target="_blank" rel="noopener">payment notice of November 23</a>, which also says the IPO has happened. The $1,100 is my division, not theirs. Works where the claimants still disagree on the split are not paid until they agree.</p>
+
+<p>If you have a claim, the portal belongs to the settlement administrator, and you reach it with the claim number and PIN sent by email. Be careful with anyone who writes offering to speed it up.</p>
+
 <h2>Is training AI on copyrighted books fair use?</h2>
 
-<p>This is the question people actually type into search bars, and the case gave it the clearest answer American law has produced so far. In 2025, Judge William Alsup ruled that training an AI model on copyrighted books qualifies as fair use. What broke the law was not the learning. It was the sourcing. Anthropic had downloaded millions of books from pirate sites like Library Genesis and kept a repository of more than seven million pirated volumes. Buying a book and scanning it: acceptable. Taking it from a pirate shelf: not.</p>
+<p>This is the question people actually type into search bars, and in July I wrote that this case gave it the clearest answer so far. There is now a second answer, and it goes the other way. I will get to it. In 2025, Judge William Alsup ruled that training an AI model on copyrighted books qualifies as fair use. What broke the law was not the learning. It was the sourcing. Anthropic had downloaded millions of books from pirate sites like Library Genesis and kept a repository of more than seven million pirated volumes. Buying a book and scanning it: acceptable. Taking it from a pirate shelf: not.</p>
 
 <p>Alsup granted preliminary approval and then retired. Martínez-Olguín inherited the case, heard the objections, called the deal fair and adequate, and closed it. About 91 percent of the works in the class, roughly 440,000 of them, have already been claimed, which tells you how the people inside the class voted with their forms, whatever the discourse says.</p>
 
-<p>Here is the detail worth holding on to: because Anthropic settled instead of going to trial and appeal, none of this binds the next courtroom. The cases still moving against OpenAI, Meta, Midjourney, and Google can land somewhere else entirely. The biggest number in copyright history resolved one company's past and set no one's future.</p>
+<p>The other answer came on September 29, 2026. In Thomson Reuters v. ROSS, <a href="https://www.courthousenews.com/ai-training-of-copyrighted-material-not-fair-use-third-circuit" target="_blank" rel="noopener">the Third Circuit ruled</a> that training an AI tool on a competitor's legal summaries was not fair use. ROSS was not a generative model, and it sold the same kind of product as the source it copied, so the two decisions can live together. But it came from an appeals court, and Alsup's did not. ROSS <a href="https://ailawsuittracker.com/fair-use-ai/" target="_blank" rel="noopener">asked for a rehearing</a> in November.</p>
+
+<p>Here is the detail worth holding on to: because Anthropic settled instead of going to trial and appeal, none of this binds the next courtroom. The Authors Guild adds a finer point: the class was certified only for the piracy, so the fair use ruling on training applies to the three authors who sued, not to everyone who got a check. The cases still moving against OpenAI, Meta, Midjourney, and Google can land somewhere else entirely. The biggest number in copyright history resolved one company's past and set no one's future.</p>
 
 <h2>What 3,000 dollars actually prices</h2>
 
-<p>The loudest reaction this week is that 3,000 dollars is an insult. A book can take years. A model trained on it may generate revenue for decades. Three thousand dollars does not price a life's work.</p>
+<p>The loudest reaction in July was that 3,000 dollars is an insult. A book can take years. A model trained on it may generate revenue for decades. Three thousand dollars does not price a life's work.</p>
 
 <p>That reaction is emotionally right and legally confused, and I think creators need both halves to navigate what comes next. The settlement never priced the books as literature. It priced a procurement error. The 3,000 dollars is not what your novel is worth to a language model. It is what a company pays, per item, for having filled its warehouse from the wrong door. The court said the reading was legal. The stealing was not. The check covers the stealing.</p>
 
@@ -61,5 +88,6 @@ readTime: "6 min read"
 <h2>Sources and verification</h2>
 <p>Published Jul 22, 2026. Settlement approval, judge, amounts, fair use ruling, and claim rate verified against TechCrunch, Engadget, Fortune, Reuters/US News, Benzinga, and Publishing Perspectives coverage of the July 20, 2026 final approval.</p>
 <p>Corrected Jul 25, 2026: the class is measured in works, not people. The ~91 percent figure refers to about 440,000 of roughly 482,000 works claimed, not to a share of authors and publishers, and "half a million writers" has been changed to half a million works throughout.</p>
+<p>Updated Dec 18, 2026: payment amounts, dates, split and the scope of the class from the Authors Guild; the Third Circuit ruling from Courthouse News; the rehearing request from AI Lawsuit Tracker.</p>
 <p>Corrected Aug 16, 2026: biographical accuracy. Ulisses Balbino was an actor and writer on the talk show referenced here, not its director or producer.</p>
 </section>
