@@ -2619,3 +2619,52 @@ Also, the API policy excludes Illinois and Texas for this model. Check where you
 I haven't run it yet. This is the documentation read to the end, the price table against Kling, Happy Wan and Seedance, and a test to copy before you switch:
 https://openyourais.com/blog/muse-video-2-vs-seedance-price-limits-director-read/
 ```
+
+## 18/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed NÃO lido hoje: o LinkedIn pediu confirmação no aplicativo do Ulisses. Última leitura, de 17/12: Adobe MAX (sem link) 6.703, Firefly/Seedance (sem link) 139, 5 Week Skills ed. 14 (lnkd.in) 83. Postiz: um post da página Open Your AIs às 9h e um no X às 9h02 de hoje (servidores do governo dos EUA), que não são desta rotina.
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto Adobe, o que mais andou no feed. Pede imagem: a barra de ferramentas do Photoshop com metade dos ícones em cinza.
+
+```
+Eu uso IA todo dia. E fiquei feliz com o botão que desliga ela no Photoshop.
+
+A Adobe colocou essa semana. Uma caixinha nas preferências. Desmarcou, as ferramentas que inventam pixel ficam cinza.
+
+Aí você olha a barra e leva um susto.
+Tem coisa ali que você usava sem saber que inventava.
+
+Um fotojornalista apaga um fio do céu. Gesto de dois segundos.
+Dependendo da ferramenta, a foto sai do programa com um registro dizendo que teve IA.
+E teve mesmo.
+
+Em novembro o New York Times pediu pros fotógrafos freelancers nem usarem a versão nova.
+
+Vão ler isso como briga. Gente contra IA, IA contra gente.
+Eu leio como respeito pelo trabalho.
+
+Tem filme em que tudo é inventado, e eu quero todas as ferramentas ligadas.
+Tem retrato de uma pessoa de verdade, e ali eu não quero nenhuma.
+
+Ferramenta ligada não me assusta.
+Me assusta quem não sabe que ela está.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Photoshop finally has an off switch for generative AI. Version 28.1, Settings, Generative AI, uncheck one box.
+
+Before you promise a client "no AI", read what Adobe's help pages say the box does not do:
+
+1. It doesn't clean a file. If the photo already carries AI metadata, it stays.
+
+2. It doesn't undo anything. In Lightroom, a photo you already fixed with Generative Remove still exports with that edit. Copy and paste the settings and the edit goes with them.
+
+3. It doesn't touch plugins. And Premiere and After Effects only get the switch in spring.
+
+One surprise: in Photoshop it also turns off AI Denoise, AI Sharpen and Neural Filters.
+
+Where the box is in each app, what goes grey, and a "no generative AI" delivery note to copy:
+https://openyourais.com/blog/how-to-turn-off-ai-in-photoshop-what-the-switch-misses/
+```

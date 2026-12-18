@@ -866,3 +866,20 @@ Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build
 Etapa 3: 181 links externos dos artigos mexidos desde 10/12 testados; nenhum morto.
 AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10).
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+## Guardião 18/12/2026 (direto na main)
+
+Search Console 3 meses (15/09 a 15/12, via OpenSEO). **vidIQ ainda SEM CRÉDITO (0, renova 27/12).** Nos três antigos o título ficou como estava. No novo, título pela busca: "turn off ai in photoshop" é a primeira sugestão do Google. Demanda: autocomplete, YouTube da semana e volume do OpenSEO. Notícia do dia: o botão da Adobe que desliga a IA generativa, de 16/12.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 18/12 | how-to-turn-off-ai-in-photoshop-what-the-switch-misses | NOVO (art-211): How to Turn Off AI in Photoshop (and What Stays On) (sem nota vidIQ) | turn off ai in photoshop | "photoshop ai" 6.600 no Google EUA, dificuldade 35; a frase exata ainda sem volume medido, mas com 10 sugestões no autocomplete; vídeo da photoshopCAFE com 25 mil views em dois dias | Análise documental das páginas de ajuda da Adobe, lidas hoje. Ângulo: o botão não limpa o arquivo, não alcança plugin nem vídeo, e desliga também AI Denoise, AI Sharpen e Neural Filters. Nota de entrega colável. Capa: tira de negativo 35 mm; recusados fumante e fotos já usadas |
+| 18/12 | midjourney-v7-commercial-concept-boards-visual-development-directors-guide | Midjourney for Pitch Decks: Ditch Pinterest (mantido, sem vidIQ) | midjourney moodboard | 110 no Google EUA, dificuldade 6 | ESTADO SUPERADO: descrevia o V7 como atual. Tabela V7 contra V9 (Omni Reference acabou), H2 "Can other people see your Midjourney pitch images?" com Stealth Mode só no Pro e Mega e a regra de US$ 1 milhão, conta de minutos no Basic, checklist. Description refeita |
+| 18/12 | ai-copyright-chaos-filmmakers-fight-future-of-creation | AI Copyright: What Filmmakers Lose If Courts Get It Wrong (mantido, sem vidIQ) | ai copyright | 880 no Google EUA, dificuldade 36; "ai copyright lawsuits" 90 | Nunca tratado. Texto de abril sem nenhuma decisão judicial, sem fonte e com erro de inglês. Refeito com placar das decisões (Bartz, Kadrey, ROSS, NYT, Midjourney), Newsweek de 17/12, Thaler e pasta de direitos colável. Description refeita |
+| 18/12 | anthropic-settlement-approved-3000-per-book | Anthropic Settlement: Fair Use Won, Piracy Cost $1.5B (mantido, sem vidIQ) | anthropic settlement | não medido hoje | Nunca tratado. ESTADO SUPERADO: pagamentos de US$ 2.203,56 por obra desde novembro, H2 com tabela de quem recebe o quê; a decisão do Terceiro Circuito contra o treino (29/09) e o alcance real da classe entraram. Description refeita |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; quatro entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (158 URLs, 147 artigos).
+Etapa 3: 234 links externos dos artigos mexidos desde 11/12 testados; nenhum 404 (bloqueio a robô e limite de acesso no resto; higgsfield.ai/cinema-studio deu 500 uma vez e 200 na segunda).
+AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10). O Chrome abriu na conta da Pichorra; a principal hoje está em /u/1/.
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
