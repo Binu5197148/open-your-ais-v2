@@ -2668,3 +2668,55 @@ One surprise: in Photoshop it also turns off AI Denoise, AI Sharpen and Neural F
 Where the box is in each app, what goes grey, and a "no generative AI" delivery note to copy:
 https://openyourais.com/blog/how-to-turn-off-ai-in-photoshop-what-the-switch-misses/
 ```
+
+## 19/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 141 impressões (139 em 17/12); 5 Week Skills ed. 14 com lnkd.in 86 (83); Adobe MAX (sem link) 6.705 (6.703); "Não existe atalho" 8.583. 750 seguidores. Postiz: nada futuro no LinkedIn pessoal; na página Open Your AIs há um post hoje às 9h (quatro estados processam nove empresas de IA), com par no X às 9h02 e no Instagram às 9h04, que não são desta rotina.
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto: preço por segundo vendido como orçamento. Pede imagem: a tabela de preço por segundo com uma linha escrita à mão embaixo, "e quem decide?".
+
+```
+Um minuto de vídeo de IA custa 4 dólares e 80.
+
+É o preço oficial da Meta. 8 centavos o segundo.
+No Seedance 2.6 em 1080p o mesmo minuto sai por 36.
+
+Você vai ver esse número em proposta essa semana.
+Alguém vai dividir o orçamento do filme por ele.
+
+Só que ninguém entrega a primeira tomada.
+
+Se uma em cada cinco presta, o minuto custa cinco vezes a tabela.
+Se você manda um vídeo para o modelo continuar, a Meta cobra o que entrou e o que saiu.
+O modelo mais barato só faz 720p.
+
+E nada disso é a parte cara.
+
+A parte cara é a pessoa que olha as cinco tomadas e sabe qual é a certa.
+Essa nunca esteve na tabela de preço de ninguém.
+
+Não é crítica aos modelos. Eu uso todos, todo dia.
+
+É que quem cobra pelo segundo gerado está vendendo crédito.
+E crédito qualquer um compra.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+HyperFrames or Remotion? Both turn code into video. The render is not what decides it. The license is.
+
+HyperFrames: plain HTML, Apache 2.0, free for any company. HeyGen charges for the hosted Studio, $25 a month.
+
+Remotion: React, free for individuals and companies with up to 3 employees. Above that, $25 a seat or $0.01 a render with a $100 minimum.
+
+Two things to know before you install:
+
+1. HyperFrames is on version 0.10 and ships several times a week. Pin the version.
+
+2. The migration from Remotion is one way. HeyGen's own page says there is no export back.
+
+License table, install commands and a checklist to copy:
+https://openyourais.com/blog/hyperframes-vs-remotion-license-price-which-to-install/
+```
+
