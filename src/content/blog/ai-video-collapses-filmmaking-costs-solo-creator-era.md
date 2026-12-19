@@ -1,8 +1,10 @@
 ---
 id: "art-119"
-title: "AI Video Production Cost: A Director Runs the Numbers"
-description: "One minute of brand video cost $3,000 to $15,000 in 2022. The same minute now runs $200 to $800, and the market got bigger, not smaller. The math is inside."
+title: "AI Video Costs: Why You're Calculating It Wrong"
+description: "AI video cost per minute in December 2026: $4.80 on Muse, $12 on HappyWan, $36 on Seedance 2.6. Why that is not your budget, and a sheet to copy."
 pubDate: "2026-03-22"
+updatedDate: "2026-12-19"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI Video"
@@ -15,17 +17,64 @@ author: "Ulisses Balbino"
 readTime: "10 min read"
 ---
 
-<h2>The Numbers First</h2>
-<p>Let me give you concrete numbers because the abstract claim that "AI has made production cheaper" is meaningless without scale.</p>
-<p>In 2022, producing one minute of polished, professionally shot brand video cost between $3,000 and $15,000 depending on production value, location, and crew size. That range covered crew day rates, equipment rental, location fees, post-production time, and overhead.</p>
-<p>In 2026, using current AI video tools, one minute of AI-assisted video production (not raw AI generation, but a hybrid workflow combining AI generation, human creative direction, and targeted real-footage acquisition) costs between $200 and $800, depending on complexity and how much location shooting is required.</p>
-<p>That's not a 50% reduction. That's an order-of-magnitude collapse. And it happened in 24 months.</p>
+<p><em>Updated December 19, 2026. In March this page compared two price ranges, $3,000 to $15,000 for a minute of brand video in 2022 and $200 to $800 with AI. Those were my estimates from the market around me, and I gave no source a reader could open. I have removed them. What follows starts from prices you can check today, the published price per second of each model, and then explains why that number is still not your budget. The argument about what cheaper production does to the market is kept below as I wrote it.</em></p>
 
-<h2>What Cost Collapse Actually Means</h2>
-<p>When production costs drop by 90%, the obvious interpretation is "the industry shrinks." Less revenue per project, fewer jobs, smaller companies.</p>
-<p>That's the wrong interpretation. Here's the right one: <strong>cost collapse expands the market.</strong></p>
-<p>Before AI, a brand with a $5,000 monthly content budget could afford roughly one professional video per month. At current AI-assisted production rates, that same budget can fund 8-10 professionally directed video pieces. The brand doesn't spend less. They produce more. The production company that adapts to this reality doesn't lose revenue. It increases volume with a leaner crew.</p>
-<p>More importantly, cost collapse opens the market to creators and businesses that couldn't previously participate. A restaurant with a $500 budget. A local nonprofit. A solo consultant who wants thought leadership content. An independent musician who wants music videos. These are markets that didn't exist for professional video production before. Now they do.</p>
+<h2>What does one minute of AI video cost?</h2>
+<p>AI video cost is now printed per second, by the companies that make the models. These are their API prices for sixty seconds of output, with no retakes and no video sent in.</p>
+
+<table>
+<thead>
+<tr><th>Model</th><th>Price per second</th><th>One minute</th><th>Read on</th></tr>
+</thead>
+<tbody>
+<tr><td>Muse Video 2, 720p (its only size)</td><td>$0.08</td><td>$4.80</td><td>Dec 19</td></tr>
+<tr><td>HappyWan, 720p</td><td>$0.10</td><td>$6.00</td><td>Dec 9</td></tr>
+<tr><td>HappyWan, 1080p</td><td>$0.20</td><td>$12.00</td><td>Dec 9</td></tr>
+<tr><td>Seedance 2.5, 1080p</td><td>$0.569</td><td>$34.14</td><td>Dec 16</td></tr>
+<tr><td>Seedance 2.6, 1080p</td><td>$0.603</td><td>$36.18</td><td>Dec 16</td></tr>
+<tr><td>Seedance 2.6, 4K</td><td>$0.972</td><td>$58.32</td><td>Dec 16</td></tr>
+</tbody>
+</table>
+
+<p>The sources are <a href="https://dev.meta.ai/docs/pricing-rate-limits" target="_blank" rel="noopener">Meta's pricing page</a>, <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noopener">Alibaba Cloud's price list</a> for the Singapore region, and BytePlus for Seedance, which I went through line by line in <a href="/blog/seedance-2-6-price-length-what-bytedance-published/">the Seedance 2.6 price piece</a>. Kling 4.5 Preview has only a launch week "from" price so far, so it is not in the table. It is in <a href="/blog/kling-4-5-preview-draft-mode-cost/">its own page</a>.</p>
+
+<p>Twelve times between the cheapest and the most expensive line, for the same sixty seconds. And all of them are small next to what a day of shooting costs. That is the part everybody quotes. It is also where the calculation goes wrong.</p>
+
+<h2>Why is the price per second not the price of the video?</h2>
+<p>Because nobody delivers the first take. Four things sit between the price list and the invoice.</p>
+<p><strong>Rejected takes.</strong> If one take in five is usable, the minute costs five times the table. I am not giving you my ratio as a statistic, because it changes with every job. Count your own on the next project and write it down. It is the most useful number you will have.</p>
+<p><strong>Video you send in.</strong> Meta charges the same $0.08 for every second of video you upload to edit or extend. Building one minute out of a 30 second opening and three extensions comes to $8.80, not $4.80. The table for that is in <a href="/blog/muse-video-2-vs-seedance-price-limits-director-read/">the Muse Video 2 piece</a>.</p>
+<p><strong>Resolution.</strong> The cheapest line is 720p and has no 1080p option. If the delivery is Full HD, add an upscale or move down the table.</p>
+<p><strong>The person.</strong> Somebody writes the shot, judges the takes, cuts, grades, mixes and answers the client. That time was always the expensive part of a small production, and no price list includes it.</p>
+
+<h2>A budget sheet to copy</h2>
+<pre><code>AI VIDEO BUDGET (per finished piece)
+
+Finished length:                     __ seconds
+Model and resolution:                __________
+Price per second, read today:        $__      (date: ______)
+
+A. One clean pass:                   seconds x price            = $__
+B. Takes per usable shot (measured): __ x A                     = $__
+C. Input video billed (edits, extensions): seconds x price      = $__
+D. Upscale, if the model stops at 720p:                           $__
+E. Voice, music, sound:                                           $__
+
+GENERATION TOTAL  (B + C + D + E)                               = $__
+
+F. People: writing, direction, edit, revisions   __ hours x rate = $__
+
+PRICE TO THE CLIENT is built on F. Generation is a line item.</code></pre>
+<p>Line F is the one that tells you whether the job is worth taking. If the quote only covers the lines above it, you are selling credits, and anybody can buy credits.</p>
+
+<h2>Is AI video cheaper than a shoot?</h2>
+<p>For the image, yes, and by a lot. What does not get cheaper is deciding what the image should be. That was my argument in March and it has not changed. Here is the rest of it.</p>
+
+<h2>What a Cost Collapse Does to the Market</h2>
+<p>When production costs drop this far, the obvious interpretation is "the industry shrinks." Less revenue per project, fewer jobs, smaller companies.</p>
+<p>That reading is wrong. This is the one I believe: <strong>cost collapse expands the market.</strong></p>
+<p>A brand that could afford one produced video a month can now afford several directed pieces on the same budget. The brand doesn't spend less. They produce more. The production company that adapts to this reality doesn't lose revenue. It increases volume with a leaner crew.</p>
+<p>More importantly, cost collapse opens the market to creators and businesses that couldn't previously participate. A restaurant with a small budget. A local nonprofit. A solo consultant who wants thought leadership content. An independent musician who wants music videos. These are markets that didn't exist for professional video production before. Now they do.</p>
 
 <h2>The Solo Creator Advantage</h2>
 <p>The most significant structural change from AI cost collapse isn't what it does to large productions. It's what it does to individual creators.</p>
