@@ -1,8 +1,10 @@
 ---
 id: "art-133"
-title: "Oscars AI Rules: What They Miss About Small Crews"
-description: "The Academy now demands human performance and human-authored scripts. For a small independent crew, that rule reads nothing like it does inside a studio."
+title: "Can Your Film Win an Oscar Using AI? The Rules Explained"
+description: "Oscars AI rules, read from the rulebook: actors must be human, scripts human-authored, and everything else neither helps nor harms. Plus a log to keep."
 pubDate: "2026-05-02"
+updatedDate: "2026-12-19"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Oscars"
@@ -14,9 +16,95 @@ tags:
   - "Automation"
 heroImage: "https://images.unsplash.com/photo-1677612939554-a9144f91ff6a?ixid=M3w5MzA3NTd8MHwxfHNlYXJjaHwyfHxzbW9rZSUyMG5vaXIlMjBzaWxob3VldHRlfGVufDF8MHx8fDE3ODQxMjU3Mzl8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1800&q=85&sat=-100&con=10"
 author: "Ulisses Balbino"
-readTime: "5 min read"
+readTime: "6 min read"
 ---
 
-<!-- Published May 2, 2026 -->
+<p><em>Updated December 19, 2026. This page was written in May, the week the Academy announced its rules for the 99th Oscars, and it argued with the headlines. I have now read the rulebook itself. The text below is rebuilt around what it says, word for word, and around where the season stands today. I am a director, not a lawyer.</em></p>
 
-<h2>The Academy's Stance: A Defensive Retreat?</h2><p>The news is out: the Oscars have updated their rules, explicitly stating that acting performances must be "demonstrably performed by humans" and screenplays "human-authored" to be eligible for awards. My initial reaction, as a filmmaker who's spent 14 years on set in São Paulo and now builds AI automation for creatives, is complex. On one hand, I understand the desire to protect human artistry. On the other, it feels like a defensive posture, a fear-driven reaction that completely misses the evolving reality of creative work.</p><p>For the big Hollywood studios, AI might look like a threat – a way to cut costs and replace talent. But for independent filmmakers like me, for Pichorra Filmes, which I founded in 2012, AI is the opposite. It's a powerful amplifier, a way to make more art, not less. It's about expanding possibilities, not restricting them.</p><h2>The Filmmaker's Reality vs. Hollywood's Fear</h2><p>My career has been a masterclass in multidisciplinary filmmaking. I've been the composer, the actor, the editor, the writer, and the director, often all on the same project. This wasn't just passion; it was necessity. When you're building a production company from the ground up, budgets are tight, and every hat you can wear yourself saves money and keeps the vision alive. I've learned to do a lot with little, serving clients from Nestlé to Yamaha, even Disney, by being resourceful.</p><p>This is where AI enters the picture for me. I never wanted to be a programmer. I wanted to tell stories. AI opened doors that my budget and team size simply couldn't. It allowed me to streamline workflows, experiment with ideas, and achieve a level of polish that once required a much larger crew or a much bigger budget. It's not about replacing those roles; it's about empowering the human at the center of the creative process.</p><h2>AI as an Amplifier, Not a Replacement</h2><p>The Oscars' ruling seems to focus on the end product, the "human authorship" of the final script or performance. But it overlooks the journey, the process, and how AI seamlessly integrates into it today.</p><ul><li>**Not because AI writes the story.** But because it helps a human writer explore hundreds of plot variations, brainstorm dialogue, or quickly outline scenes to find the strongest narrative path. The human makes the final, artistic choices.</li><li>**Not because AI acts the performance.** But because it can help a director visualize complex character blocking, create initial animatics, or even generate 'digital doubles' for impossible stunts, allowing human actors to focus on the emotional core without risking injury or needing days of complex wirework.</li><li>**Not because AI is the artist.** But because it's a sophisticated tool that democratizes access to high-end creative capabilities. It allows smaller teams, like mine at Pichorra Filmes, to create content with a quality that resonates with brands like Carrefour or Starbucks, without needing the budgets of a mega-studio.</li></ul><p>The fear isn't about AI genuinely replacing the human spark. It's a misunderstanding of how AI truly functions – as an extension of human intent, a powerful assistant for the imagination. The unique emotional resonance, the cultural nuance, the raw, unpredictable spark of an idea – these remain deeply human.</p><h2>The Unchanging Human Element</h2><p>The human element in filmmaking isn't about the number of hands involved; it's about the heart, the vision, and the specific choices made. My experience, from writing jokes for Ronald Rios Talk Show to directing commercials, has always centered on translating a human idea into a compelling narrative.</p><p>AI doesn't generate that initial spark. It doesn't feel the emotion. It doesn't understand the cultural weight of a glance or the comedic timing of a pause without human guidance. What AI does is remove tedious bottlenecks, allowing the human mind to soar higher, to focus on the truly creative and strategic aspects. It amplifies the impact of a single visionary, rather than diminishing it.</p><p>When I think about the tools we build at Open Your AIs or the business automation at Soul Symple, the entire premise is human-first. It's about giving professionals the power to achieve more, to be more creative, to scale their vision without scaling their operational headaches. It's never about replacing the human decision-maker or the human artist.</p><h2>A Call for Vision, Not Restriction</h2><p>The Academy's rules are a step backward, a reaction to fear rather than an embrace of progress. Instead of erecting barriers, we should be exploring how AI can help us tell richer, more diverse stories, and empower a new generation of filmmakers who might not have the traditional resources.</p><p>The future of filmmaking isn't about choosing between human and AI. It's about intelligent collaboration. It's about leveraging these incredible tools to amplify human creativity, to unlock new forms of expression, and to bring more unique voices to the screen. Our focus should be on celebrating the ingenuity that AI enables, not limiting the reach of human artistry.</p>
+<p>Yes, a film made with AI can win an Oscar. The Oscars AI rules for the 99th ceremony do not ban the tool. They close two doors, acting and writing, and for everything else the rulebook says that AI tools "neither help nor harm the chances of achieving a nomination."</p>
+
+<p>That is not what most headlines said in May. "AI banned from the Oscars" travels better than a sentence in a PDF. So I opened the PDF.</p>
+
+<h2>What do the Oscars AI rules say, word for word?</h2>
+
+<p>The <a href="https://www.oscars.org/oscars/rules-eligibility" target="_blank" rel="noopener">complete rules for the 99th Academy Awards</a> have four passages that matter here. I copied them from the Academy's file.</p>
+
+<table>
+<thead>
+<tr><th>Where</th><th>What the rulebook says</th></tr>
+</thead>
+<tbody>
+<tr><td>Eligibility, all categories (Rule Two, paragraph 7)</td><td>"With regard to Generative Artificial Intelligence and other digital tools used in the making of the film, the tools neither help nor harm the chances of achieving a nomination."</td></tr>
+<tr><td>Same paragraph</td><td>The Academy and each branch judge "taking into account the degree to which a human was at the heart of the creative authorship", and the Academy "reserves the right to request more information about the nature of the use and human authorship."</td></tr>
+<tr><td>Acting</td><td>"Only roles credited in the film's legal billing and demonstrably performed by humans with their consent will be considered eligible."</td></tr>
+<tr><td>Writing</td><td>"An explicit screenwriting credit must be present in the film's legal billing and the screenplay must be human-authored."</td></tr>
+</tbody>
+</table>
+
+<p>Two things are new for this ceremony: the human performer with consent, and the human-authored screenplay. The "neither help nor harm" sentence is the general rule that sits above them.</p>
+
+<h2>Can an AI film win an Oscar?</h2>
+
+<p>By the text, a film that uses generative AI is eligible. A synthetic performer is not eligible for an acting award, and a script written by a model is not eligible for a writing award. Reporting at the time, from <a href="https://thenextweb.com/news/oscars-ai-ban-acting-writing-rules" target="_blank" rel="noopener">The Next Web</a> and <a href="https://www.creativebloq.com/entertainment/movies-tv-shows/does-the-oscars-ai-ban-really-mean-anything" target="_blank" rel="noopener">Creative Bloq</a>, reached the same reading: AI stays allowed in visual effects, sound and editing.</p>
+
+<p>Look at the words "with their consent" in the acting rule. They are not about robots. They are about a real person whose face or voice was rebuilt without a yes. That is the part I would underline for anybody doing a digital double, a de-aged shot or a cloned voice. The Academy did not write a rule against the technique. It wrote a rule about the person.</p>
+
+<p>One claim I could not confirm. The Next Web wrote that producers must sign an "Affidavit of Human Origin". I searched the rulebook for it and did not find the phrase. It may live in the submission forms, which I have not seen. Until somebody shows the form, I would not repeat it as a rule.</p>
+
+<h2>The line nobody quoted: cinematography</h2>
+
+<p>There is a fifth passage, and I did not see it in any of the coverage I read. In the cinematography rules, the branch says it "understands that AI tools are now part of many filmmakers' creative process", and that its executive committee "may request the disclosure of any known use of generative AI or other AI tools in the creation of the cinematographer's own work for awards consideration."</p>
+
+<p>It is the only craft branch with its own AI sentence in the file. And it is a fair one. It does not forbid. It asks you to be able to say what you did.</p>
+
+<p>This is where the rule touches people like me. If the image was lit on set and cleaned with a tool, that is one answer. If the sky, the room or the whole shot came from a model, that is another. Both can be honest work. Only one of them is the cinematographer's own photography, and the branch wants to know which it is judging.</p>
+
+<h2>What I got wrong in May</h2>
+
+<p>The first version of this page called the rules a step backward, a reaction of fear. I wrote that before reading them.</p>
+
+<p>Having read them, I think the Academy did something smaller and more sensible than the headlines suggested. It did not try to list tools, which would be out of date by the ceremony. It asked one question in every category: was a human at the heart of this? And it kept the right to ask for proof.</p>
+
+<p>I acted and wrote on the Ronald Rios Talk Show, and I have run Pichorra Filmes in São Paulo since 2012. A performance and a script are the two places where the person is the work. A machine can help a writer find the third option for a scene. It cannot be the one who lived what the scene is about. On those two doors, I am with the Academy.</p>
+
+<h2>What does a small crew need to do?</h2>
+
+<p>My worry in May was the small crew, and that part stands. The rule is the same for everyone, but the cost of proving things is not. A studio has a legal department and a paper trail for every vendor. A crew of four has a hard drive and a WhatsApp group.</p>
+
+<p>The Academy "reserves the right to request more information". If that request arrives, it arrives months after the shoot, when nobody remembers which tool cleaned which line of dialogue. The fix is cheap if you start on day one. Keep a log. This is the one I would keep, and it fits on one page.</p>
+
+<pre><code>AI USE LOG (one line per use, written the day it happens)
+
+Film: ____________      Kept by: ____________
+
+Date | Scene or shot | Tool and version | What it did | Who decided | Source material and consent
+
+PERFORMANCE
+[ ] Every credited role was performed by a person
+[ ] Any altered face or voice: signed consent on file, with the date
+[ ] Dubbing, de-aging, doubles: listed above, shot by shot
+
+SCRIPT
+[ ] Drafts with dates, from first outline to shooting script
+[ ] If a model was used for research or options: say where, and who wrote the pages
+
+IMAGE AND SOUND
+[ ] Shots where the picture was generated, not photographed
+[ ] Shots where a tool only cleaned, extended or tracked
+[ ] Dialogue repaired or rebuilt, line by line
+
+KEEP
+[ ] Camera originals and project files
+[ ] Licenses and terms of each tool on the day you used it</code></pre>
+
+<p>It is not only for the Oscars. Festivals ask. Distributors ask. Clients ask. The same page answers all of them, and it also answers the question a copyright registration asks about AI material. I went through that form in <a href="/blog/ai-copyright-battle-human-made-mark-future-creators/">the piece on what you can own in a film made with AI</a>.</p>
+
+<h2>Where the season is now</h2>
+
+<p>These rules cover films whose qualifying run began between January 1 and December 31, 2026. General entry submissions closed on November 12. The shortlists came out on December 15. According to the <a href="https://www.oscars.org/99th-oscars-and-academy-key-dates" target="_blank" rel="noopener">Academy's key dates</a>, nominations voting runs from January 11 to 15, 2027, the nominations are announced on Thursday, January 21, and the ceremony is on Sunday, March 14.</p>
+
+<p>I looked for any change to the AI rules since May and found none on the Academy's pages as of today. So the first real test of the words "demonstrably performed by humans" is still ahead. If a nominated film has a question about a voice or a face, we will find out in January how the Academy reads its own sentence.</p>
+
+<p>Until then, the practical reading is short. Use the tools. Keep the person at the center. Write down what you did. The amplifier still needs somebody playing, and now there is a form that asks who it was. If you want the longer argument about tasks and judgment, it is in <a href="/blog/ai-replacing-jobs-nobel-economists-letter-directors-answer/">the tasks go, the judgment stays</a>.</p>
+
+<p><em>Sources, read on December 19, 2026: the Academy's <a href="https://www.oscars.org/oscars/rules-eligibility" target="_blank" rel="noopener">rules and eligibility page</a> with the complete 99th Academy Awards rules (PDF), and its <a href="https://www.oscars.org/99th-oscars-and-academy-key-dates" target="_blank" rel="noopener">key dates</a>; <a href="https://thenextweb.com/news/oscars-ai-ban-acting-writing-rules" target="_blank" rel="noopener">The Next Web</a>; <a href="https://www.creativebloq.com/entertainment/movies-tv-shows/does-the-oscars-ai-ban-really-mean-anything" target="_blank" rel="noopener">Creative Bloq</a>. Quotes from the rules are copied from the Academy's file.</em></p>
