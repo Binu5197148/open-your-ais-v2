@@ -2720,3 +2720,62 @@ License table, install commands and a checklist to copy:
 https://openyourais.com/blog/hyperframes-vs-remotion-license-price-which-to-install/
 ```
 
+
+## 20/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 142 impressões (141 ontem); 5 Week Skills ed. 14 com lnkd.in 88 (86); Adobe MAX (sem link) 6.706 (6.705); "Não existe atalho" 8.583. 750 seguidores. Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto: o Val Kilmer de IA num filme que ele nunca filmou. Pede imagem: cartela preta com a frase "Quem aprovou a tomada?".
+
+```
+O Val Kilmer está num filme que ele nunca filmou.
+
+Foi escalado em 2020. O câncer não deixou ele chegar no set.
+Morreu em 2025 sem rodar uma cena.
+
+O filme sai em 2027 com ele num papel grande. Rosto e voz gerados.
+
+E a produção fez tudo certo.
+Os filhos autorizaram. O espólio foi pago. Dizem ter seguido as regras do sindicato.
+Na Califórnia a lei pede exatamente isso: a assinatura do espólio.
+
+Mesmo assim tem uma coisa que papel nenhum resolve.
+
+Em 2022 o Kilmer usou uma voz de IA no Top Gun: Maverick.
+Estava vivo. Ouviu o resultado. Disse que era um presente.
+
+Mesma tecnologia, mesmo ator.
+Só que numa das vezes ele pôde dizer sim ou não para a tomada.
+
+Atuar é escolher. A pausa, o olhar, a palavra que sai torta.
+No filme novo quem escolheu tudo isso foi o diretor.
+A atuação é dele. Com o rosto de outro homem.
+
+Eu uso IA todo dia. Em gente viva, que assiste e manda refazer.
+
+O espólio pode assinar o contrato.
+Não pode assistir a tomada no lugar dele.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Nano Banana 3 launched on December 8 and Google did not raise the price.
+
+Per image on the API:
+1K: $0.0336
+2K: $0.0504
+4K: $0.113
+8K: $0.3402 (new)
+
+Same as Nano Banana 2.1. At 2K, Nano Banana Pro costs about 2.7 times more.
+
+Free in the Gemini app, with limits. No free tier on the API.
+
+What changed is the file. Transparent backgrounds, an image split into 3 to 6 layers, object cutouts, upscale to 8K. A still that arrives in layers can move in parallax without anyone rotoscoping it.
+
+One rule from the price sheet: never explore at 8K. Ten 8K tries cost the same as a hundred 1K tries.
+
+I did not test image quality. This is the official price table, what is free, and a sheet to copy with which resolution to pay for on each kind of job:
+https://openyourais.com/blog/nano-banana-3-price-free-limits-layers-vs-pro/
+```

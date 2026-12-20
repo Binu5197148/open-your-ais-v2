@@ -901,3 +901,21 @@ Etapa 3: 225 links externos dos artigos mexidos desde 12/12 testados; nenhum 404
 AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10). Hoje a conta principal estava em /u/0/.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
 
+
+## Guardião 20/12/2026 (direto na main)
+
+Search Console 3 meses (17/09 a 17/12, via OpenSEO). **vidIQ com 37 créditos avulsos no começo do dia: três títulos vieram do vidiq_generate_titles (15 créditos; sobram 22, renova 27/12).** Demanda medida no OpenSEO e no autocomplete do Google. Sem lançamento de 19 ou 20/12 que o site ainda não tivesse (Seedance 2.6 entrou no VideoGen, e já tem página); o artigo novo é assunto que o site perdeu: Nano Banana 3, lançado em 08/12.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 20/12 | nano-banana-3-price-free-limits-layers-vs-pro | NOVO (art-213): Is Nano Banana 3 Worth It? Official Price Breakdown (vidIQ 92; o de 94, "What Changed in Nano Banana 3? (Official Update)", descartado porque "Official Update" faz a página parecer do Google) | nano banana 3 | 1.600 no Google EUA, concorrência baixa; "nano banana" 450.000; autocomplete "vs nano banana pro", "vs gpt image 2.6", "usage limits" | Leitura documental da página de preço, da página do modelo, do changelog e do post de lançamento do Google, lidos hoje; nada gerado. Tabela oficial por imagem (1K a 8K, standard e batch) com a cotação do estimador da Higgsfield, o que é grátis, comparação de preço com 2.1 e Pro, o que mudou para composição (alfa, camadas, máscara) e folha colável de qual resolução pagar. Capa: mão contra vidro fosco, analógica; recusados palco com artista de braços abertos, rolos de filme e figura de costas no corredor (parecida com a de ontem) |
+| 20/12 | google-flow-whisk-imagefx-merge-2026 | Google Flow 2026: Everything You Need to Know (mantido) | google flow | não medido hoje | 118 impressões, posição 19,5, 1 clique. ESTADO SUPERADO: descrevia o Omni 1.1 Flash como atual; a página de créditos do Google hoje só precifica Omni Flash 1.2 (por segundo) e Veo 3.1 Lite (por clipe). H2 novo "How many videos do 50 Google Flow credits make?" com tabela e três conclusões (Veo 3.1 Lite é o 720p barato, conta grátis para em 720p, 1.000 créditos do Pro são 333 s de Omni). Linhas de 4K e extensão corrigidas. Description refeita |
+| 20/12 | val-kilmer-ai-resurrection-filmmaking-ethics-soul | Val Kilmer AI Resurrection: What a Digital Ghost Costs virou Can You Own an Actor? The Val Kilmer AI Case (vidIQ 92; 0 descartados por filtro) | val kilmer ai | não medido hoje | Nunca tratado. Texto de abril sem fonte, com "14 years" e citação de crítico sem origem. Refeito com Variety (18/03), ABC News (17/04) e Deadline (03/12: clipe de três minutos, lançamento em 2027, corte de quatro horas e meia), tabela da lei (AB 1836, AB 2602, NO FAKES parado no Senado) e checklist colável para réplica de artista morto. A seção "The line I would draw on a Pichorra brief" ficou intacta |
+| 20/12 | ai-filmmaking-advancement-minefields | AI Filmmaking Law: Who Owns the Face You Generated virou Is Your AI Actor Legal? The New Rules Explained (vidIQ 92; 0 descartados por filtro) | ai actor | não medido hoje | Nunca tratado. Texto de abril sem lei e sem fonte, com "14 years". Refeito em três casos (ator vivo, ator morto, rosto inventado) com a regra de cada um ligada a página que abre, a frase do Copyright Office sobre prompt e autoria, e folha de liberação de rosto colável |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800; três entre 800 e 830 (os mesmos).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (160 URLs, 149 artigos).
+Etapa 3: 220 links externos dos artigos mexidos desde 13/12 testados; nenhum morto (ai.meta.com responde 400 a robô e abre no navegador).
+AdSense lido no painel: os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10); a coluna ads.txt diz "Não encontrado" nos dois, embora o arquivo responda 200 com a linha certa.
+Nunca tratados: 31 dos 149 (o novo não conta).
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
