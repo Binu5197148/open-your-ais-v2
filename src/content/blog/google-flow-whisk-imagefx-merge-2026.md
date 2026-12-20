@@ -1,10 +1,10 @@
 ---
 id: "art-053"
 title: "Google Flow 2026: Everything You Need to Know"
-description: "How to use Google Flow today: 50 free daily credits, the peak-hour limit, Omni 1.1 Flash with 4K export, Flow Agent, and the truth about connecting Claude."
+description: "How to use Google Flow today: what 50 free daily credits buy on Omni Flash 1.2 and Veo 3.1 Lite, the peak-hour limit, and the truth about connecting Claude."
 pubDate: "2026-03-02"
-updatedDate: "2026-11-27"
-toolVersion: "2026-11"
+updatedDate: "2026-12-20"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Google"
@@ -19,8 +19,10 @@ readTime: "8 min read"
 
 <!-- Correction 2026-10-12: removed the claim that Flow had no Veo integration (Flow launched in May 2025 as Google's filmmaking tool built for Veo), removed first-person usage claims and an unverified career figure, removed a comparison with an image tool the author does not use, replaced unverified feature claims with the features Google documents, and added the free-credit answer from the Google Flow Help Center. -->
 <!-- Update 2026-11-27 (guardiao): reread Google blog (May 19 Flow updates; Aug 27 creative controls), Android Authority Aug 28 on Omni 1.1 Flash, Flow Help credits page (peak hours, Ultra tiers). No official Flow MCP or Claude connector found; only third-party bridges. -->
+<!-- Update 2026-12-20 (guardiao): reread the Flow Help credits page. It now prices two video models only, Omni Flash 1.2 (per second) and Veo 3.1 Lite (per clip). Added the credit math section and corrected the 4K and extension lines. -->
 <section class="article-note note-correction">
 <h2>Correction and update</h2>
+<p>Updated Dec 20, 2026: Google's credits page now prices two video models, Omni Flash 1.2 by the second and Veo 3.1 Lite by the clip. Omni 1.1 Flash, which the November version described as current, is no longer on that page. A new section below does the math on what the 50 free daily credits buy, and the lines about 4K export and scene extension now say who can use them.</p>
 <p>Updated Nov 27, 2026: this guide now reflects what Google shipped after February. At I/O on May 19, Flow got Gemini Omni Flash, the Google Flow Agent and an Android app in beta. On August 27, Gemini Omni 1.1 Flash added start and end frames, cheap 360p drafts and 1080p or 4K export. The credits page now also limits video for non-subscribers at peak hours. Two new sections cover that and the most searched new question, whether you can connect Claude to Flow.</p>
 <p>Updated Oct 12, 2026: the March version of this article said Flow had no connection to Veo and asked Google to merge them. That was wrong. Flow launched in May 2025 as Google's AI filmmaking tool built for Veo, and the February 2026 update moved Whisk and ImageFX into it, so images and video already lived in one place. This version corrects that, replaces feature claims we could not verify with the ones Google documents, removes first-person usage claims and comparisons that were not backed by a test, and adds how the free tier works today. It is a documentary analysis of Google's own pages, not a hands-on review.</p>
 </section>
@@ -53,7 +55,8 @@ readTime: "8 min read"
 <ul>
 <li><strong>Gemini Omni Flash (May 19).</strong> Google calls it a model that can create from any input, starting with video, and compares it to Nano Banana for video: you blend real footage with generated material and edit by conversation. Google says it improves character consistency, with identity and voice kept across scenes. It is available in Flow to Google AI subscribers.</li>
 <li><strong>Google Flow Agent (May 19).</strong> An agent inside Flow that helps brainstorm, makes several variations at once, batch edits a change across all your assets and organizes them into collections. Google says it rolled out to all Flow users, and the credits page confirms non-subscribers can use it.</li>
-<li><strong>Gemini Omni 1.1 Flash (August 27).</strong> Start and end frames for a shot, drafts at 360p that Android Authority reports cost one third of a 720p generation, and export in 1080p or 4K. Scene extension can now read up to 10 seconds of the existing clip and extend in 10-second steps up to 40 seconds.</li>
+<li><strong>Gemini Omni 1.1 Flash (August 27).</strong> Start and end frames for a shot, drafts at 360p that Android Authority reported cost one third of a 720p generation, and export in 1080p or 4K. At launch, scene extension could read up to 10 seconds of the existing clip and extend in 10-second steps up to 40 seconds.</li>
+<li><strong>Omni Flash 1.2 (on the credits page as of December 20).</strong> This is the Omni version Google prices today. The one third ratio survived: 360p costs 1 credit per second and 720p costs 3. Extension, upscaling to 1080p and clips longer than 10 seconds are for subscribers, and 4K is for Google AI Ultra only.</li>
 </ul>
 <p>For a director the useful one is the 360p draft. It is the same discipline as the stills-first method below, moved into motion: decide the move cheaply, pay for resolution only on the take you keep.</p>
 
@@ -69,6 +72,30 @@ readTime: "8 min read"
 </ul>
 <p>If you are on the free allowance, plan video for outside that window, which is 9 AM to noon in New York and 11 AM to 2 PM in São Paulo.</p>
 
+<h2>How many videos do 50 Google Flow credits make?</h2>
+<p>Fewer than the number suggests, and the answer depends on which of the two models you pick. These are the costs on Google's credits page today:</p>
+<table>
+<thead>
+<tr><th>What you generate</th><th>Who can</th><th>Cost</th><th>What 50 daily credits buy</th></tr>
+</thead>
+<tbody>
+<tr><td>Omni Flash 1.2 at 360p, up to 10 s</td><td>Everyone</td><td>1 credit per second</td><td>50 seconds, or five 10-second drafts</td></tr>
+<tr><td>Omni Flash 1.2 at 720p, up to 10 s</td><td>Everyone</td><td>3 credits per second</td><td>16 seconds, so one 10-second clip and change</td></tr>
+<tr><td>Veo 3.1 Lite at 720p, 4, 6 or 8 s</td><td>Everyone</td><td>10 credits per clip (5 on Ultra)</td><td>Five clips, up to 40 seconds</td></tr>
+<tr><td>Omni Flash 1.2 clip of 11 to 15 s</td><td>Plus, Pro and Ultra</td><td>Seconds 11 to 15 cost double</td><td>A 15-second 720p clip is 60 credits</td></tr>
+<tr><td>Extend a video by 3 to 10 s</td><td>Plus, Pro and Ultra</td><td>Same per-second rate</td><td>Not available on the free allowance</td></tr>
+<tr><td>Upscale to 1080p</td><td>Plus, Pro and Ultra</td><td>Free up to 10 s, then 1 credit per second</td><td>Not available on the free allowance</td></tr>
+<tr><td>Upscale to 4K</td><td>Ultra only</td><td>50 credits flat up to 10 s, then 5 per second</td><td>Not available on the free allowance</td></tr>
+</tbody>
+</table>
+<p>Three things fall out of that table.</p>
+<ul>
+<li><strong>Veo 3.1 Lite is the cheap 720p.</strong> Eight seconds cost 10 credits. The same eight seconds on Omni Flash 1.2 at 720p cost 24. If the shot does not need Omni's editing or references, the free allowance goes more than twice as far on Veo.</li>
+<li><strong>A free account stops at 720p.</strong> Upscaling to 1080p is a subscriber feature and 4K belongs to Ultra, so the phrase "4K in Flow" describes the top plan, not the tool.</li>
+<li><strong>A Pro month is smaller than it sounds.</strong> The extra 1,000 credits are about 333 seconds of Omni at 720p, or 100 Veo 3.1 Lite clips. On a client sequence where the keeper is the tenth take, that is roughly three finished 10-second shots on Omni.</li>
+</ul>
+<p>Google adds that limits can change at any time and that the live cost is in Settings, at the top right of the prompt box. Check there before a long session; this table is a photo of December 20.</p>
+
 <h2>Getting started: a first image-to-video pass</h2>
 <p>A sequence a beginner can run on the free allowance, built only on the features Google documents:</p>
 <ol>
@@ -76,8 +103,8 @@ readTime: "8 min read"
 <li><strong>Write the frame before the shot.</strong> Generate the still first. Images are the cheapest place to make decisions, and Google says image generation in Flow is free.</li>
 <li><strong>Fix the frame, not the prompt.</strong> When one area is wrong, use the lasso and describe only that change instead of regenerating the whole image.</li>
 <li><strong>Save it as an ingredient.</strong> Keep the approved still in your library so the next generations start from the same face, product or set.</li>
-<li><strong>Animate last.</strong> Use the approved image as the frame for a Veo generation, and give the camera an instruction: a slow push, a pan, a zoom.</li>
-<li><strong>Extend only what works.</strong> If the first seconds hold, extend the clip rather than starting over.</li>
+<li><strong>Animate last.</strong> Use the approved image as the frame for a video generation, and give the camera an instruction: a slow push, a pan, a zoom. On the free allowance, test the move at 360p first: a 10-second draft costs 10 credits instead of 30.</li>
+<li><strong>Extend only what works.</strong> If the first seconds hold, extend the clip rather than starting over. Extension now needs a Google AI plan.</li>
 <li><strong>Check your balance</strong> under your profile picture before a long session, so the credits do not run out in the middle of a sequence.</li>
 </ol>
 <p>The order is the method: decide in stills, spend on motion only after the frame is approved. It is the same rule that keeps a real shoot on budget, and the same reason <a href="/blog/ai-storytelling-video-story-first-method-director/">story comes before generation</a> in any AI piece worth watching.</p>
@@ -116,11 +143,11 @@ readTime: "8 min read"
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
-<p>Rechecked November 27, 2026 against Google's own pages and the Android Authority report below. This is a documentary analysis; no generation was run for this article.</p>
+<p>Rechecked December 20, 2026 against Google's own pages and the Android Authority report below. This is a documentary analysis; no generation was run for this article.</p>
 <ul>
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026/" target="_blank" rel="noopener">Google: Flow updates, February 25, 2026</a> (Whisk and ImageFX moving into Flow, opt-in transfer from March, Nano Banana, free image generation, lasso, extension, object editing, camera motion)</li>
 <li><a href="https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool/" target="_blank" rel="noopener">Google: Introducing Flow, May 20, 2025</a> (Flow as the filmmaking tool designed for Veo, evolved from VideoFX)</li>
-<li><a href="https://support.google.com/flow/answer/16526234?hl=en" target="_blank" rel="noopener">Google Flow Help: Manage your Google Flow credits</a> (50 daily credits, no rollover, Plus and Pro monthly credits)</li>
+<li><a href="https://support.google.com/flow/answer/16526234?hl=en" target="_blank" rel="noopener">Google Flow Help: Manage your Google Flow credits</a> (50 daily credits, no rollover, Plus, Pro and Ultra monthly credits, peak hours, and the Omni Flash 1.2 and Veo 3.1 Lite cost tables read on December 20, 2026)</li>
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/" target="_blank" rel="noopener">Google: New agents, mobile apps and Gemini Omni for Google Flow, May 19, 2026</a> (Omni Flash, Flow Agent, Android app)</li>
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow/" target="_blank" rel="noopener">Google: new creative controls in Flow, August 27, 2026</a> (Omni 1.1 Flash, start and end frames, 360p drafts, 1080p and 4K)</li>
 <li><a href="https://www.androidauthority.com/google-flow-gemini-omni-1-1-flash-video-update-3704288/" target="_blank" rel="noopener">Android Authority, August 28, 2026</a> (360p at one third of the 720p cost, extension up to 40 seconds)</li>
