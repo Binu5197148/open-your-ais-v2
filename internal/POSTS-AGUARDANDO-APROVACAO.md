@@ -2779,3 +2779,56 @@ One rule from the price sheet: never explore at 8K. Ten 8K tries cost the same a
 I did not test image quality. This is the official price table, what is free, and a sheet to copy with which resolution to pay for on each kind of job:
 https://openyourais.com/blog/nano-banana-3-price-free-limits-layers-vs-pro/
 ```
+
+## 21/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 145 impressões (142 ontem); 5 Week Skills ed. 14 com lnkd.in 91 (88); Adobe MAX (sem link) 6.708 (6.706); "Não existe atalho" 8.583. 750 seguidores. Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto: o estudo de criatividade com 100 mil pessoas contra os modelos. Pede imagem: cartela preta com a frase "A IA ganhou da média."
+
+```
+Cem mil pessoas fizeram um teste de criatividade.
+Depois deram o mesmo teste para o ChatGPT, o Claude e o Gemini.
+
+A IA ganhou da média.
+
+Essa é a manchete que você já leu. O resto do estudo quase ninguém contou.
+
+A metade mais criativa das pessoas ganhou de todos os modelos.
+Os 10% do topo ganharam com folga.
+
+E tem um detalhe lá no meio: a nota da máquina muda conforme a instrução que ela recebe.
+Muda o pedido, muda a criatividade "dela".
+
+Parte do que mediram como criatividade da IA era a pessoa que escreveu o prompt.
+
+Saiu na Scientific Reports em janeiro, puxado pela Universidade de Montreal.
+
+O teste é de graça e leva quatro minutos. Dez palavras, o mais diferentes possível uma da outra.
+Chama Divergent Association Task. Faz e vê em que metade você caiu.
+
+A IA ganhou da média.
+A média nunca foi um bom lugar para se estar.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+OpenAI Skydive is a week old and most of what was written in launch week is already out of date.
+
+It is not Mac only. Windows since December 18.
+It is not Pro only. ChatGPT Plus gets 60 free minutes a week until January 2, 10 a.m. Pacific.
+
+What the launch posts skipped is the meter.
+
+It counts while it listens, even if you say nothing.
+On a Mac the X only minimizes it. You quit from the Dock.
+When the allowance ends the task does not stop. If you have credits it keeps going on them, 50 a minute.
+On Pro 500 the same week is 25 hours at Default and 2.7 at Fastest.
+And it draws from the same pool as Codex.
+
+OpenAI says it keeps no screen video or mic audio and does not train on it. It is still a live feed of your whole desktop, so close the client folder first.
+
+I have not run it. This is OpenAI's announcement and help page, read today, plus a first hour checklist to copy before you open it:
+https://openyourais.com/blog/openai-skydive-windows-free-trial-limits-what-it-bills/
+```
