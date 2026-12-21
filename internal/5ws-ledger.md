@@ -1347,3 +1347,91 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   forma. (2) O bloco 5 abre ha tres edicoes com "I did not install or run any of the five"; e fato
   de escopo, mas vale variar a redacao.
 - **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 512gb e 1tb.
+
+---
+
+## Notas da edicao 17, escritas em 2026-12-21
+
+```
+| 17 | artigo   | 2026-12-21 | A9 | F4 | -   | -     | 0 axenworks | nenhum |
+| 17 | linkedin | AAAA-MM-DD | -  | -  | P11 | 837   | sim         | nenhum |
+| 17 | x        | AAAA-MM-DD | -  | -  | P5  | 407 (360 na contagem do X) | sim | nenhum |
+```
+
+- **Direto na main**, pela regra de 10/11: worktree limpa sobre `origin/main`, `npm run build` com
+  verify-indexability passando (161 URLs no sitemap, 150 artigos), `site-health` sem bloqueio,
+  push `0c0ec38`. URL 200 em producao as 10h18m07s UTC, no segundo teste (o primeiro, as
+  10h17m41s, deu 404 porque o deploy nao tinha terminado):
+  https://openyourais.com/blog/5-week-skills-17-something-only-you-have/
+  `id` art-214 (maior na main antes: art-213).
+- **Indexacao solicitada no Search Console** as ~10h19 UTC, pelo Chrome logado; o painel confirmou
+  "Indexacao solicitada". Caminho que funcionou, igual ao da 16: abrir
+  `https://search.google.com/search-console?resource_id=sc-domain:openyourais.com` e colar a URL
+  no campo de inspecao do topo.
+- **Abertura A9** (a entrada fria, dois paragrafos curtos e o bloco "How I checked"). Era
+  obrigatoria ate a 19; a proxima obrigatoria cai ate a edicao 23. **Fecho F4** (regra pratica:
+  escrever a unica coisa que a skill nao produz antes de instalar), numa secao "Before you install".
+- **Eixo da semana: o que cada skill precisa que voce leve** (uma medida conhecida, a decisao de
+  inicio e fim do movimento, um video que voce pode usar, uma conta com token, as fontes e o
+  direito de usar). Eixo novo.
+- **As cinco skills**: blender-anything (video e 3D, locacao filmada no celular vira cena no
+  Blender), shot-director do repositorio cinematic-skills (pre-producao, lista de planos; a
+  still-to-film entra como segunda skill do mesmo repositorio), reav (pesquisa e analise de
+  referencia), design-taste (web), Ref-to-PPTX (documento). **Nenhuma do acervo**, decima terceira
+  edicao seguida, mesmo motivo (o que sobra na classe A esta travado por direitos ou autoria).
+- **Descartadas**: DASungta/mannequin-master (depende de geracao paga por referencia de video, e
+  parte de trecho de filme alheio), lonely-dance-lab/viral-topic-distill (chave da Monid com link de
+  indicacao), machina-exm/machinas-ugc-studio (API paga com link de indicacao),
+  pengx17/live2d-forge (toolchain Pion e geracao de camadas; nicho longe do publico),
+  michaelheina/threejs-cinematic-skill-for-agents e doorlessai/explainer-video (filme em codigo de
+  novo; ficam para outra semana), clipy-recorder/codex-screen-recorder (so Codex),
+  scrolltide/ai-studio-skill e konlu/story-studio (licenca "other", nao lidas).
+- **Zero link para axenworks.** Nenhuma das cinco cria pergunta de cartao, bitrate ou peso de
+  arquivo. Secao 6, regra 6.
+- **Vicios**: nenhum. O unico "X, not Y" fora de citacao e a frase obrigatoria de escopo; a frase
+  "A vocabulary buys precision, not a guaranteed first-try result" e citacao do arquivo da skill.
+  Tres correcoes antes do build: numero de linha errado num link (dependency-lock L12 para L13),
+  "duas das cinco em chines" (e uma so) e "written for Codex" (o README diz "para agentes como o
+  Codex").
+- Snapshot unico: 2026-12-21, 10h11m05s a 10h11m12s UTC, `gh` autenticado. 35 URLs do artigo e a
+  capa testadas entre 10h16m43s e 10h17m02s UTC, todas 200.
+- Tom das cinco pegadinhas (trava 8): medida e origem da tabela de precisao, cenas inventadas com
+  marcas postas por script (blender-anything); licenca de peso de modelo, o script carrega o Depth
+  Anything V2 Large e o aviso de uso nao comercial mora so no NOTICE (shot-director e
+  still-to-film); direito sobre o video de referencia, o que um "pass" cobre e o som que fica
+  desconhecido sem mandar o link ao Gemini (reav); conta e token de 90 dias, e ate onde copiar um
+  site (design-taste); fontes nao inclusas e licenca de fonte por uso (Ref-to-PPTX). Cinco tons.
+- **Regra do contador**: 22 movimentos (12 + 10) e 9 pares na shot-director, bateu. 561 familias
+  (51 chinesas) e 671 (71) nas duas tabelas de fonte da Ref-to-PPTX, bateu nos quatro numeros.
+  design-taste diz "274+" sites em 8 categorias; contei 321 entradas em `sites.json`, 8 categorias.
+- **Idioma**: a Ref-to-PPTX e quase toda em chines. Entrou como fato no custo de instalar e no
+  bloco "How I checked" (traducao minha), nao como pegadinha.
+- **Comunidade**: Hacker News (Algolia, sem filtro de data) devolveu duas historias da
+  blender-anything, de 18 e 20/12, com 4 e 3 pontos; nada relevante para as outras quatro. Com
+  filtro de data a API devolveu resposta nao JSON. Reddit respondeu 403. Dito no bloco 5.
+- **Capa**: auditorio vazio com palco sem ninguem, P&B (photo-1771911654347), primeira sorteada pelo
+  `--pick` rodado na worktree atualizada, conferida contra todas as branches remotas e olhada antes
+  de usar. Recusada: retrato de homem fumando. Sem performer no palco, nao encosta em stand-up.
+- **Titulo**: "These Claude Skills Start With Something Only You Have", 54 caracteres, sem "Five
+  Claude Skills", sem dois pontos, sem "What" e sem "check". Descricao 156.
+- **Bloco 5** abre com outra redacao ("Whether any of the five works as described"), para quebrar
+  a frase repetida nas tres edicoes anteriores.
+- **Posts**: em `internal/posts-edicao-17.md`, aguardando aprovacao. Nada agendado. Os da 15 e da
+  16 seguem aguardando tambem.
+
+## Leitura das travas para a edicao 18
+
+- **Aberturas.** A9 acabou de ser gasta: fora ate a 21, obrigatoria de novo ate a 23. A6 fora ate a
+  20, A4 ate a 19. A3 volta na 18. A 18 sai de A1, A2, A3, A5, A7, A8 ou A10.
+- **Fechos.** F4 acabou de ser gasto: fora ate a 20. F5 fora ate a 19. F1 volta na 18. A 18 sai de
+  F1, F2, F3 ou F6.
+- **Formatos de post**: publicados so os da 14 (P10, P8). Rascunhos pendentes: 15 (P6, P7),
+  16 (P2, P3), 17 (P11, P5). Para a 18, preferir P1, P4, P9 ou P12.
+- **Trava 4.** Se os da 16 sairem, as pontas de baixo ficam pagas (LinkedIn 266, X 174). O LinkedIn
+  ainda deve um acima de 1.200 na janela 16 a 20.
+- **Trava 7.** LinkedIn da 17 abre com verbo, X com determinante.
+- **Candidatos a vigiar.** (1) Titulo: a 17 abre com "These Claude Skills"; na 18, outra forma.
+  (2) Secao final com nome proprio para o fecho ("One rule for this week" na 11, "One line to keep"
+  na 16, "Before you install" na 17): duas seguidas; na 18, fecho sem secao ou F3. (3) Licenca de
+  peso de modelo ou de fonte como pegadinha: apareceu duas vezes nesta edicao; variar na 18.
+- **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 512gb e 1tb.
