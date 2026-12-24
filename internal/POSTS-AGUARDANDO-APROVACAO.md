@@ -2890,3 +2890,61 @@ And what kind of shot this is. Code renders what code can describe: fluid, light
 I have not run it. This is Anthropic's post and pricing page, read today, plus a brief to copy before you ask it for a shot:
 https://openyourais.com/blog/claude-opus-5-6-video-animation-3d-price-what-changed/
 ```
+
+## 24/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed NÃO lido hoje: a extensão do Claude no Chrome não estava conectada. Última leitura, de 23/12: Firefly/Seedance (sem link) 153 impressões; 5 Week Skills ed. 14 com lnkd.in 98; Adobe MAX (sem link) 6.710; "Não existe atalho" 8.583; 752 seguidores. Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs.
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto: a pesquisa da Bain sobre rejeição a conteúdo de IA. Pede imagem: cartela preta com a frase "Não minta."
+
+```
+53% dos americanos de 18 a 24 anos se recusam a consumir conteúdo feito por IA.
+Há um ano eram 43%.
+
+O número é da Bain e saiu esta semana.
+
+A geração que cresceu dentro do feed é a que mais rejeita.
+
+Mas o dado que me interessa está mais embaixo no relatório.
+
+Quando a IA entra no apoio, pesquisa, versão, formato, 30% das pessoas punem quem criou.
+Quando a IA entra no centro da criação, 50% punem.
+
+Ninguém está rejeitando a ferramenta.
+Estão rejeitando a ferramenta sentada na cadeira do autor.
+
+Eu uso IA todo dia. Ela fica com a parte do trabalho que comia o meu dia.
+A ideia, o corte e o não continuam comigo.
+
+A Bain fecha o relatório com um conselho para quem publica.
+São duas palavras.
+
+Não minta.
+
+Diga como você usou.
+Quem tem autor por trás não tem o que esconder.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Higgsfield Anime Studio is five days old. The launch post explains every button and never says which model draws the frames.
+
+The catalog its own connector hands to Claude does: "rendered by Kling 4.5 from a brief."
+
+The numbers agree.
+3 to 45 seconds. A 480p draft and a 1080p final. The same six aspect ratios.
+And the same price: 1 credit a second in 480p, 2.5 in 1080p.
+
+So what are you paying for? The layer.
+31 styles, genre, tempo, frame rate.
+And up to 10 reference images, drawn into one sheet the clip opens on. That is the part that keeps a face the same from shot to shot.
+
+What nobody puts on the poster:
+The draft is not a discount. Draft then final is 3.5 credits a second. A 45 second scene: 157.5.
+A three minute episode, one draft per scene: 630 credits. About $31 on the Plus plan, before any retake.
+Through the connector, dialogue defaults to Japanese. Say English.
+
+I have not generated anything with it. This is Higgsfield's post, guide and changelog, plus the catalog and price quotes I read today. And a scene brief to copy before you spend:
+https://openyourais.com/blog/higgsfield-anime-studio-price-settings-what-runs-underneath/
+```
