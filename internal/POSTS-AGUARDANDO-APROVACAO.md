@@ -2832,3 +2832,61 @@ OpenAI says it keeps no screen video or mic audio and does not train on it. It i
 I have not run it. This is OpenAI's announcement and help page, read today, plus a first hour checklist to copy before you open it:
 https://openyourais.com/blog/openai-skydive-windows-free-trial-limits-what-it-bills/
 ```
+
+## 23/12/2026 (guardião), aguardando aprovação do texto exato
+
+Feed lido hoje no Chrome (só leitura): nenhum post novo dele desde 08/12. Firefly/Seedance (sem link) 153 impressões (145 em 21/12); 5 Week Skills ed. 14 com lnkd.in 98 (91); Adobe MAX (sem link) 6.710 (6.708); "Não existe atalho" 8.583 (igual). 752 seguidores (750). Postiz: nada futuro no LinkedIn pessoal nem na página Open Your AIs. Dois posts do Instagram do Balba Bossa de hoje estão em ERROR no Postiz (15h e 22h).
+
+LinkedIn, modo 1 (opinião pura, sem link). Assunto: o comercial de panqueca do anúncio do Opus 5.6. Pede imagem: cartela preta com a frase "Seleção não é taxa de acerto."
+
+```
+A Anthropic lançou o Opus 5.6 na segunda.
+No meio do anúncio tem um comercial de 20 segundos. Calda caindo em panqueca.
+
+O modelo não é de vídeo. A própria Anthropic escreve isso.
+Ele escreveu o simulador de fluido. Escreveu o renderizador de luz. E rodou.
+Nenhum arquivo de fora.
+
+É impressionante. E eu fui ler a legenda.
+
+No vídeo da placa de circuito, do mesmo anúncio, está escrito: esta é a tentativa do meio, de cinco.
+No comercial da panqueca não está escrito nada.
+Quantas tentativas? Quanto tempo de render? Não diz.
+"Uma pequena seleção", é o que diz.
+
+Não é crítica à Anthropic. Eu trabalho com o Claude todo dia e o salto em espaço e 3D é real. O teste de CAD foi de 65 para 91.
+
+O problema é a semana que vem.
+Alguém vai postar que o Claude faz comercial sozinho.
+Não faz. Ele faz o que código descreve: líquido, luz, geometria, letra.
+Um ator segurando uma pausa não é código.
+
+E ninguém pediu panqueca para a máquina por acaso.
+Alguém decidiu que era panqueca, que era calda, que eram 20 segundos.
+Essa pessoa não aparece no vídeo.
+
+Seleção não é taxa de acerto.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Claude Opus 5.6 is not a video model. Anthropic says so in the launch post.
+
+It made a 20 second pancake commercial anyway. It wrote its own fluid simulator, its own light renderer, and rendered the spot with no external files.
+
+What the post tells you:
+Same price as Opus 5.5. $4 in, $20 out per million tokens.
+The CAD benchmark went from 65.3% to 91.4%. That is the spatial jump.
+Not on the free plan. Free gets Sonnet 5.6. Opus 5.6 starts at Pro, $20 a month.
+Usage limits are up to double on paid plans until January 3, 4 p.m. Pacific.
+
+What it does not tell you:
+How many attempts the pancake spot took. How long it rendered.
+The circuit board video in the same post says "middle run of five". The video examples say "a small selection".
+
+And what kind of shot this is. Code renders what code can describe: fluid, light, geometry, type. Not an actor holding a pause.
+
+I have not run it. This is Anthropic's post and pricing page, read today, plus a brief to copy before you ask it for a shot:
+https://openyourais.com/blog/claude-opus-5-6-video-animation-3d-price-what-changed/
+```
