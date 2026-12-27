@@ -51,8 +51,12 @@ async function search(q) {
 // --pick mode: print ONE fresh hero URL (not used by any existing post) to stdout.
 // Used by auto-openai.ts to assign a unique hero per daily article.
 // Cheap: hits 1-3 random queries until we find a non-duplicate.
+// Optional: --pick "own search terms" searches only those terms and prints up to
+// 6 fresh candidates. HERO_BLOG_DIR points the duplicate check at another checkout.
 async function pickOne() {
-  const blogDir = 'src/content/blog';
+  const blogDir = process.env.HERO_BLOG_DIR || 'src/content/blog';
+  const own = process.argv[process.argv.indexOf('--pick') + 1];
+  let left = own ? 6 : 1;
   let usedUrls = new Set();
   try {
     const files = (await fs.readdir(blogDir)).filter(f => f.endsWith('.md'));
@@ -72,7 +76,7 @@ async function pickOne() {
     if (m) usedSlugs.add(m[1]);
   }
 
-  const shuffled = [...QUERIES].sort(() => Math.random() - 0.5);
+  const shuffled = own ? [own] : [...QUERIES].sort(() => Math.random() - 0.5);
   for (const q of shuffled) {
     try {
       const res = await search(q);
@@ -83,12 +87,13 @@ async function pickOne() {
           // link previews (og:image) match the site's monochrome identity.
           const url = `${p.urls.raw}&auto=format&fit=crop&w=1800&q=85&sat=-100&con=10`;
           process.stdout.write(url + '\n');
-          return;
+          if (--left === 0) return;
         }
       }
     } catch (e) {
       console.error(`  skip "${q}":`, e.message);
     }
+    if (own && left < 6) return;
     await sleep(800);
   }
   console.error('No fresh hero found across all queries — pool exhausted, broaden QUERIES.');
