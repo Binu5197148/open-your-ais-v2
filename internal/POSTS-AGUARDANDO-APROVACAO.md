@@ -2948,3 +2948,55 @@ Through the connector, dialogue defaults to Japanese. Say English.
 I have not generated anything with it. This is Higgsfield's post, guide and changelog, plus the catalog and price quotes I read today. And a scene brief to copy before you spend:
 https://openyourais.com/blog/higgsfield-anime-studio-price-settings-what-runs-underneath/
 ```
+
+## 27/12/2026, aguardando aprovação
+
+Assunto: GPT-Ada (artigo art-218). Leitura do feed feita hoje no Chrome: os dois posts que andaram são opinião sem link (touro, 8.583; Adobe MAX, 6.713). Os que trouxeram link ou lista técnica ficaram entre 94 e 207.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: a marionete de chapéu-coco, capa do artigo.
+
+```
+O cliente pede pôr do sol no lugar do meio-dia.
+No vídeo de IA eu gero o plano inteiro de novo. E torço para o rosto voltar igual.
+
+Quem já fez stop motion conhece o outro jeito.
+O boneco existe. O braço ficou torto, você mexe no braço.
+Ninguém constrói outro boneco.
+
+Esta semana apareceu a primeira animação de IA que funciona assim. É uma cena 3D aberta. Muda a luz, muda a câmera, o resto fica onde estava.
+O modelo se chama GPT-Ada, é da OpenAI.
+
+Fui ler as páginas em vez de assistir ao vídeo.
+
+Só entra quem for convidado. Preço, nenhum. Data, nenhuma.
+O exemplo que abre a página levou doze horas para modelar um furão astronauta. Mais doze para animar. Mais doze para o efeito da bota.
+E está escrito que os animadores mostraram onde o modelo falha. Onde, a página não conta.
+
+Mas o que ficou na minha cabeça foi um dinossauro.
+Um vale, onze versões. Pôr do sol, chuva, neve, poeira vermelha. Todas bonitas.
+
+Nenhuma linha dizendo qual delas é o filme.
+
+Fazer chover ficou fácil.
+Saber que a cena pedia chuva, não.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+You cannot use GPT-Ada. Not on Plus, not on Pro, not on any plan. It is invitation only, through a form that says filling it in guarantees nothing.
+
+It is still the most interesting thing an AI lab has shown animators this year. It does not return a clip. It builds the 3D scene, so you can move the light and keep everything else.
+
+What the launch coverage skips, from OpenAI's own pages:
+
+The sample character took just over 12 hours. The walk cycle, another 12. The effects pass, another 12.
+"One prompt, one run" comes after several rounds of refining that prompt. How many, they do not say.
+The rally car in the wet forest is credited to "a Voyager candidate model," not to GPT-Ada.
+No price. No public date.
+
+The part you can use tonight: on Higgsfield's blind vote for rebuilding scenes in Blender, second place is Claude Opus 5.6 and third is GPT-6.3 Astra. Both are open. Same idea: the model writes code, the code builds the scene, the scene stays editable. Higgsfield is a launch partner of the model in first place, so read the board with that in mind.
+
+How the access form works, what to open instead, and a change note to copy for any scene you can edit:
+https://openyourais.com/blog/gpt-ada-openai-voyager-access-editable-3d-animation/
+```
