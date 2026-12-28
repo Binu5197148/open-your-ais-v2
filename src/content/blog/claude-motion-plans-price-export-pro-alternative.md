@@ -1,5 +1,5 @@
 ---
-id: "art-219"
+id: "art-220"
 title: "Claude Motion: Why Pro Users Can't Use It"
 description: "Claude Motion left beta on December 17 for Team and Enterprise only. What it makes, what it exports, the cheapest way in, and what to use on a Pro plan."
 pubDate: "2026-12-28"
