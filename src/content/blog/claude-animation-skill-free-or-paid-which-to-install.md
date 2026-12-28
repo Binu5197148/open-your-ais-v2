@@ -3,7 +3,7 @@ id: "art-196"
 title: "Claude Animation Skill Breakdown: Don't Pay Until You Watch"
 description: "Four tools answer to the name Claude animation skill. Which to install for 3D, 2D or maps, what each licence costs, and a SKILL.md to make your own."
 pubDate: "2026-11-11"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-28"
 toolVersion: "2026-12"
 category: "Workflow"
 tags:
@@ -17,6 +17,8 @@ heroImage: "https://images.unsplash.com/photo-1595292340185-f8a3c5e8b593?ixid=M3
 author: "Ulisses Balbino"
 readTime: "9 min read"
 ---
+
+<p><em>Updated December 28, 2026. One fact changed: Claude Motion left beta on December 17. The access rule did not move, it is still Team and Enterprise only, and on Enterprise it turns on by default from January 6, 2027. Plans, prices and export formats are in <a href="/blog/claude-motion-plans-price-export-pro-alternative/">Claude Motion: why Pro users cannot use it</a>.</em></p>
 
 <p><em>Updated December 9, 2026. Still the same four tools, and the access rule did not move: Anthropic's <a href="https://claude.com/pricing" target="_blank" rel="noopener">pricing page</a> marks Claude Motion (beta) as No on Free, Pro and both Max plans and Yes on Team and Enterprise today. The claude-animation-skill repository is at 212 stars, still with four commits, all from September 23. What changed is the question. The most typed search on this subject is now how to make a Claude animation skill of your own, so there is a new section for that near the end, with a file to copy.</em></p>
 
