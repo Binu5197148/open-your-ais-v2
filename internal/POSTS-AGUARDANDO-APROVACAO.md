@@ -3000,3 +3000,57 @@ The part you can use tonight: on Higgsfield's blind vote for rebuilding scenes i
 How the access form works, what to open instead, and a change note to copy for any scene you can edit:
 https://openyourais.com/blog/gpt-ada-openai-voyager-access-editable-3d-animation/
 ```
+
+## 28/12/2026, aguardando aprovação
+
+Leitura do feed feita hoje no Chrome: touro 8.583, Adobe MAX 6.715, IA degenerativa 1.935; os últimos dois posts ficaram em 161 e 104.
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: a capa do artigo do Lucas ou um still dele no set.
+
+```
+George Lucas disse que a IA é o futuro do cinema e que não tem nada que você possa fazer.
+
+Logo ele.
+
+Nos anos 70 ele queria uma nave que nenhuma empresa sabia filmar.
+Também não tinha nada que ele pudesse fazer.
+Ele montou uma empresa.
+
+A ILM não nasceu porque a tecnologia avançou.
+Nasceu porque um cara tinha uma cena na cabeça e a ferramenta não existia.
+
+Não tem nada que você possa fazer.
+Quem gosta dessa frase é quem vende assinatura.
+
+Ano passado a própria ILM mostrou um curta feito com IA. Um artista, duas semanas. Apanhou na internet inteira.
+E o chefe criativo de lá falou uma coisa que quase ninguém repetiu: prompt de texto não é um bom jeito de fazer filme.
+
+Eu uso IA todo dia. Em trabalho pago.
+Nenhuma dessas vezes foi porque era inevitável.
+Foi porque eu tinha um plano que precisava existir.
+
+Se você não sabe qual é o plano, não é futuro.
+É só pressa.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+You can pay Anthropic $200 a month and still not have Claude Motion.
+
+It left beta on December 17. The pricing page says No for Free, Pro, Max and Ultra. It says Yes for a Team plan with two people.
+
+So the cheapest way in is two seats: $50 a month, or $40 if you pay the year. If you work alone, you are paying for an empty chair.
+
+What the guide says once you are in:
+
+It writes code. There is no video model in it, so no faces and no real places. That is also why you can change one number and nothing else moves.
+It exports MP4 and GIF, plus MOV when the background is clear. Resolution and frame rate: the guide does not say.
+Claude can narrate it. Export in the EU and the voice is gone from the file.
+You cannot upload a music track.
+
+On Pro you can get to the same place another way. Claude Code writes the animation with HyperFrames or Remotion, and the project stays yours.
+
+I read the documents, I did not run it. Plans, limits, what to use on Pro, and a motion brief to copy:
+https://openyourais.com/blog/claude-motion-plans-price-export-pro-alternative/
+```

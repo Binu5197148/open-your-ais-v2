@@ -1005,3 +1005,25 @@ AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem m
 Duplicata antiga ainda no repo: art-177 em 5-week-skills-02 e gemini-omni-flash-4k-upscale-price-math; e três artigos do Toninho sem campo id (não mexi).
 Nunca tratados: 9 dos 154 (o novo de hoje não conta). Lista: ai-video-editing-where-the-argument, claude-code-agents-gauntlet-loop, del-toro-thousand-artists, filmmaker-to-ai-builder, gauntlet-loop-toninho, george-lucas-ai-inevitable, locarno-2026-edgar-pera, static-content-ai-eats, toninho-sagatiba-whatsapp-voices.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+
+## Guardião 28/12/2026 (direto na main)
+
+Rodou às 7h08. Search Console até 27/12 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 5.792 créditos no começo; 1 pesquisa de alta, 1 de vídeos, 6 de termo, 4 de perguntas e 5 levas de título, 85 créditos. Assunto que o site não tinha: Claude Motion, que saiu do beta em 17/12.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 28/12 | claude-motion-plans-price-export-pro-alternative | NOVO (art-219): Claude Motion: Why Pro Users Can't Use It (vidIQ 95, o de maior nota) | claude motion | 6.032.240/mês, competição 62; "claude motion graphics" 3.697.610; perguntas "how to claude motion" 817.682, "how to use claude motion" 101.953 | Leitura documental da nota de lançamento, do guia oficial e da página de preços, lidos hoje; nada rodado. Tabela de planos, conta de dois assentos (50 dólares por mês, 40 no anual), limites de exportação (voz some na UE), alternativa no Pro e briefing colável |
+| 28/12 | claude-code-agents-gauntlet-loop-verification | Claude Code Agents: The Gauntlet Loop I Run on Real Work virou I Made Claude Code Agents Check Each Other (vidIQ 95, empatado com "Can a subagent fix your Claude code errors?"; fiquei com o que tem o termo) | claude code agents | 389.993/mês, +66,9%, competição 29; perguntas "how to use claude code agents" 54.102, "how to create claude code agents" 33.713 | Nunca tratado, sem link externo e SEM ligar para a skill grátis que está no site. Seção nova em pergunta, tabela subagentes / goal / workflows pela documentação de hoje, arquivo de verificador e comando coláveis, download. Saiu "fourteen years of directing" |
+| 28/12 | static-content-ai-eats-interactive-tools-it-recommends | AI Search: Why I Stopped Writing Pages That Answer virou How to Survive the AI Search Apocalypse (vidIQ 90; o de 93, "I Stopped Writing Answer Pages: Here is Why", caiu porque o site continua publicando artigo) | ai search | 1.438.309/mês; "ai seo" 994.773; "ai search optimization" 43.744; pergunta "is seo dead ai search" 20.550, competição 12 | Nunca tratado; dizia não citar estudo. Agora tem Pew, Ahrefs e SparkToro com a ressalva de cada um, o guia do Google e ficha de triagem colável. Saiu "fourteen years directing"; "the site is days old" atualizado |
+| 28/12 | george-lucas-ai-inevitable-what-the-director-decides | George Lucas on AI: Why 'Inevitable' Is the Wrong Word virou Don't Just Accept AI: Lessons From George Lucas (vidIQ 94, segunda leva; da primeira caíram três que punham frase na boca do Lucas) | ai filmmaking | 1.067.615/mês, +33,5%; "george lucas" 227.855; "george lucas ai" abaixo de 750; pergunta "is ai filmmaking the future" 6.547 | Nunca tratado, sem nenhum link. RUNWAY aparecia como ferramenta atual, corrigido. Frase sobre negativos de Star Wars sem fonte trocada pelo acordo dos direitos de sequência. Ganhou a segunda metade da fala do Lucas, o teste da ILM no TED e ficha de decisão por plano |
+
+Também: claude-animation-skill-free-or-paid ganhou nota de hoje (Motion fora do beta) e link para o artigo novo.
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800 (entre 800 e 830: why-open-your-ais-exists 819, sundance-2026-solo-ai-filmmaker 822).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (166 URLs, 155 artigos).
+Etapa 3: 132 links externos dos artigos mexidos desde 21/12 testados; nenhum 404. Quinze responderam 202, 403, 406, 429 ou 503 a robô.
+AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10); coluna ads.txt "Não encontrado" nos dois.
+Pendência de biografia: "fourteen years" segue na home, na página About, na assinatura dos artigos e em alguns textos antigos. Não mexi, espera decisão do Ulisses.
+Nunca tratados: 6 dos 155 (o novo de hoje não conta). Lista: ai-video-editing-where-the-argument, del-toro-thousand-artists, filmmaker-to-ai-builder, gauntlet-loop-toninho, locarno-2026-edgar-pera, toninho-sagatiba-whatsapp-voices.
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
