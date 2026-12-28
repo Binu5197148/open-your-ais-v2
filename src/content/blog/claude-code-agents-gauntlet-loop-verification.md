@@ -1,9 +1,10 @@
 ---
 id: "art-165"
-title: "Claude Code Agents: The Gauntlet Loop I Run on Real Work"
-description: "Every executor gets a harsh verifier, and the loop only stops when all of them are wowed. I show the prompt structure, the four fixes and where to cap it."
+title: "I Made Claude Code Agents Check Each Other"
+description: "Every agent that makes something gets another one that tries to reject it. The prompt structure, a verifier file to copy, what /goal checks, and a free skill."
 pubDate: "2026-08-12"
-updatedDate: "2026-08-13"
+updatedDate: "2026-12-28"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "Workflow"
@@ -15,6 +16,8 @@ heroImage: "https://images.unsplash.com/photo-1496559249665-c7e2874707ea?ixid=M3
 author: "Ulisses Balbino"
 readTime: "8 min read"
 ---
+
+<p><em>Updated December 28, 2026. The method did not change. Claude Code did: it now has commands that cover part of this loop, so there is a new section on how to set it up today, with a verifier file to copy and the free skill to download.</em></p>
 
 <p>Andrej Karpathy fed the first paragraph of The Lord of the Rings to a coding agent, set a budget of one million tokens, roughly ten dollars, and walked away for two hours. What came back was a three dimensional scene running in a browser, about 5,500 lines of code written without him touching the keyboard again. Days earlier, Matt Shumer had posted a first person shooter with physics and lighting that people refused to believe came from a single prompt.</p>
 
@@ -42,7 +45,7 @@ readTime: "8 min read"
 
 <h2>Why a film director recognizes this immediately</h2>
 
-<p>Fourteen years of directing and this is just a crew.</p>
+<p>Anyone who has directed will recognize it. This is a crew.</p>
 
 <p>On a set, the director does not light the scene, record the sound, or build the props. Department heads do. Each department has its own quality control, and the director's actual job is a single repeated decision: is this good enough to keep, or do we go again. The whole apparatus exists so that nothing reaches the edit that has not already survived somebody whose entire job was to be unimpressed by it.</p>
 
@@ -62,6 +65,56 @@ readTime: "8 min read"
 
 <p><strong>Parallel, not sequential.</strong> Ten deliverables in a queue cost ten times the wall clock of ten deliverables side by side. When the parts are independent, say so explicitly, and consolidate at the end.</p>
 
+<h2>How do you set up agents in Claude Code that check each other?</h2>
+
+<p>When I first wrote this, the whole loop had to live inside the prompt. In December 2026, Claude Code ships three pieces that do part of the work. They are not the same thing, and the difference matters.</p>
+
+<table>
+<thead>
+<tr><th>Piece</th><th>What it does</th><th>What it does not do</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">Subagents</a></td><td>Separate workers with their own context, defined in a file you keep. One of them can be the critic</td><td>They do not loop on their own. Somebody has to send the work back</td></tr>
+<tr><td><a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener">/goal</a></td><td>You write a finish condition, and a second model checks it after every turn. Not met, Claude continues</td><td>The checker reads the conversation only. The documentation says it does not run commands or open files</td></tr>
+<tr><td><a href="https://code.claude.com/docs/en/workflows" target="_blank" rel="noopener">Dynamic workflows</a></td><td>Claude writes a script that runs dozens of agents, including agents that review each other</td><td>More agents, more tokens. On Pro you have to turn it on in <code>/config</code></td></tr>
+</tbody>
+</table>
+
+<p>Look at the second row again. The <code>/goal</code> checker is a person in the production office reading the report from set. The report says the take was good. He never saw the take. If your agent writes "the button works" and nobody clicked the button, the goal can close on a sentence.</p>
+
+<p>That is why the verifier still has to be its own agent, with hands. Save this as <code>.claude/agents/harsh-verifier.md</code> in your project:</p>
+
+<pre><code>---
+name: harsh-verifier
+description: Judges finished work against the brief. Use after any
+  executor says it is done, and before anything reaches me.
+disallowedTools: Write, Edit
+maxTurns: 40
+---
+
+You did not make this work and you do not fix it. You judge it.
+
+1. Read BRIEF.md. The reference named there is your ruler.
+2. Use the result the way the audience will. Open the page, click,
+   play the video, read the document to the end. Reading the source
+   code is not verification.
+3. For each item in the brief, answer PASS or REJECT.
+   - PASS needs evidence: what you did and what you saw.
+   - REJECT needs one instruction the executor can act on.
+4. If you could not test an item, write NOT TESTED. Never PASS.
+5. Put the result beside the reference and say which is better.
+
+Do not ask how it was made or how many attempts it took.</code></pre>
+
+<p>Then write the brief, and close the loop with a goal that depends on the critic and has a ceiling:</p>
+
+<pre><code>/goal harsh-verifier has returned PASS for every item in BRIEF.md,
+with its evidence quoted in this conversation, or stop after 6 rounds</code></pre>
+
+<p>The two pieces do different jobs. The critic touches the work. The goal refuses to let the session end until the critic has spoken. The "or stop after" part is a form the documentation itself uses, and it is the cheapest insurance on this page. I wrote both from the documented fields. Run them on something small before you give them a night.</p>
+
+<p>If you prefer the whole method packed into one request, the <a href="/skills/gauntlet-loop.zip" download>gauntlet-loop skill is a free download</a>. It takes what you want to build and writes the full prompt: crew, critics, caps. The instructions inside are in Portuguese and Claude follows them in any language. It is Matt Shumer's technique, credited in the file, with the four upgrades above added.</p>
+
 <h2>This is not only for code</h2>
 
 <p>The technique moved into my film work immediately, because the shape fits anything with a quality bar.</p>
@@ -76,7 +129,7 @@ readTime: "8 min read"
 
 <h2>The part that is still yours</h2>
 
-<p>Here is what nobody says out loud about this technique. It does not decide what good means. You do.</p>
+<p>This technique does not decide what good means. You do.</p>
 
 <p>The reference is your choice. The quality bar is your standard. When fifty verifiers argue about whether something is impressive, they are arguing inside a definition you wrote in the first paragraph. Give the loop a weak reference and it will converge, efficiently and expensively, on mediocrity.</p>
 
@@ -89,4 +142,17 @@ readTime: "8 min read"
 <section class="article-note note-correction">
 <h2>Correction</h2>
 <p>Correction 2026-08-13: line count corrected from "about 5,400 lines" to "about 5,500 lines". Karpathy's own post (x.com/karpathy, status 2083749667410727319) states 5500 lines; corroborated by BigGo Finance and the-decoder.</p>
+<p>Updated December 28, 2026: title, setup section, verifier file and download link added. A career length that is not on the verified biography was removed.</p>
+</section>
+
+<section class="article-note note-sources">
+<h2>Sources</h2>
+<p>Claude Code documentation read on December 28, 2026.</p>
+<ul>
+<li><a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener">Claude Code docs: Keep Claude working toward a goal</a> (what the evaluator can and cannot see, turn limits)</li>
+<li><a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">Claude Code docs: subagents</a> (file location, disallowedTools, maxTurns)</li>
+<li><a href="https://code.claude.com/docs/en/workflows" target="_blank" rel="noopener">Claude Code docs: dynamic workflows</a> (plans, scale, agents reviewing each other)</li>
+<li><a href="https://claude.com/blog/building-verification-loops-in-claude-code-with-skills" target="_blank" rel="noopener">Anthropic: Building verification loops in Claude Code with skills</a></li>
+<li><a href="https://x.com/karpathy/status/2083749667410727319" target="_blank" rel="noopener">Andrej Karpathy: the post on the Lord of the Rings scene</a></li>
+</ul>
 </section>
