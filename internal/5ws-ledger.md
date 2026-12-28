@@ -1435,3 +1435,57 @@ acervo" da tarefa agendada nao se cumpre mais sem decisao dele. Pergunta levada 
   na 16, "Before you install" na 17): duas seguidas; na 18, fecho sem secao ou F3. (3) Licenca de
   peso de modelo ou de fonte como pegadinha: apareceu duas vezes nesta edicao; variar na 18.
 - **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 512gb e 1tb.
+
+---
+
+## Notas da edicao 18, escritas em 2026-12-28
+
+```
+| 18 | artigo   | 2026-12-28 | A5 | F3 | -   | -     | 0 axenworks | nenhum |
+| 18 | linkedin | AAAA-MM-DD | -  | -  | P9  | 1324  | NAO (link no 1o comentario) | nenhum |
+| 18 | x        | AAAA-MM-DD | -  | -  | P1  | 449 (404 na contagem do X) | sim | nenhum |
+```
+
+- **Direto na main**, pela regra de 10/11: `npm run build` com verify-indexability passando (166 URLs
+  no sitemap, 155 artigos), `site-health` sem bloqueio, push `a881ff9`. URL 200 em producao as
+  10h13m27s UTC: https://openyourais.com/blog/5-week-skills-18-when-it-does-not-know/
+  `id` art-219 (maior na main antes: art-218). O unico id repetido e o art-177, antigo.
+- **Indexacao**: solicitada no Search Console pelo Chrome logado, ~10h15 UTC; o painel confirmou "Indexacao solicitada".
+- **Abertura A5** (o objeto: a pagina do diario do Mark II com a mariposa colada, datada errada em
+  1945 pelo museu da Marinha, segundo a legenda do Wikimedia Commons). **Fecho F3** (sem fecho).
+- **Eixo da semana: o que cada skill faz quando nao sabe a resposta.** Eixo novo.
+- **As cinco skills**: true-story-video (video documental), LiDAR to CAD (locacao e 3D), Resolui (som),
+  collage-cover-design (design e web), last-1-year (organizacao, revisao do ano). **Nenhuma do
+  acervo**, decima quarta edicao seguida, mesmo motivo (direitos ou autoria).
+- **Fora desta vez, vistas so na lista de busca e nao lidas**: doorlessai/explainer-video,
+  Romeoonchain/recut, vedantdhande04/matchcut-studio, fournarin/claymation, boraiks/illustrate,
+  JLSteenwyk/iris, chen9965/skillblock. Candidatas para a 19.
+- **Zero link para axenworks**, segunda edicao seguida.
+- **Vicios**: nenhum. Uma frase corrigida antes do push (last-1-year pede amostra, nao "avisa").
+- Snapshot unico: 2026-12-28, 10h09m54s UTC, `gh` autenticado. 24 URLs externas do artigo e da capa
+  testadas ate 10h12m35s UTC, todas 200. As citacoes foram conferidas por script na linha do commit.
+- Tom das cinco pegadinhas (trava 8): o filme pode sair menor que o pedido (true-story); cobertura de
+  100% com metade dos trechos fora do limite (LiDAR); o agente nao ouve (Resolui); licenca
+  desconhecida e descartada e gosto fica sem medir (collage); agenda e plano, e privacidade
+  (last-1-year). Cinco tons.
+- **Regra do contador**: tudo bateu. 288 quadros e 12 s no logbook; 77 de 154 trechos e 19,8 mm na
+  parede leste do review.html; 110 eventos na Resolui; 13 layouts na collage; 17 pastas na
+  last-1-year. Loudness da Resolui: README -16,5 LUFS, ffmpeg -16,4 no MP4 publicado.
+- **Comunidade**: Hacker News sem nenhuma historia das cinco; Reddit respondeu 403. O site do
+  Smithsonian tambem recusou (403). Dito no bloco 5.
+- **Capa**: mariposa em macro, fundo preto (photo-1737682170996), via `--pick "moth"`. O `.env` so
+  existe na pasta principal: rodar de la com `HERO_BLOG_DIR` apontando para a worktree.
+- **Titulo**: "What a Claude Skill Should Say When It Doesn't Know", 51 caracteres. Descricao 146.
+- **Posts**: em `internal/posts-edicao-18.md`, aguardando aprovacao. Os da 15, 16 e 17 constam aqui
+  como pendentes; nao conferi no Postiz.
+
+## Leitura das travas para a edicao 19
+
+- **Aberturas.** A5 fora ate a 22, A9 ate a 21, A6 ate a 20. A4 volta na 19. A 19 sai de A1, A2, A3,
+  A4, A7, A8 ou A10.
+- **Fechos.** F3 fora ate a 21, F4 ate a 20. F5 volta na 19. A 19 sai de F1, F2, F5 ou F6.
+- **Formatos de post**: rascunhos em P11/P5 (17) e P9/P1 (18). Para a 19, preferir P4, P8, P10 ou P12.
+- **Trava 7.** LinkedIn da 18 abre com "Final de dezembro", X com nome proprio.
+- **Candidatos a vigiar.** (1) O bloco "How I checked" comeca igual ha varias edicoes. (2) O campo
+  "What it saves" repete "It replaces" nas cinco fichas; variar. (3) Titulo da 18 abre com "What".
+- **Axenworks.** Paginas ainda nao usadas: braw, gopro, e as de 32gb a 2tb exceto 512gb e 1tb.
