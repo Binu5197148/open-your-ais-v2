@@ -3054,3 +3054,56 @@ On Pro you can get to the same place another way. Claude Code writes the animati
 I read the documents, I did not run it. Plans, limits, what to use on Pro, and a motion brief to copy:
 https://openyourais.com/blog/claude-motion-plans-price-export-pro-alternative/
 ```
+
+
+## 29/12/2026, aguardando aprovação
+
+LinkedIn, modo 1 (opinião pura, sem link):
+
+```
+O Claude não assiste ao seu vídeo.
+Ele lê.
+
+Quase 10 milhões de buscas por mês no YouTube por "claude video editing". É a promessa do momento: solta o bruto lá dentro e sai editado.
+
+A página de ajuda da Anthropic lista o que entra no chat. Documento e imagem.
+Vídeo não está na lista.
+
+O que funciona é outra coisa. O áudio vira texto, o Claude lê o texto e manda um programa cortar.
+
+E corta bem. Pausa, frase que a pessoa largou no meio, repetição. Serviço de assistente, e eu fico feliz de entregar.
+
+Só que ele não viu o ator desviar o olho.
+Não viu que a segunda tomada saiu mais fria.
+Não sabe que o silêncio antes da resposta era a melhor parte da entrevista.
+
+Para ele, aquilo é uma pausa de dois segundos.
+Pausa se corta.
+
+Eu uso Claude todo dia. E nunca vou pedir para ele escolher o take.
+
+Quem escolhe é quem assistiu.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Stop trying to upload your MP4 to Claude.
+
+Anthropic's own guide lists what a chat accepts: documents and images. No video format is on it.
+
+Claude can still cut your video. It reads the transcript and gives orders to a program that does the cutting. Five ways to do that today:
+
+DaVinci Resolve Studio. Claude works inside the project. $295 once. The free Resolve does not have it.
+Descript. Cuts by transcript, and you finish by hand.
+Adobe connector. Quick cuts and resizing from the chat. It does not open your Premiere timeline.
+Claude Motion. Trims short clips. Team and Enterprise plans only.
+A transcript plus FFmpeg. Free, on your own computer, with any Claude plan.
+
+I put the script for the last one on the page. In a test on a synthetic clip, 24.9 seconds became 12.2 and every good sentence survived.
+
+The transcript also lost a word on the way. So listen before you send it to anyone.
+
+Script, commands and the exact request to paste into Claude:
+https://openyourais.com/blog/claude-video-editing-routes-free-cut-script/
+```

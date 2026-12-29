@@ -1027,3 +1027,24 @@ AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem m
 Pendência de biografia: "fourteen years" segue na home, na página About, na assinatura dos artigos e em alguns textos antigos. Não mexi, espera decisão do Ulisses.
 Nunca tratados: 6 dos 155 (o novo de hoje não conta). Lista: ai-video-editing-where-the-argument, del-toro-thousand-artists, filmmaker-to-ai-builder, gauntlet-loop-toninho, locarno-2026-edgar-pera, toninho-sagatiba-whatsapp-voices.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+
+## Guardião 29/12/2026 (direto na main)
+
+Rodou às 8h54 (agendado para 7h). Search Console até 28/12 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 5.277 créditos no começo; 1 pesquisa de alta, 1 de vídeos, 4 de termo, 4 de perguntas e 4 levas de título, 70 créditos. Nenhum lançamento de 28 ou 29/12 confirmado; o artigo novo saiu do buraco de demanda: "claude video editing" sem página no site.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 29/12 | claude-video-editing-routes-free-cut-script | NOVO (art-221): Claude Video Editing: Don't Waste Your Time (vidIQ 85; o de 90 caiu por "actually"; "My Tested Results" 87 caiu por prometer teste do Ulisses; "Stop Trying to Upload Video to Claude Chat" 87 passava nos filtros e perdeu porque não traz o termo no começo) | claude video editing | 9.721.142/mês, competição 48; "claude edit video" 4.818.461; perguntas "how to edit videos with claude" 1.135.681, "can claude edit videos" 180.104 | Cinco caminhos com preço, por página oficial e CineD, lidos hoje. Script cut.py TESTADO hoje pela rotina em clipe sintético (voz de computador, barras): 24,9 s viraram 12,2 s, as quatro frases boas conferidas por nova transcrição. O texto conta as duas falhas do teste. Conectores e Resolve não testados, e o texto diz. Capa: tira de filme contra um facho de luz; recusadas claquetes, rolos em fundo branco e telas de edição |
+| 29/12 | ai-video-editing-where-the-argument-gets-made | AI Video Editing: The Model Cannot Pick the Take virou Why AI Can't Pick Your Best Takes (vidIQ 91; "AI Won't Cut Your Video (And That's Good)" 95 caiu porque é falso, a IA corta) | ai video editing | 6.191.695/mês; pergunta "how to use ai for video editing" 144.564 | Nunca tratado, sem link externo. H2 novo em pergunta com tabela de quem faz o quê e ficha colável. Ferramentas trazidas para dezembro (Premiere 27, Resolve 21.2.1, Kling 4.5). Magnific estava descrito só como melhoria de imagem, corrigido para hub |
+| 29/12 | locarno-2026-edgar-pera-ai-clues-authorship | AI Film at Locarno: A Director Marks His AI Shots virou Should You Disclose AI in Your Film? (vidIQ 87, o de maior nota) | ai film | 5.214.612/mês, competição 34 | Nunca tratado, sem link externo. ERRO DE LEITURA corrigido: dizia que deixar pistas não era posição ética; na Desistfilm o Pêra diz "the non-obvious AI is the lie". Saiu descrição de como os planos gerados se parecem, sem fonte. Tabela lei, festival e público, ficha de divulgação colável, prazo do Artigo 50 atualizado |
+| 29/12 | del-toro-thousand-artists-scorsese-ai-craft | Del Toro and Scorsese on AI: Why They Agree virou Del Toro vs. Scorsese: The AI War (vidIQ 93, o de maior nota) | guillermo del toro | 122.185/mês; "ai filmmaking" 1.080.681; "guillermo del toro ai" abaixo de 750 | Nunca tratado, sem link externo. ERRO DE TESE corrigido: dizia que os dois têm a mesma posição e que nenhuma conflita com IA; del Toro é contra IA generativa. Faltava a resposta do Art Directors Guild, entrou com fonte. Registrada a divergência entre 1.000 e 1.300 artistas. Saiu "I spent years in the editing room before I directed anything". Teste de storyboard colável |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800 (entre 800 e 830: why-open-your-ais-exists 821, sundance-2026-solo-ai-filmmaker 822).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (168 URLs, 157 artigos).
+Etapa 3: 112 links externos dos artigos mexidos desde 22/12 mais os 19 de hoje; nenhum 404. Oito responderam 202, 403 ou 406 a robô.
+AdSense lido no painel (u/1): os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10); coluna ads.txt "Não encontrado" nos dois.
+LinkedIn: no Chrome estava deslogado; o feed abriu logado no navegador embutido. Leitura parcial, cortada em 12 mil caracteres. MAX (opinião, sem link) 6.717 impressões; Firefly 164; edição 14 com link 106.
+Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
+Nunca tratados: 3 dos 157. Lista: filmmaker-to-ai-builder, gauntlet-loop-toninho, toninho-sagatiba-whatsapp-voices.
+Ainda pulado: when-ai-short-becomes-a-pitch-deck.
