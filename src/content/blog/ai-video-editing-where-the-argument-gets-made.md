@@ -1,10 +1,10 @@
 ---
 id: "art-163"
-title: "AI Video Editing: The Model Cannot Pick the Take"
-description: "Premiere's AI Assistant, Object Mask and silence removal already work. Choosing which take carries the scene is still the call no model makes for you."
+title: "Why AI Can't Pick Your Best Takes"
+description: "How to use AI for video editing in December 2026: which jobs to hand over in Premiere and Resolve, which to keep, and a sheet to copy before the first cut."
 pubDate: "2026-08-12"
-updatedDate: "2026-08-16"
-toolVersion: "2026-08"
+updatedDate: "2026-12-29"
+toolVersion: "2026-12"
 category: "AI"
 tags:
   - "AI Video Editing"
@@ -17,13 +17,62 @@ author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
 
-<p>Locarno Pro, the industry arm of the 79th Locarno Film Festival, closed on August 11 after six days built around a single theme: films versus formula, algorithms, consolidation and creative freedom. More than a thousand industry professionals were there. The 15th edition of its StepIn think tank spent a full day on how power, data and AI are reshaping independent cinema. Down the road, on August 10, a film assembled partly from AI-generated imagery premiered Out of Competition at the same festival. If you want to understand AI video editing in 2026, that week is the whole picture in miniature.</p>
+<section class="article-note note-update">
+<h2>Update</h2>
+<p>Updated December 29, 2026. AI video editing moved since August: Premiere 27.0 shipped in November, and DaVinci Resolve Studio now lets Claude work inside a project. The tool list is current as of today, and there is a new section on how to split the edit, with a sheet to copy. The Locarno part is from August and stays as it was reported.</p>
+</section>
 
-<p>Here is what struck me, watching the coverage from São Paulo while cutting a job of my own.</p>
+<p>Locarno Pro, the industry arm of the 79th Locarno Film Festival, closed on August 11 after six days built around a single theme: films versus formula, algorithms, consolidation and creative freedom. More than a thousand industry professionals were there. The 15th edition of its StepIn think tank spent a full day on how power, data and AI are reshaping independent cinema. Down the road, on August 10, a film assembled partly from AI-generated imagery premiered Out of Competition at the same festival. For AI video editing in 2026, that week was the whole picture in miniature.</p>
 
-<p>The panels were about the algorithm deciding what gets seen. The film was about a director deciding what gets shown. Those are not the same fight, and the second one is the one you can actually win this week.</p>
+<p>The panels were about the algorithm deciding what gets seen. The film was about a director deciding what gets shown. Those are not the same fight, and the second one is the one you can win this week.</p>
 
-<h2>What Locarno Pro actually argued about</h2>
+<h2>How do you use AI for video editing?</h2>
+
+<p>Give it the jobs that have a right answer. Keep the ones that depend on what the film is trying to say. In December 2026 the line falls about here:</p>
+
+<table>
+<thead>
+<tr><th>Job</th><th>Who does it</th><th>Where, today</th></tr>
+</thead>
+<tbody>
+<tr><td>Removing silence, filler words, false starts</td><td>AI, then you listen</td><td>Resolve Studio with an assistant, Descript, or <a href="/blog/claude-video-editing-routes-free-cut-script/">a free script with Claude</a></td></tr>
+<tr><td>Masks and tracking</td><td>AI, then you check the edges</td><td><a href="/blog/adobe-premiere-26-ai-object-mask-what-editors-actually-get/">Object Mask in Premiere</a></td></tr>
+<tr><td>Syncing cameras, sorting bins, stringing clips in script order</td><td>AI, in beta</td><td><a href="/blog/adobe-max-2026-premiere-agents-what-you-can-use-today/">Premiere's assistant</a></td></tr>
+<tr><td>A first draft from loose clips</td><td>AI, to argue with</td><td><a href="/blog/adobe-quick-cut-ai-editor-honest-director-review/">Adobe Quick Cut</a></td></tr>
+<tr><td>Choosing the take</td><td>You</td><td>The chair</td></tr>
+<tr><td>What to leave out</td><td>You</td><td>The chair</td></tr>
+</tbody>
+</table>
+
+<p>Before the first cut, fill this in. It takes five minutes and it can be pasted into any assistant.</p>
+
+<pre><code>EDIT SPLIT
+
+What the viewer must feel or know at the end:
+Length and format:
+
+AI MAY DO THIS WITHOUT ASKING
+- Sync cameras and sound
+- Label clips by scene and take
+- Transcribe
+
+AI MAY PROPOSE, I APPROVE
+- Pauses to shorten (list the times)
+- False starts to remove (quote the words)
+- Captions (I read every name)
+
+AI DOES NOT TOUCH
+- Which take is used
+- Pauses inside a performance:
+- The order of the scenes
+- The last shot
+
+TAKES I ALREADY CHOSE, AND WHY
+- Scene:        Take:        Reason:</code></pre>
+
+<p>The last block is the one that matters. If you cannot write the reason, you have not chosen the take yet.</p>
+
+<h2>What Locarno Pro argued about</h2>
 
 <p>The framing at Locarno was distribution and power. Streaming platforms shaping creative choices upstream. Data and algorithms sitting in greenlight decisions. Mergers concentrating who gets to say yes. Giona A. Nazzaro, who runs the festival, has been making the case that the job now is to liberate spectators in the age of the algorithm.</p>
 
@@ -37,17 +86,17 @@ readTime: "7 min read"
 
 <p>No, and the reason is more specific than the usual reassurance.</p>
 
-<p>Look at what the tools actually shipped. Adobe put an AI Assistant into Premiere in public beta in June, a chat panel that executes tasks inside an open project. Premiere 26.0 earlier this year brought AI Object Mask, which tracks a complex moving subject from a hover and a click. Plugins have been automating silence removal, repeated takes, captions and multicam podcast switching for a while now. On the generation side, Kling 3.0 arrived in February with native 4K and 15 second clips.</p>
+<p>Look at what the tools do today. Premiere has an AI Assistant, still in beta, that syncs, sorts and strings clips together inside an open project. Object Mask, from Premiere 26.0, tracks a moving subject from a hover and a click. DaVinci Resolve Studio connects to Claude, and since the December update that covers <a href="https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/" target="_blank" rel="noopener">transcription, silence removal, clip organization and timeline rendering</a>. On the generation side, <a href="/blog/kling-4-5-preview-draft-mode-cost/">Kling 4.5 Preview</a> goes up to 45 seconds in one generation.</p>
 
 <p>Read that list again and notice what every single item has in common. They all execute a decision. Not one of them makes one.</p>
 
-<p>Object Mask does not know whether the subject should be isolated. Silence removal does not know that the pause was the performance. The assistant does not know why you are on this shot and not the other one. These tools compress the distance between deciding and seeing the result, which is genuinely enormous, and they are the reason a small team can now finish work that used to need a floor of people. That is real leverage and I use it daily.</p>
+<p>Object Mask does not know whether the subject should be isolated. Silence removal does not know that the pause was the performance. The assistant does not know why you are on this shot and not the other one. These tools compress the distance between deciding and seeing the result, which is enormous, and they are the reason a small team can now finish work that used to need a floor of people. That is real leverage and I use it daily.</p>
 
 <p>But leverage on execution is not authorship. The edit is a sequence of judgments about meaning, rhythm and withholding. Nothing in the current stack has an opinion about any of those. Ask it to cut a scene and it will cut a scene. It will not tell you the scene should not exist.</p>
 
-<h2>Where AI actually enters my edit</h2>
+<h2>Where AI enters my edit</h2>
 
-<p>My working stack runs Higgsfield as the hub, with Kling, Seedance, Nano Banana Pro and Gemini Omni reached through it, Magnific for enhancement, and Premiere Pro as the room where it all gets decided, with After Effects and Resolve alongside. Here is roughly how the labor divides on a real job:</p>
+<p>My working stack runs through one hub at a time, Higgsfield or Magnific, with Kling, Seedance, Nano Banana Pro and Gemini Omni reached from there, and Premiere Pro as the room where it all gets decided, with After Effects and Resolve alongside. Here is roughly how the labor divides on a real job:</p>
 
 <ul>
 <li><strong>Generation is a sketch stage, not a delivery stage.</strong> I use it the way I once used storyboards and animatics. Fast, disposable, meant to be argued with. The mistake I see constantly is treating the first good-looking output as the answer instead of as a proposal.</li>
@@ -80,13 +129,13 @@ readTime: "7 min read"
 
 <h2>What I would tell someone starting today</h2>
 
-<p>Learn to edit. Genuinely, seriously, as a craft, before you learn any of the generation tools well.</p>
+<p>Learn to edit. Seriously, as a craft, before you learn any of the generation tools well.</p>
 
 <p>This is the opposite of the common advice and I will defend it. The generation tools change every quarter and each new one is easier than the last. Prompting skill has a short half-life; I have watched techniques from a year ago become unnecessary. Editing does not decay like that. The judgment behind a cut is the same judgment it was fifty years ago, and it is the part that is still scarce.</p>
 
 <p>The people I see doing the best work with AI right now are not the ones with the best prompts. They are the ones who already knew what they were trying to say and picked up a faster way to say it. The tool found them mid-sentence.</p>
 
-<p>Everything upstream of the timeline is getting cheaper and will keep getting cheaper. The timeline is where it becomes a film. That has not moved, and this week in Locarno, a thousand people argued about the algorithm while somebody quietly proved it in a theater down the road.</p>
+<p>Everything upstream of the timeline is getting cheaper and will keep getting cheaper. The timeline is where it becomes a film. That has not moved, and in one week in Locarno a thousand people argued about the algorithm while somebody proved it in a theater down the road.</p>
 
 <section class="article-note note-correction">
 <h2>Correction</h2>
@@ -95,5 +144,6 @@ readTime: "7 min read"
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
+<p>Added December 29, 2026: <a href="https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/" target="_blank" rel="noopener">CineD on DaVinci Resolve 21.2.1</a>, <a href="https://www.blackmagicdesign.com/media/partial/release/20260908-03" target="_blank" rel="noopener">Blackmagic Design on Resolve 21.1</a>, <a href="https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-27-0-1655028" target="_blank" rel="noopener">Adobe on Premiere 27.0</a>, <a href="https://claude.com/connectors/descript" target="_blank" rel="noopener">the Descript connector for Claude</a>. These tools were read about, not tested, for this update.</p>
 <p>Facts verified August 12, 2026 against independent sources: 79th Locarno Film Festival dates (5-15 August 2026) per locarnofestival.ch press releases, en.wikipedia.org/wiki/79th_Locarno_Film_Festival and screendaily.com; Locarno Pro 2026 running 6-11 August with the theme "Films vs. Formula: Algorithms, Consolidation and Creative Freedom" and the 15th edition of its StepIn think tank, per hollywoodreporter.com ("Locarno Pro Takes on the Big Issues", 2026) and deadline.com ("Locarno Gets Down To Business With Talk On AI, Algorithms, Investment", August 2026); "more than 1,000 industry professionals" figure per Deadline; Giona A. Nazzaro on liberating spectators in the age of the algorithm per deadline.com ("Locarno Film Festival Head Giona A. Nazzaro Takes On The Algorithm", August 2026); Edgar Pera's "Asphalt Guerrilla" premiering Out of Competition on 10 August 2026 per hollywoodreporter.com and micropsiacine.com; Adobe Premiere AI Assistant announced in public beta on 18 June 2026 per news.adobe.com; Premiere 26.0 AI Object Mask per provideocoalition.com and postperspective.com (Sundance 2026 cycle); Kling 3.0 native 4K and 15-second clips per the Kuaishou/Kling 3.0 launch release (February 2026). No claim here about any tool's performance is reported as fact beyond these sources; everything else is first-hand opinion from my own edits.</p>
 </section>
