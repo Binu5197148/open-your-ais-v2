@@ -3107,3 +3107,52 @@ The transcript also lost a word on the way. So listen before you send it to anyo
 Script, commands and the exact request to paste into Claude:
 https://openyourais.com/blog/claude-video-editing-routes-free-cut-script/
 ```
+
+
+## 30/12/2026, aguardando aprovação
+
+LinkedIn, modo 1 (opinião pura, sem link):
+
+```
+Abriram um modelo de vídeo de 482 bilhões de parâmetros ontem. De graça, para baixar.
+
+E você não pode usar em job pago.
+
+Está na licença do MAGI-2. Qualquer uso comercial precisa de contrato assinado. Não tem piso. Um cliente, um vídeo, um real, dá na mesma.
+Empresa que baixa só para testar também conta.
+Freelancer trabalhando para empresa também conta.
+
+E a parte que me pegou: a regra vale para o clipe, não só para o modelo.
+Você gera um céu em casa, brincando. Seis meses depois precisa de um céu, lembra dele e joga embaixo do produto.
+Pela licença, o comercial inteiro virou problema.
+
+Não é crítica a quem fez. Eles escreveram o limite em português claro. Quer dizer, em inglês claro.
+O problema é quem lê "open" e já grava o vídeo dizendo que liberou geral.
+
+Aberto quer dizer que você pode olhar.
+Não quer dizer que é seu.
+
+O cliente nunca vai perguntar de onde veio o céu.
+O jurídico dele vai.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+MAGI-2 is open. You still can't bill a client for it.
+
+Sand AI released the weights on December 29. The license asks for a signed contract before any commercial use, with no minimum size. A company that downloads it just to test is already inside the definition.
+
+And it follows the clip, not only the model. Edit it, combine it, convert it: still restricted.
+
+Which one can you use on paid work?
+
+MAGI-2 weights, December 29: no, unless Sand AI signs with you.
+MAGI-2 Preview, August: yes. Apache 2.0.
+MAGI-2 and 2.5 on Higgsfield: their terms allow client work. The model provider's usage policy applies too, so get written consent for any real face.
+
+On Higgsfield today both cost the same: 25 credits for 10 seconds at 1080p, 75 for 30.
+
+I read the license, I did not run the model. The clauses, the four questions to ask about any "open" model, and an email to request the commercial license:
+https://openyourais.com/blog/magi-2-open-weights-license-paid-client-work/
+```

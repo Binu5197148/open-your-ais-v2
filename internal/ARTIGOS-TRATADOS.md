@@ -1048,3 +1048,24 @@ LinkedIn: no Chrome estava deslogado; o feed abriu logado no navegador embutido.
 Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
 Nunca tratados: 3 dos 157. Lista: filmmaker-to-ai-builder, gauntlet-loop-toninho, toninho-sagatiba-whatsapp-voices.
 Ainda pulado: when-ai-short-becomes-a-pitch-deck.
+
+
+## Guardião 30/12/2026 (direto na main)
+
+Rodou às 7h08. Search Console até 29/12 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 4.497 créditos no começo; 1 pesquisa de alta, 1 de vídeos, 5 de termo, 4 de perguntas e 4 levas de título, 75 créditos. Notícia do dia: a Sand AI abriu os pesos do MAGI-2 em 29/12 e o site não tinha página sobre MAGI.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 30/12 | magi-2-open-weights-license-paid-client-work | NOVO (art-222): MAGI-2: The 'Open' Weights You Can't Bill For (vidIQ 92, empatado com outros quatro) | magi 2 | 1.513.955/mês, -60,9%, competição 43; "magi 2.5" 286.306, +36,7%, competição 30; perguntas "how to use magi 2" 51.903, "how to use magi 2 free" 28.342 | Leitura documental da licença inteira, do card no Hugging Face e dos termos da Higgsfield de 16/12; modelo não rodado. Tabela das três versões (pesos novos não, Preview Apache 2.0 sim, Higgsfield sim com ressalva), preço cotado na calculadora da Higgsfield sem gerar nada (10 s 25 créditos, 30 s 75, igual no 2 e no 2.5), e-mail de licença colável. Capa: porta de cofre aberta; recusados cadeados, catracas e cofres frontais |
+| 30/12 | toninho-sagatiba-whatsapp-voices-ai-film | Toninho Sagatiba: From WhatsApp Voices to an AI Film virou I Made an AI Short Film (And Fixed My Mistakes) (vidIQ 93, o de maior nota) | ai short film | 2.026.059/mês, +38,8%, competição 37; pergunta "how to make ai short film" 166.262 | Nunca tratado. ESTADO SUPERADO: dizia que o filme não tinha seleção; entrou a seleção oficial no Neu Wave Films+AI (fonte: anúncio público do Ulisses no LinkedIn; lista publicada do festival não encontrada, e o texto diz). H2 em pergunta com seis passos e ficha de plano colável |
+| 30/12 | gauntlet-loop-toninho-film-pitch-review | Gauntlet Loop: Reviewing Toninho's Film Pitch with AI Agents virou Is Your Pitch Deck Ready? AI Agents Tear It Apart (vidIQ 95, empatado em primeiro) | pitch deck | 184.117/mês, competição 33; "film pitch deck" 36.082, competição 27; pergunta "how to make a pitch deck for film" 5.161 | Nunca tratado, sem link externo. H2 em pergunta com tabela página por página, links Celtx, Sundance Collab e Claude |
+| 30/12 | filmmaker-to-ai-builder-ulisses-balbino-openyourais-origin | Vibe Coding: How I Built a Platform Without Learning Code virou I Built This Entire Site Using Vibe Coding (vidIQ 95, empatado em primeiro) | vibe coding | 4.589.834/mês, competição 57; perguntas "how to vibe coding" 133.313, "how to start vibe coding" 23.136 | Nunca tratado. Relato pessoal mantido. Corrigidos dois dados: a diferença de 8,04% para 1,70% é de um placar só, e a frase da McKinsey estava esticada. Entraram as duas versões do site, seis passos e briefing colável |
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800.
+Etapa 1: as 14 URLs em 200, 168 páginas do sitemap em 200 e sem noindex, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (169 URLs, 158 artigos).
+Etapa 3: 153 links externos dos artigos mexidos desde 23/12; nenhum 404. Dez responderam 202, 403, 406 ou nada a robô; o da McKinsey foi aberto no navegador e confirma o texto.
+AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10); coluna ads.txt "Não encontrado" nos dois.
+LinkedIn lido inteiro no navegador embutido: nenhum post novo há 3 semanas.
+Pendência de biografia: "fourteen years" segue na home, na página About, na assinatura e no artigo de vibe coding. Espera decisão do Ulisses.
+Ids: art-177 está em dois artigos e três artigos do Toninho não têm id. O site não usa esse campo, nada quebra.
+Nunca tratados: 0, fora o pulado: when-ai-short-becomes-a-pitch-deck.
