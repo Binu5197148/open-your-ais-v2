@@ -1,20 +1,24 @@
 ---
-title: "Toninho Sagatiba: From WhatsApp Voices to an AI Film"
-description: "How I turned improvised WhatsApp characters into Toninho Sagatiba, with original voices, character sheets and production lessons from Higgsfield."
+title: "I Made an AI Short Film (And Fixed My Mistakes)"
+description: "My AI short film started as WhatsApp voice messages and became a festival selection. The real sheets, the mistakes, and a production sheet you can copy."
 pubDate: "2026-09-10"
-toolVersion: "2026-09"
+updatedDate: "2026-12-30"
+toolVersion: "2026-12"
 category: "Filmmaking"
 tags:
+  - "AI Short Film"
   - "Higgsfield"
   - "Seedance"
   - "Character Consistency"
   - "Creative Workflow"
 heroImage: "https://openyourais.com/images/cases/toninho/bar-reference.webp"
 author: "Ulisses Balbino"
-readTime: "7 min read"
+readTime: "9 min read"
 ---
 
-<p>By September 2026, I had used Claude with Higgsfield to give faces and scenes to characters I had been performing in WhatsApp messages. The project became <em>A Saga de Toninho Sagatiba</em>. Its starting material was my own voice, improvising stories for friends.</p>
+<p><em>Updated December 30, 2026. When I first published this, the film was being submitted to festivals. It has since been selected by the first one it entered, Neu Wave Films+AI. I also added the six steps in order and a production sheet to copy.</em></p>
+
+<p>This AI short film began in a chat window. By September 2026, I had used Claude with Higgsfield to give faces and scenes to characters I had been performing in WhatsApp messages. The project became <em>A Saga de Toninho Sagatiba</em>. Its starting material was my own voice, improvising stories for friends.</p>
 
 <p>I sent those recordings to make people laugh. I also considered them my art. There were characters in there, people with their own way of remembering things, and I wanted to see what happened when they acquired bodies and a place to sit.</p>
 
@@ -32,7 +36,7 @@ readTime: "7 min read"
 
 <h2>Giving a voice a consistent face</h2>
 
-<p>I worked with Claude through the Higgsfield connection to organize the process and direct the generation prompts. I used GPT Image for the character work and built references before moving into scenes. My production files call the image tool GPT Image 2; that is the production label used here.</p>
+<p>I worked with Claude through the Higgsfield connection to organize the process and direct the generation prompts. I used GPT Image for the character work and built references before moving into scenes. My production files call the image tool GPT Image 2; that is the production label used here, and newer versions have come out since.</p>
 
 <p>Bianchi provides a concrete example. His reference fixes a light-blue polo shirt, beige cap, khaki trousers, brown shoes and a gold wristwatch. Those details give me something specific to compare when another image comes back. A vague instruction to keep him consistent would be harder to evaluate.</p>
 
@@ -80,13 +84,58 @@ readTime: "7 min read"
 
 <p>These examples are why I want a production record alongside the finished work. Someone else can take the frame review or the speech-check limitation into their own test. A list of tool names would leave out the decisions that made the workflow usable.</p>
 
+<h2>How do you make an AI short film?</h2>
+
+<p>This is the order that worked on Toninho. It starts with sound, which is the opposite of what most tutorials do.</p>
+
+<ol>
+<li><strong>Record the performance first.</strong> A phone is enough. You will find out if the story holds before you spend a single credit.</li>
+<li><strong>Transcribe it and cut it into blocks.</strong> Keep the wrong words. They are the character.</li>
+<li><strong>Make one sheet per person and one per place.</strong> Face, full body, back, clothes listed item by item.</li>
+<li><strong>Approve a still for every shot.</strong> Fix the eyes, the hands and the framing here, where a correction is cheap.</li>
+<li><strong>Animate from the approved still,</strong> with the sheets attached again each time.</li>
+<li><strong>Listen before you edit.</strong> With your ears, not only with a transcript. Then cut.</li>
+</ol>
+
+<p>Copy this and fill one per shot. If a line is empty, the shot is not ready to generate.</p>
+
+<pre><code>SHOT SHEET
+
+Shot number and scene:
+What the audience learns in this shot:
+
+VOICE
+- Audio file and block number:
+- Exact words, including the wrong ones:
+- Where the character pauses:
+
+WHO
+- Character sheet attached:
+- Clothes, item by item:
+- What is in each hand:
+
+WHERE
+- Place sheet attached:
+- Light comes from:
+- Last frame of the previous shot attached: yes / no
+
+STILL APPROVED?
+- Eyes look at:
+- Framing:
+- Same face as the sheet: yes / no
+
+AFTER GENERATING
+- Did the frame get wider without permission?
+- Did any object change hands?
+- Listened to the whole line, with the text closed: yes / no</code></pre>
+
 <h2>Building a project around the film</h2>
 
 <p>I also used the method I call the <a href="/blog/claude-code-agents-gauntlet-loop-verification/">Gauntlet Loop</a> to organize the surrounding project, including its presentation and press materials. The idea is to give stages to reviewing agents and make revision part of the process. I turned that method into a skill for other projects.</p>
 
 <p>The folder contains versions of the series bible and deck, criticism documents and the project's DNA. The important question for those materials is whether they still describe the work I intended to make. A polished presentation can be wrong about the film. I remain responsible for that judgment.</p>
 
-<p>As of this account, I am submitting the project to festivals. That describes a submission stage, not a selection or an award. I am showing development assets here while keeping the complete pilot separate.</p>
+<p>The first festival I entered was Neu Wave Films+AI, and the pilot was chosen as an official selection. That is a selection, not an award. It runs 7 minutes and 46 seconds, 8:45 with credits. The full pilot is not public, because some festivals ask for a film nobody has seen. The 34-second opening is on <a href="https://toninhosagatiba.com" target="_blank" rel="noopener">the film's site</a>, in Portuguese and English.</p>
 
 <p>I am proud of Toninho because those private recordings have become a project I can develop further. They represent only one of the stories I have told. The pleasure is still the same as it was when I sent the audio to a friend: making a character feel present enough that somebody wants to keep listening.</p>
 
@@ -104,4 +153,4 @@ readTime: "7 min read"
 
 <h2>Production sources and scope</h2>
 
-<p>This account draws on my September 10, 2026 description of the project, its August 2 project DNA and the production making-of document. The illustrated assets are the Bianchi character sheet and bar reference from the second development set. Their captions identify them as generated images. The article does not claim a verified total budget, festival acceptance or a measured advantage of one model over another.</p>
+<p>This account draws on my September 10, 2026 description of the project, its August 2 project DNA and the production making-of document. The illustrated assets are the Bianchi character sheet and bar reference from the second development set. Their captions identify them as generated images. The running time comes from the film's site and the festival selection from my own public announcement; I have not found a published list of selections to link. The article does not claim a verified total budget or a measured advantage of one model over another.</p>
