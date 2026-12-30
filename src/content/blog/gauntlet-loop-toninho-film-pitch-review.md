@@ -1,20 +1,24 @@
 ---
-title: "Gauntlet Loop: Reviewing Toninho's Film Pitch with AI Agents"
-description: "What the Toninho Sagatiba draft reviews caught, how I separate a film's creative rules from its pitch, and a practical review prompt with a free skill."
+title: "Is Your Pitch Deck Ready? AI Agents Tear It Apart"
+description: "Three problems AI agents found in my film's pitch deck, what each page has to answer, and the review prompt and free skill to run on yours before you send it."
 pubDate: "2026-09-10"
-toolVersion: "2026-09"
+updatedDate: "2026-12-30"
+toolVersion: "2026-12"
 category: "AI"
 tags:
+  - "Pitch Deck"
   - "Gauntlet Loop"
   - "AI Agents"
   - "Filmmaking"
   - "Creative Workflow"
 heroImage: "https://openyourais.com/images/cases/toninho/project-card.png"
 author: "Ulisses Balbino"
-readTime: "7 min read"
+readTime: "8 min read"
 ---
 
-<p>By September 2026, my Toninho Sagatiba project folder contained a series bible, a presentation deck, criticism documents and revised versions. I had used Claude and the method I call the Gauntlet Loop to help build the project around the film, including its presentation and press materials. Those review documents are useful evidence of what an agent can catch, and what a revision can still leave unresolved.</p>
+<p><em>Updated December 30, 2026, with a page by page guide to a film pitch deck and what Claude can build for you today. The three problems and the prompt are the originals.</em></p>
+
+<p>A pitch deck can be beautiful and still lie about the film. By September 2026, my Toninho Sagatiba project folder contained a series bible, a presentation deck, criticism documents and revised versions. I had used Claude and the method I call the Gauntlet Loop to help build the project around the film, including its presentation and press materials. Those review documents are useful evidence of what an agent can catch, and what a revision can still leave unresolved.</p>
 
 <p>The film began with characters I performed in improvised WhatsApp recordings. Giving them images was one part of the work. Describing their world to someone who had never heard the recordings was another. A confident pitch can turn an ambiguous story into a much more conventional one.</p>
 
@@ -32,13 +36,35 @@ readTime: "7 min read"
 
 <h2>Three problems the Toninho reviews identified</h2>
 
-<p>One early deck draft gave a definite year for Toninho's disappearance. The critique pointed out that the surrounding documents relied on uncertainty about the date. A neat factual opening had removed a useful ambiguity. The practical check is to compare every definite statement in the synopsis with what the story actually establishes.</p>
+<p>One early deck draft gave a definite year for Toninho's disappearance. The critique pointed out that the surrounding documents relied on uncertainty about the date. A neat factual opening had removed a useful ambiguity. The practical check is to compare every definite statement in the synopsis with what the story establishes.</p>
 
 <p>Another draft declared that nobody lies. The reviewer objected because universal sincerity also gives the audience an answer. If nobody can be inventing a story, the uncertainty has already narrowed. A better instruction for this project is to keep the narrator from deciding which account deserves belief.</p>
 
 <p>The reviews also challenged language that framed an episode as a search notice. A character can want to find someone while the film itself remains interested in the act of remembering. The pitch needed to preserve that difference. Otherwise the reader could reasonably expect an investigation and a resolution.</p>
 
 <p>These examples come from internal draft criticism. They are not descriptions of a festival rejection or proof that every proposed correction reached the final materials. Their value is that each one locates a particular conflict a writer can inspect.</p>
+
+<h2>How do you make a pitch deck for a film?</h2>
+
+<p>Start with the questions, then the layout. <a href="https://blog.celtx.com/how-to-build-film-pitch-deck/" target="_blank" rel="noopener">Celtx</a> and the <a href="https://collab.sundance.org/channels/uma/images/projectdeckguidelinesjuly2020masterclass-1.pdf" target="_blank" rel="noopener">Sundance Collab guidelines</a> both publish their own lists of what goes in one. The last column is mine. It is what I would have a reviewer try to break.</p>
+
+<table>
+<thead>
+<tr><th>Page</th><th>What it has to answer</th><th>What to attack</th></tr>
+</thead>
+<tbody>
+<tr><td>Cover</td><td>What kind of film is this?</td><td>Does the image promise another genre?</td></tr>
+<tr><td>Logline</td><td>Who, what goes wrong, why now</td><td>Does it settle something the film leaves open?</td></tr>
+<tr><td>Synopsis</td><td>What happens</td><td>Every date, number and "never" against the script</td></tr>
+<tr><td>Tone and look</td><td>How it feels to watch</td><td>Are the references yours to be compared with?</td></tr>
+<tr><td>Characters</td><td>Who we follow</td><td>Does a caption make the joke for them?</td></tr>
+<tr><td>Similar films</td><td>Who already watches this</td><td>Are they all hits? Then they prove nothing</td></tr>
+<tr><td>Team</td><td>Why you</td><td>Every credit, with the exact role</td></tr>
+<tr><td>Where it stands</td><td>What exists and what you need</td><td>Is anything planned written as if it were done?</td></tr>
+</tbody>
+</table>
+
+<p>Claude can build the file too. It <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">creates PowerPoint and PDF</a> from the chat. I would keep that for the end. A finished layout makes a weak sentence look decided, and you stop reading it.</p>
 
 <h2>A revision needs another reading</h2>
 
@@ -56,13 +82,13 @@ readTime: "7 min read"
 
 <p>This is a suggested setup for the exercise, rather than a recovered log of every agent used on Toninho. Give reviewers the deliverable and the criteria without the executor's explanation of how much effort it took. Where tasks are independent, they can run at the same time. A deck dependent on a revised synopsis should wait for that revision.</p>
 
-<p>A press release has different checks from a series bible. Confirm names and credits. Distinguish a completed work from a proposed continuation. Describe submissions as submissions until there is evidence of a selection. Check which images and links are meant for public access. The Toninho production account shows development assets while keeping the complete pilot separate.</p>
+<p>A press release has different checks from a series bible. Confirm names and credits. Distinguish a completed work from a proposed continuation. Describe submissions as submissions until there is a selection. When Toninho was chosen for Neu Wave Films+AI, the correct words became "official selection", not "award". Check which images and links are meant for public access. The Toninho production account shows development assets while keeping the complete pilot separate.</p>
 
 <p>That separation matters to the website too. A public download should contain exactly what its label promises. A reviewer should open the archive, check the included files and compare them with the page's description. Looking at a button in a screenshot cannot establish that the download works.</p>
 
 <h2>A review prompt for your own project</h2>
 
-<p>This is a new exercise prompt based on the method. Set the scope to materials you can actually examine. Three rounds below is a suggested limit, not a claim about the number of rounds my film required.</p>
+<p>This is an exercise prompt based on the method. Set the scope to materials you can examine. Three rounds below is a suggested limit, not a claim about the number of rounds my film required.</p>
 
 <pre><code>Prepare a short synopsis, project description and press-release draft
 from the supplied creative reference and confirmed facts.
