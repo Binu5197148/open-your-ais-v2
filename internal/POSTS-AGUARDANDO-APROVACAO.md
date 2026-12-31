@@ -3156,3 +3156,50 @@ On Higgsfield today both cost the same: 25 credits for 10 seconds at 1080p, 75 f
 I read the license, I did not run the model. The clauses, the four questions to ask about any "open" model, and an email to request the commercial license:
 https://openyourais.com/blog/magi-2-open-weights-license-paid-client-work/
 ```
+
+
+## 31/12/2026, aguardando aprovação
+
+LinkedIn, modo 1 (opinião pura, sem link):
+
+```
+O verificador leu 6.960 quadros e respondeu: LIMPO.
+
+Um dos planos estava inteiro preto. A câmera tinha ido parar dentro da cabeça da personagem.
+
+Isso aconteceu com um desenvolvedor que fez um filme de quase cinco minutos no Bloodshot, um estúdio de cinema gratuito que saiu no Natal. Não tem modelo de vídeo ali dentro. O Claude escreve código e o código desenha cada quadro.
+
+Do ponto de vista da máquina, estava tudo certo. O código rodava. Nenhum erro.
+
+A frase é dele, e é a melhor coisa que eu li sobre IA este mês: o código era válido, o filme era ruim.
+
+Eu dirigi um manifesto em stop motion. Ali nada entra no quadro se alguém não botar com a mão. No código é igual. A diferença é que a mão não cansa. E como não cansa, ninguém para no quadro 40 para perguntar se aquilo está bom.
+
+Não é crítica à ferramenta. Ela é gratuita, é aberta, e ele contou o erro em público, que é o que quase ninguém faz.
+
+A máquina sabe dizer que nada quebrou.
+Não sabe dizer que não tem nada ali.
+
+Quem viu que a tela estava preta foi quem olhou.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+A free film studio went public on Christmas, and there is no video model inside.
+
+It's called Bloodshot, from the team behind OpenCode. You ask Claude for a shot, Claude writes code, and the code draws every frame.
+
+Before you clear your weekend:
+
+It runs on Apple Silicon Macs and Linux. Windows is experimental. Intel Macs are not on the list.
+The program is free, MIT license. The agent and the electricity are yours.
+One developer made a film of almost five minutes. The 1080p render takes hours on an M4 Pro.
+Same request, same picture. Fix shot 12 and the other 39 don't move.
+People are the weak spot. He says the hair looks like clay.
+
+And the automatic check passed all 6,960 frames while one shot was completely black. So look at stills before you render anything.
+
+I read the repository and his notes, I did not run it. Costs, requirements and a one shot brief to paste into your agent:
+https://openyourais.com/blog/bloodshot-ai-code-film-studio-free-what-it-costs/
+```

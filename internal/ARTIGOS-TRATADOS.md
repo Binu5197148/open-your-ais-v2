@@ -1069,3 +1069,25 @@ LinkedIn lido inteiro no navegador embutido: nenhum post novo há 3 semanas.
 Pendência de biografia: "fourteen years" segue na home, na página About, na assinatura e no artigo de vibe coding. Espera decisão do Ulisses.
 Ids: art-177 está em dois artigos e três artigos do Toninho não têm id. O site não usa esse campo, nada quebra.
 Nunca tratados: 0, fora o pulado: when-ai-short-becomes-a-pitch-deck.
+
+
+## Guardião 31/12/2026 (direto na main)
+
+Rodou às 7h08. Search Console até 30/12 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 3.842 créditos no começo; 15 chamadas, 75 créditos. Nenhum lançamento de 30 ou 31/12 no nicho confirmado em duas fontes. O artigo novo saiu do que está em alta nos vídeos e o site não tinha: Bloodshot, aberto em 25/12. Como todos os artigos já foram tratados uma vez, começou a segunda volta: primeiro quem tem impressão sem clique, depois os mais velhos.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 31/12 | bloodshot-ai-code-film-studio-free-what-it-costs | NOVO (art-223): Bloodshot AI: No Video Models, Just Pure Code (vidIQ 89; o de 94, "I analyzed a film made entirely by code", não traz o termo; o de 90, "Is this the future of film?", perdeu porque o termo fica no fim) | bloodshot ai | 68.911/mês, 43% nos EUA, competição 37; "bloodshot" sozinho 558.103, mas mistura com o filme | Leitura do repositório, do guia de instalação, da skill e do relato de Alexander Opalic; nada instalado. Tabela de custo, sistemas, código contra modelo de vídeo, briefing de um plano. Capa: mãos moldando um rosto de barro |
+| 31/12 | suno-commercial-rights-sync-licensing-what-producers-need-2026 | Suno AI Terms: What You Need To Know Now virou Suno AI Copyright: What You Can and Can't Sell (vidIQ 89, empatado; o outro 89 caiu por "actually") | suno copyright | 296.705/mês, competição 22; "suno ai copyright" 143.918 | 2ª volta: 300 impressões e zero clique desde 05/12. FALTAVA a derrota para a GEMA em Munique (31/07) e o processo da Wise Music (18/12). Faltava dizer que remix não pode ser vendido em plano nenhum. Sete avisos empilhados no topo viraram resposta direta, e o histórico foi para o fim |
+| 31/12 | anthropic-agent-skills-open-standard-production-workflows | The Truth About Claude Skills: What You Need to Know virou The Truth About Claude Skills and How to Use Them (vidIQ 96, o de maior nota) | claude skills | 11.944.811/mês, competição 60; perguntas "how to add claude skills" 599.247, "how to install claude skills" 468.126, "how to create claude skills" 344.342 | 2ª volta (última 09/09). ERRO DE BASE corrigido: dizia que skill dá acesso ao Figma, Notion e Stripe; quem faz isso é conector. Dizia que era só plano pago; vale no grátis. Texto refeito pela ajuda oficial de hoje, com três formas de instalar e gravação de tela |
+| 31/12 | seedance-2-0-bytedance-ai-video-capabilities-copyright-controversy | Why I Still Use Seedance 2.0 virou Seedance 2.0 vs 2.6: The Director's Choice (vidIQ 87; os de 89 e 88 traziam "in 2027" para preço lido em 2026) | seedance 2.0 | 815.491/mês, competição 49; "seedance 2.0 free" 272.050; pergunta "how to use seedance 2.0 free" 109.360 | 2ª volta (última 10/09). CONTRADIÇÃO: o texto mandava não usar a ferramenta que ele usa e dizia que só existia na China. Refeito com créditos lidos na calculadora da Higgsfield sem gerar nada (10 s em 720p: Mini 10, fast 25, 2.0 45, 2.5 e 2.6 70), acordo com a MPA e ficha de escolha |
+
+Também: claude-opus-5-6 ganhou link para o artigo novo.
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800 (entre 800 e 830: why-open-your-ais-exists 821).
+Etapa 1: as 14 URLs em 200, 170 páginas do sitemap verificadas em produção, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (170 URLs, 159 artigos).
+Etapa 3: 178 links externos dos 27 artigos mexidos desde 24/12. Dois 404, ambos no artigo de hoje (branch do repositório errado), no ar por poucos minutos e corrigidos. Doze responderam 202, 403, 406, 429 ou nada a robô.
+AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem mudança (07/10 e 16/10); coluna ads.txt "Não encontrado" nos dois.
+LinkedIn lido no navegador embutido, cortado em 14 mil caracteres: nenhum post novo há 3 semanas.
+Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
+Próximos da segunda volta: gpt-6-astra (404 impressões, zero clique desde 05/12, mexido em 14/12), claude-4, runway-gen-4-5, ai-video-prompting-cinematography.
