@@ -147,8 +147,8 @@ at the top of the file, with a plain name.</code></pre>
 <h2>Sources, read on December 31, 2026</h2>
 <ul>
 <li><a href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener">Bloodshot repository</a>: description, install options, license, release dates and star count</li>
-<li><a href="https://github.com/anomalyco/bloodshot/blob/main/docs/setup.md" target="_blank" rel="noopener">Bloodshot setup guide</a>: systems and requirements</li>
-<li><a href="https://github.com/anomalyco/bloodshot/blob/main/skills/bloodshot/SKILL.md" target="_blank" rel="noopener">Bloodshot agent skill</a>: the check, stills before render</li>
+<li><a href="https://github.com/anomalyco/bloodshot/blob/dev/docs/setup.md" target="_blank" rel="noopener">Bloodshot setup guide</a>: systems and requirements</li>
+<li><a href="https://github.com/anomalyco/bloodshot/blob/dev/skills/bloodshot/SKILL.md" target="_blank" rel="noopener">Bloodshot agent skill</a>: the check, stills before render</li>
 <li><a href="https://alexop.dev/posts/bloodshot-animated-film-in-code/" target="_blank" rel="noopener">Alexander Opalic, "I Made an Animated Film with Bloodshot, and Everything Is Code"</a>, December 30, 2026: every figure about the film, and the pre-alpha note on Blood</li>
 </ul>
 </section>
