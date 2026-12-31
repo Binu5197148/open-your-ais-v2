@@ -3,6 +3,7 @@ id: "art-216"
 title: "Opus 5.6: Not a Video Model but a Renderer"
 description: "Claude Opus 5.6 costs the same as 5.5 and now makes video by writing its own renderer. What Anthropic published, who gets it, and a brief you can copy."
 pubDate: "2026-12-23"
+updatedDate: "2026-12-31"
 toolVersion: "2026-12"
 category: "AI"
 tags:
@@ -60,7 +61,7 @@ readTime: "7 min read"
 
 <p>The second is what kind of image this route makes. Code renders what code can describe: geometry, light, fluids, type, charts, camera paths. Pancakes, yes. An actor holding a pause, no. For a face and a performance you still need a video model, with Claude writing the brief and the shot list around it. I wrote down how that side works in <a href="/blog/higgsfield-mcp-claude-setup-credits-director-rules/">the rules I use for Higgsfield inside Claude</a>.</p>
 
-<p>What the code route gives you is the thing generation never did: the shot is a file. Change the pour speed, the label, the aspect ratio, and you render again instead of rolling the dice again. That is the same reason I build variations in code, which I explained in <a href="/blog/remotion-claude-code-video-variations-director-method/">the Remotion method</a>. If you are choosing the engine underneath, the license and price comparison is in <a href="/blog/hyperframes-vs-remotion-license-price-which-to-install/">HyperFrames vs Remotion</a>.</p>
+<p>What the code route gives you is the thing generation never did: the shot is a file. Change the pour speed, the label, the aspect ratio, and you render again instead of rolling the dice again. That is the same reason I build variations in code, which I explained in <a href="/blog/remotion-claude-code-video-variations-director-method/">the Remotion method</a>. If you are choosing the engine underneath, the license and price comparison is in <a href="/blog/hyperframes-vs-remotion-license-price-which-to-install/">HyperFrames vs Remotion</a>. A third engine appeared on December 25, free and built for agents: <a href="/blog/bloodshot-ai-code-film-studio-free-what-it-costs/">what Bloodshot does and what it costs in render time</a>.</p>
 
 <h2>How do you get Claude Opus 5.6, and is it free?</h2>
 
