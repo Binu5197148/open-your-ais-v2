@@ -1,9 +1,10 @@
 ---
 id: "art-102"
-title: "The Truth About Claude Skills: What You Need to Know"
-description: "A skill is a folder holding a SKILL.md file. It became an open standard in December 2025, and rival tools now read the same file. What that changes."
+title: "The Truth About Claude Skills and How to Use Them"
+description: "Claude Skills are folders of instructions, not app connections. How to add one on any plan, free included, how to create your own, and a full one to copy."
 pubDate: "2026-03-15"
-updatedDate: "2026-09-09"
+updatedDate: "2026-12-31"
+toolVersion: "2026-12"
 category: "Automation"
 tags:
   - "Workflow"
@@ -20,42 +21,63 @@ author: "Ulisses Balbino"
 readTime: "9 min read"
 ---
 
-<h2>The Infrastructure Shift You Haven't Noticed Yet</h2>
-<p>Anthropic introduced Agent Skills in October 2025 and published the framework as an open standard on 18 December 2025, and the partner adoption since then has been quiet but significant. As of February 2026, Figma, Canva, Notion, Zapier, Atlassian, and Stripe have all built Skills that work natively inside Claude. Microsoft and OpenAI adopted the standard. Anthropic is not charging extra: Skills are included in Pro, Team, and Enterprise plans at standard pricing.</p>
-<p>This doesn't sound dramatic until you understand what it means operationally. Agent Skills is the mechanism by which an AI assistant can reach into your actual tools, not via a clunky third-party integration, but as a native capability the AI invokes mid-conversation. You ask Claude to review the Figma mockup for the project, summarize the Notion brief linked in the thread, draft a response to the client, and schedule a follow-up. All of that happens in one workflow, without context-switching, because Claude has the skills to reach directly into those environments.</p>
-<p>For anyone who has spent years managing production workflows where the friction lives at the handoff between tools, this architecture is worth understanding in detail.</p>
+<p>Claude Skills are folders. Inside each one there is a text file that says how a job is done, and Claude opens it when the job shows up. That is all a skill is. It does not log in to anything, it does not see your Figma, and it does not read your Notion.</p>
 
-<h2>What Agent Skills Is, Precisely</h2>
-<p>At the technical level, Agent Skills is a standardized format for teaching an AI how to perform specific, specialized tasks using external tools. A Skill is a packaged set of instructions that tells Claude what the tool can do, what inputs to provide, what outputs to expect, and how to use those outputs in context.</p>
-<p>The key difference from previous integration models is that Skills are invoked by the AI itself based on context, not triggered manually by the user. When you're working in Claude and reference a Notion page, Claude can pull that content and use it in the response without you explicitly saying "go get the Notion page." The AI reads context, determines what tool access is relevant, and uses it.</p>
-<p>The open standard part means any developer can build a Skill that works the same way. Anthropic set the specification, published it publicly, and the ecosystem builds on top of it. The result is that Skills built for Claude's ecosystem become interoperable with any platform that adopts the standard, which is why Microsoft and OpenAI signing on matters. Build once, works everywhere the standard is implemented.</p>
+<p>I start there because an earlier version of this page got it wrong.</p>
 
-<h2>The Partner Ecosystem and What It Covers</h2>
-<p>For creators and production operators, the practical question is which tools are available. The current directory as of February 2026 includes:</p>
-<p><strong>Figma:</strong> Design review, asset inspection, component listing, annotation reading. For production work involving visual assets, Claude can directly examine the design file rather than you copying screenshots into a chat.</p>
-<p><strong>Canva:</strong> Template access, brand kit integration, export workflows. For content operations producing regular branded assets, Canva Skills allow AI-assisted production that stays inside brand parameters.</p>
-<p><strong>Notion:</strong> Page reading, database querying, document creation, link dereferencing. If your production briefs, client notes, and project tracking live in Notion, Claude can navigate that directly without you copying and pasting context.</p>
-<p><strong>Zapier:</strong> Automation trigger access, meaning Claude can initiate automated workflows from within a conversation. This is the integration that connects AI reasoning to multi-step system automation without separate orchestration tools.</p>
-<p><strong>Atlassian (Jira/Confluence):</strong> Ticket reading, sprint status, documentation access. Relevant for any structured project management workflow.</p>
-<p><strong>Stripe:</strong> Payment status, subscription lookup, billing data access. Directly useful for any creator or small business managing recurring client relationships or digital product sales.</p>
+<section class="article-note note-update">
+<p><strong>Corrected December 31, 2026:</strong> the version from March said skills let Claude reach into Figma, Notion, Zapier and Stripe. They do not. That is what connectors do. It also said skills were for paid plans, and today they work on Free too. The page was rewritten from Anthropic's help center and the open specification, both read today.</p>
+</section>
 
-<h2>The Enterprise Management Layer</h2>
-<p>For teams rather than individuals, Anthropic added enterprise management tools alongside the Skills directory. Administrators on Team and Enterprise plans can provision Skills centrally, controlling which tools Claude can access, setting permission levels across the organization, while allowing individuals to customize within the allowed set.</p>
-<p>This is the layer that makes Agent Skills viable for production companies with multiple collaborators. The company controls the tools the AI can reach. Individuals control how they use those tools within the permitted set. The security requirements that slow enterprise tool adoption are built into the access model rather than added afterward.</p>
-<p>For a small production operation, this means setting up the Skills relevant to your workflow (Notion for project briefs, Figma for asset review, Zapier for pipeline automation), and having a team AI environment where everyone works with the same connected toolset without each person setting up their own integrations.</p>
+<h2>What are Claude Skills, and what are they not?</h2>
 
-<h2>What This Changes for Production Workflows Right Now</h2>
-<p>The honest practical answer: Agent Skills is most powerful if your team already uses the supported tools. If you're already in Notion for project management, Figma for design review, and Zapier for automation, the Skills ecosystem connects them through AI in a way that eliminates significant context-switching and coordination overhead.</p>
-<p>If you're not in those tools yet, the standard itself is the longer-term story. Open standards matter because they create ecosystems. The more developers build Skills, the more tools become available. The more tools become available, the more of your actual stack can be accessed by AI natively. The transition from "AI as a tool you open separately" to "AI as the connective layer across everything you already use": that's what Agent Skills is the infrastructure for. That transition is happening now.</p>
-<p>After 14 years building production pipelines where every new tool meant another integration to maintain, the model of one AI layer that reaches into everything else through an open standard is the architecture that actually makes sense for how creative operations work. The question isn't whether to pay attention. It's how quickly your current stack maps onto it, and where to start.</p>
-<h2>What Changed Since This Was Written</h2>
-<p>Updated 9 September 2026. The part of this article that aged is the framing, not the facts about the partners. In March the story was which companies had built Skills for Claude. That is no longer the interesting part.</p>
-<p>The interesting part is that the format left the building. Anthropic introduced Agent Skills in October 2025 and published it as an open standard that December, and the competition picked it up rather than fighting it. OpenAI shipped the same folder-with-a-markdown-file pattern in the Codex CLI and in ChatGPT. Microsoft brought it into VS Code and GitHub. Cursor, Goose, Amp and OpenCode read it too.</p>
-<p>So the practical consequence, and the reason this matters to anyone who is not a developer: a skill you write once is not a bet on one company. The folder you build for Claude is largely the same folder those other tools expect. If you leave, your process leaves with you. That is rare enough in this industry to be worth saying plainly.</p>
-<p>I write skills for my own production work, and this is the honest reason I keep doing it. The skill is where the judgement lives. The model changes every few months and the folder does not.</p>
-<h2>How Do You Actually Build One?</h2>
-<p>Lower than people expect. A skill is a folder with a file called SKILL.md inside it. The file opens with YAML metadata carrying a name and a description, and everything under that is plain instructions written for a reader who knows nothing about your job.</p>
-<p>Here is a complete one. Copy it, change the words, put it in your skills folder, and it works.</p>
+<p>Anthropic's own description is "folders of instructions, scripts, and resources" that Claude loads when a task needs them. Four things in Claude look alike from the outside, and mixing them is why people install the wrong one.</p>
+
+<table>
+<thead>
+<tr><th>What</th><th>What it gives Claude</th><th>Example from a production</th></tr>
+</thead>
+<tbody>
+<tr><td>Skill</td><td>A way of doing a task, opened only when that task comes up</td><td>How we check a cut before it goes to the client</td></tr>
+<tr><td>Connector (MCP)</td><td>Access to another app or to data</td><td>Opening the brief that lives in Notion</td></tr>
+<tr><td>Project</td><td>Background that is always there in that project's chats</td><td>The brand book and the script</td></tr>
+<tr><td>Custom instructions</td><td>A preference for every conversation</td><td>Answer me in Portuguese, short</td></tr>
+</tbody>
+</table>
+
+<p>A connector is the key to the room. A skill is what to do once you are inside. Partners such as Figma, Notion and Atlassian publish skills too, and Anthropic says those are designed to work together with the connector. Install only the skill and Claude will know the steps for a file it cannot open.</p>
+
+<h2>How do you add skills to Claude?</h2>
+
+<p>Skills are available on Free, Pro, Max, Ultra, Team and Enterprise. One switch comes first: in Settings, under Capabilities, code execution and file creation has to be on. If skills seem to be missing from your account, look there before anything else.</p>
+
+<p>Then there are three doors.</p>
+
+<ol>
+<li><strong>Take one from the directory.</strong> Open your skills, click "+", then "Browse skills". Anthropic's own skills for Word, Excel, PowerPoint and PDF are already there for everyone, and Claude calls them by itself.</li>
+<li><strong>Upload a ZIP.</strong> Click Plugins in the sidebar, then Add, then "Upload plugin". If your sidebar still says Customize, the path is Customize, Skills, "+", Create skill, "Upload a skill". The ZIP must contain the folder, with the file inside the folder. A ZIP with loose files at the top is the mistake the help page warns about.</li>
+<li><strong>Drop the folder in Claude Code.</strong> Put it in <code>~/.claude/skills/</code> to have it in every project on that computer, or in <code>.claude/skills/</code> inside one project to have it only there.</li>
+</ol>
+
+<p>The ones I give away on this site are on <a href="/skills/">the skills page</a>, as ZIP files.</p>
+
+<h2>How do you use a skill once it is there?</h2>
+
+<p>Ask for the job. Claude reads the name and the description of every skill you have, and opens the full instructions only of the one that fits. That is why you can keep many of them without filling the conversation.</p>
+
+<p>In Claude Code you can also call it by name, with a slash: <code>/client-delivery-check</code>.</p>
+
+<p>If a skill never wakes up, the problem is almost always the description. "Helps with video" says nothing. "Run before sending any cut to a client" says when.</p>
+
+<h2>How do you create a Claude skill?</h2>
+
+<p>Write it, or show it.</p>
+
+<p><strong>Show it.</strong> In Claude for Mac, inside Cowork, you can record your screen for about ten minutes while you do the task and talk through it. Claude watches and proposes the skill, and you read it before saving. It is on Pro, Max, Ultra and Team, not on Free, not on Enterprise and not on Windows. Close the client's files first. Everything on the screen is captured.</p>
+
+<p><strong>Write it.</strong> One folder, one file called SKILL.md. On top go a name, up to 64 characters, and a description, up to 1,024. Below that, plain instructions, as you would brief a good freelancer on the first day.</p>
+
+<p>Here is a complete one. Change the words and it is yours.</p>
 
 <pre><code>---
 name: client-delivery-check
@@ -78,8 +100,32 @@ Before a cut goes out, verify each item and report what fails.
 Report as a short list. Say PASS or FAIL per item, then the one
 thing you would fix first.
 </code></pre>
-<p>That is not a toy. It is the shape of every skill I run: a name, a description precise enough that the assistant knows when to reach for it, and steps written the way you would brief a competent freelancer who has never worked with you before.</p>
-<p>The description line does most of the work. Vague descriptions are why skills sit unused, because the assistant never figures out when they apply.</p>
-<p>The skills I actually use in production are listed on <a href="/skills/">the skills page</a>, and the official format documentation is in <a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener">Anthropic's engineering post on Agent Skills</a>.</p>
 
-<p><em>Sources: <a href="https://techcrunch.com/2026/02/24/anthropic-launches-new-push-for-enterprise-agents-with-plugins-for-finance-engineering-and-design/" target="_blank" rel="noopener">TechCrunch, Anthropic Launches New Enterprise Agents Push, February 24, 2026</a> | <a href="https://venturebeat.com/ai/anthropic-launches-enterprise-agent-skills-and-opens-the-standard" target="_blank" rel="noopener">VentureBeat, Anthropic Launches Enterprise Agent Skills</a> | <a href="https://the-decoder.com/anthropic-publishes-agent-skills-as-an-open-standard-for-ai-platforms/" target="_blank" rel="noopener">The Decoder, Anthropic Publishes Agent Skills as Open Standard</a></em></p>
+<p>Notice what is in there. No magic words. A list of things that go wrong on delivery day, written by someone who has had them go wrong. The model did not know that a black first frame is a problem in a feed. Now it does.</p>
+
+<h2>Do Claude Skills work outside Claude?</h2>
+
+<p>Yes, and this is the part I would not skip. Anthropic introduced the format in October 2025 and published it as an open standard that December. The <a href="https://agentskills.io/clients" target="_blank" rel="noopener">list of products that read it</a> includes Cursor, VS Code, GitHub Copilot, Gemini CLI, OpenCode and Goose.</p>
+
+<p>So the folder you write is not a bet on one company. Tools change owner, change price, lose a model. The way you check a cut stays yours, in a text file you can open in ten years.</p>
+
+<p>The fine print: the format travels, the surroundings may not. A skill that depends on a script, a paid account or a connector needs those on the other side too.</p>
+
+<h2>Before you install someone else's</h2>
+
+<p>A skill can carry code, and it gives orders to an assistant that has access to your files. Read the SKILL.md. It is text, it takes two minutes. Look for three things: what it deletes or overwrites, where it sends anything, and what it assumes about the computer of the person who wrote it.</p>
+
+<p>I keep a longer version of that habit in <a href="/blog/5-week-skills-04-the-step-you-never-chose/">the six step check for Claude Code skills</a>, and the scanners I looked at are in <a href="/blog/5-week-skills-05-the-check-the-install-skips/">four scans to run before you install</a>.</p>
+
+<p>I write skills for my own work, and the reason is not speed. It is that writing one forces me to say what I do. Half of the first draft is always "you know, make it good". The other half is the job.</p>
+
+<section class="article-note note-sources">
+<h2>Sources, read on December 31, 2026</h2>
+<ul>
+<li>Claude Help Center: <a href="https://support.claude.com/en/articles/12512176-what-are-skills" target="_blank" rel="noopener">What are skills?</a>, <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Use skills in Claude</a> and <a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">How to create custom skills</a></li>
+<li><a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">Claude Code documentation: skills</a> (folders and slash command)</li>
+<li><a href="https://agentskills.io/home" target="_blank" rel="noopener">Agent Skills specification</a> and its client list</li>
+<li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" rel="noopener">Anthropic's engineering post on Agent Skills</a>, and <a href="https://the-decoder.com/anthropic-publishes-agent-skills-as-an-open-standard-for-ai-platforms/" target="_blank" rel="noopener">The Decoder on the open standard</a></li>
+</ul>
+<p>Documentary reading. The menus are described as the help center describes them today and may move.</p>
+</section>
