@@ -101,6 +101,8 @@ claude plugin install claude-animation@claude-animation-skill</code></pre>
 
 <p>None of that makes the tutorials dishonest. It makes "100% free forever" a headline, and the licence file the place where the real answer lives.</p>
 
+<p>If what you want is the round head and blue hoodie look that took over YouTube in December, read <a href="/blog/toi-style-animation-what-if-story-sheet-claude-blender/">what TOI style animation is made of</a> before you install anything. The look is not what made that channel.</p>
+
 <h2>How to make an animation with Claude</h2>
 
 <p>The same five steps work for any of the three skills:</p>
