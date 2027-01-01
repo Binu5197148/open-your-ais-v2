@@ -1,9 +1,9 @@
 ---
-title: "Why Your AI Characters Keep Changing (Fix It Now)"
-description: "Consistent AI characters in Higgsfield start before the prompt: one sheet, references that agree, an approved first frame, now Elements. Checklist and free kit."
+title: "How to Build the Perfect AI Character Sheet"
+description: "An AI character sheet keeps the same person in every shot. What goes in it, a prompt to make one, when to use Elements or Soul ID, and a free kit to download."
 pubDate: "2026-09-10"
-toolVersion: "2026-11"
-updatedDate: "2026-11-26"
+toolVersion: "2027-01"
+updatedDate: "2027-01-01"
 category: "Filmmaking"
 tags:
   - "Higgsfield"
@@ -15,7 +15,9 @@ author: "Ulisses Balbino"
 readTime: "7 min read"
 ---
 
-<p><em>Updated November 26, 2026: since this was written, Higgsfield published an official guide to Elements in Cinema Studio 4.0, saved references for a character, a location or a prop that you call with an @ tag in any prompt. A new section below explains how the sheet method in this tutorial maps onto them. Nothing else in the method changed.</em></p>
+<p>An AI character sheet is one image that shows who the person is before you ask for any scene: the face up close, the body from the front and the back, the clothes that do not change. Without it, the model invents the person again in every shot.</p>
+
+<p><em>Updated January 1, 2027. New in this version: what goes in the sheet and a prompt to make one, a table to choose between a sheet, an Element and a Soul ID, and a section on faces that hold while still and drift when they move fast. The method did not change.</em></p>
 
 <p>In September 2026, I put the reference and prompt lessons from <em>A Saga de Toninho Sagatiba</em> into a skill called Seedance Lab. I had used Claude with Higgsfield to turn characters from my improvised WhatsApp recordings into scenes. Keeping the same person recognizable across those scenes required decisions I could inspect and repeat.</p>
 
@@ -33,6 +35,32 @@ readTime: "7 min read"
 
 <p>Choose references that agree with one another. If one image shows different clothes, say which image controls the wardrobe, or prepare a corrected reference first. My production notes record a written description contradicting an image and producing another person. Adding more description without resolving that contradiction gave the model competing instructions.</p>
 
+<h2>How do you make an AI character sheet?</h2>
+
+<p>Start from one approved face. Then ask for the other views of that same person, in one image, with nothing else in the frame. Higgsfield's <a href="https://higgsfield.ai/blog/consistent-characters-locations" target="_blank" rel="noopener">own guide</a> gives the minimum: a full-length view and a close-up portrait in one image, face clearly visible, full outfit, and any prop you want on screen already there.</p>
+
+<p>I add the back view, because sooner or later somebody walks away from the camera. This is a prompt to adapt in any image model that accepts a reference. It is a teaching example, not the one that produced the sheet above:</p>
+
+<pre><code>Character sheet of the person in the attached image.
+One wide image, plain light grey background, even soft light.
+
+LEFT:   close-up portrait, facing the camera, neutral expression.
+CENTER: full body, front view, standing, arms relaxed.
+RIGHT:  full body, back view, same pose, same distance.
+
+FIXED, identical in every view:
+- Face: [age, shape, one mark that identifies the person]
+- Hair: [length, colour, parting]
+- Clothes: [each item with its colour]
+- Accessories: [item and which side: watch on the LEFT wrist]
+
+Do not add text, props, furniture or a second person.
+Do not make the person younger, thinner or more symmetrical.</code></pre>
+
+<p>Then check it like a continuity supervisor. Is the watch on the same wrist in all three views? Same number of buttons? Is the back of the hair possible, given the front? Whatever is wrong here will be wrong in every shot, so fix the sheet and not the prompt of shot twelve.</p>
+
+<p>The last line of that prompt is there for a reason. Left alone, a model can make people prettier than you asked. Bianchi has to look like somebody from the neighbourhood, not like an actor playing him.</p>
+
 <h2>Connect the tool, then prepare the materials</h2>
 
 <p>The connection and the skill have different jobs. The connection lets the agent reach Higgsfield; the skill helps organize what you ask it to do. Downloading a prompt file does not connect an account or supply generation credits.</p>
@@ -46,6 +74,8 @@ readTime: "7 min read"
 <p class="editorial-cta__actions"><a class="editorial-cta__button" href="https://higgsfield.ai?fpr=ulisses-2ed0b5" rel="sponsored noopener">Explore Higgsfield →</a></p>
 <p class="editorial-cta__disclosure">Affiliate link: I may earn a commission if you purchase through this link. Your purchase can also help support Open Your AIs.</p>
 </section>
+
+<p>If your agent stopped connecting this week, there may be a reason. Higgsfield's connection guide says that from January 1, 2027 its MCP server accepts only clients that support a newer sign-in standard called CIMD. Update the agent and sign in again. In Claude, the custom connector stays at the same address.</p>
 
 <p>Once connected, ask the agent to inspect your character sheet and location reference and summarize their roles. Check that summary before asking for a generation. The model options, reference inputs and estimated cost should be confirmed for the selected mode. This exercise does not depend on a fixed price or a claimed maximum number of attachments.</p>
 
@@ -99,6 +129,19 @@ inputs, duration and estimated cost. Wait for my approval.</code></pre>
 
 <p>When you add dialogue, listen to the actual output against the source recording. My notes describe transcription normalizing a mispronounced word into the expected spelling. A matching transcript alone does not establish that the performance survived.</p>
 
+<h2>Why does the face hold when still and drift in fast motion?</h2>
+
+<p>Someone found this page searching for almost exactly that sentence, and it is a good question. When the person turns, runs or covers the face, the model loses sight of what it was copying and has to invent the next frames. I found nothing official from Higgsfield on fast motion, so take this as directing advice, not as a setting:</p>
+
+<ul>
+<li><strong>Cut before the turn.</strong> Two short shots, each starting from an approved frame, beat one long shot where the face leaves and comes back.</li>
+<li><strong>Let the fast shot be wide.</strong> In a run or a fight the body tells the story. Save the close-up for the moment the person stops.</li>
+<li><strong>Attach the view you are going to need.</strong> If the person spins, the model needs the back view on the sheet.</li>
+<li><strong>One movement per shot.</strong> Either the camera moves or the actor does. Both at once is the hardest thing you can ask.</li>
+</ul>
+
+<p>That is how action was shot long before AI, with a stunt double in the wide and the actor in the close-up. The reason was different. The cut is the same.</p>
+
 <h2>How do you create a consistent character in Higgsfield?</h2>
 
 <p>The short answer is that consistency is decided before the generation, in the materials you attach. The checklist below condenses the steps above into the order I would run them. Copy it into your notes or hand it to your agent.</p>
@@ -121,6 +164,19 @@ inputs, duration and estimated cost. Wait for my approval.</code></pre>
    Write down the earliest visible failure, change one input, repeat.</code></pre>
 
 <p>The official route for connecting Claude to the platform is Higgsfield's <a href="https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent">agent connection guide</a>. The longer production story behind these rules is in <a href="/blog/ai-character-consistency-prep-problem-not-model-problem/">why character consistency is a prep problem</a>.</p>
+
+<h2>Character sheet, Element or Soul ID?</h2>
+
+<table>
+<thead>
+<tr><th></th><th>What it is</th><th>When to use it</th></tr>
+</thead>
+<tbody>
+<tr><td>Character sheet</td><td>One image you make and attach</td><td>Always. It is also what you save as an Element</td></tr>
+<tr><td>Element</td><td>The sheet saved in Higgsfield and called with an @ tag. It can start from a single image</td><td>The character returns in many shots of Cinema Studio</td></tr>
+<tr><td>Soul ID</td><td>An identity trained on 20 to 80 photos of one real person</td><td>A real person, with permission and enough photos</td></tr>
+</tbody>
+</table>
 
 <h2>Should you use Elements or attach the sheets every time?</h2>
 
