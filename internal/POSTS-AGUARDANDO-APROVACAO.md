@@ -3203,3 +3203,53 @@ And the automatic check passed all 6,960 frames while one shot was completely bl
 I read the repository and his notes, I did not run it. Costs, requirements and a one shot brief to paste into your agent:
 https://openyourais.com/blog/bloodshot-ai-code-film-studio-free-what-it-costs/
 ```
+
+
+## 01/01/2027, aguardando aprovação
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: mãos de uma avó, em preto e branco:
+
+```
+Uma avó puxa uma corda duas vezes.
+
+É só isso que acontece na cena mais forte de um desenho que fez 47 milhões de views em 12 dias.
+
+O canal é francês, se chama TOI, e em seis semanas passou de 900 mil inscritos. Agora o YouTube está lotado de tutorial ensinando a copiar. "Skill grátis." "Um clique." "Visual idêntico."
+
+Fui ler o roteiro inteiro do episódio da avó.
+
+No começo, o menino puxa um balde do poço e alguma coisa puxa de volta. Dois trancos. A avó põe a culpa numa carpa. Você ri e esquece.
+
+Quinze minutos depois ele está segurando um bondinho com 30 pessoas dentro. As mãos não fecham mais. E aí vêm os dois trancos na corda.
+
+Ele nem precisa virar para saber quem está atrás.
+
+Isso não está na skill. Não está no Blender. Não está no modelo novo que sai semana que vem.
+
+O visual do canal é o mesmo desde o primeiro vídeo. Os primeiros 19 tiveram, na mediana, 710 mil views. O boneco era o mesmo. A história não.
+
+Todo mundo está baixando o boneco.
+
+Ninguém está perguntando quem puxou a corda.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Everyone is downloading the TOI animation skill. I went looking for what it can't give you.
+
+TOI is a French "what if" channel. First video on November 21. 42 videos later: 288 million views.
+
+What the public data shows:
+
+Same look since video one. The first 19 videos had a median of 710K views. The next 23, 8.9 million.
+From December 9 on, every upload has 11 or more audio languages. Before that, 17 of 19 were French only.
+The premise that wins is not the superpower. It's the secret. Median of 15.5 million views against 9 million.
+
+Then I took the grandma episode apart, 47 million views. Every joke in the first half is a tool she is teaching him. All of them come back in the rescue.
+
+And the math nobody puts in the thumbnail: in one popular tutorial, 15 seconds of this took 18 minutes to render. An episode is 20 minutes long.
+
+I didn't render one. I read the numbers and the script. The beat by beat table and a story sheet to paste into Claude before you open Blender:
+https://openyourais.com/blog/toi-style-animation-what-if-story-sheet-claude-blender/
+```

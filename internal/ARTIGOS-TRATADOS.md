@@ -1091,3 +1091,26 @@ AdSense lido no painel (u/0): os dois sites em "Conteúdo de baixo valor", sem m
 LinkedIn lido no navegador embutido, cortado em 14 mil caracteres: nenhum post novo há 3 semanas.
 Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
 Próximos da segunda volta: gpt-6-astra (404 impressões, zero clique desde 05/12, mexido em 14/12), claude-4, runway-gen-4-5, ai-video-prompting-cinematography.
+
+
+## Guardião 01/01/2027 (direto na main)
+
+Rodou às 7h09. Search Console até 31/12 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 2.997 créditos no começo; 19 chamadas, cerca de 90 créditos. Notícia de 31/12 descartada por falta de busca: MovieRoll, da Tencent, 5.311/mês. O artigo novo saiu do que mais cresce no nicho.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 01/01 | toi-style-animation-what-if-story-sheet-claude-blender | NOVO (art-224): TOI Animation: Why the Story Is the Hard Part (vidIQ 88, o de maior nota, empatado) | toi animation | 793.128/mês, +3.378% no mês, competição 38; "toi how to" 1.522.791, competição 21; "toi style" 504.940, competição 19; pergunta "how to make toi animation" 153.830 | Levantamento próprio dos 42 vídeos do canal (views, datas, faixas de áudio contadas uma a uma), mediana antes e depois de 09/12, episódio da avó desmontado por minuto, ficha de história colável. Nada renderizado, e o texto diz. Capa: mão idosa segurando outra; recusados retratos, baldes e poços |
+| 01/01 | gpt-6-astra-benchmarks-creative-director-review | The GPT-6 Model You Should Be Using (Not Astra) virou Don't Pay for GPT-6 Astra Until You See This (vidIQ 96, o de maior nota) | gpt 6 astra | 1.563.447/mês; perguntas "how to get gpt 6 astra free" 116.438, "how to use gpt 6 astra" 162.658 | 416 impressões e zero clique. Não respondia se dá para usar de graça. Entraram tabela por plano, preço por modelo e tabela de benchmarks do 6.3. Duas notas longas do topo viraram linha do tempo no fim |
+| 01/01 | ltx-video-2-honest-review-commercial-director | LTX 2.5: What You Need to Know virou Is LTX 2.5 Worth It? A Deep Dive (vidIQ 95, o de maior nota) | ltx 2.5 | 1.194.007/mês, competição 38; perguntas "how to install ltx 2.5" 24.092, "how to install ltx 2.5 locally" 16.830 (+110,7%) | 267 impressões e zero clique. CORRIGIDO: dizia que não havia mínimo de VRAM; a documentação oficial pede 32 GB. Consulta real "is ltx 2.5 uncensored" ganhou resposta pela licença de 11/11 e pela política de 03/11. Comandos de instalação |
+| 01/01 | higgsfield-character-consistency-toninho-workflow | Why Your AI Characters Keep Changing (Fix It Now) virou How to Build the Perfect AI Character Sheet (vidIQ 91, o de maior nota) | ai character sheet | 183.943/mês, competição 43; "character sheet" 699.101 | 163 impressões, posição 15,5, zero clique. Entraram como fazer o sheet com prompt, tabela sheet, Element e Soul ID, rosto que escorrega em movimento rápido (consulta real) e a mudança de conexão da Higgsfield de hoje (CIMD) |
+
+Também: claude-animation-skill ganhou link para o artigo novo.
+Erro pego antes de publicar: o rascunho dizia que o Plus não roda Astra no chat comum; a fusão de Chat e Work de 14/12 mudou isso, texto corrigido pela ajuda da OpenAI.
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800 (entre 800 e 830: why-open-your-ais-exists).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; validate, build e verify-indexability passaram (171 URLs, 160 artigos).
+Etapa 3: 198 links externos dos artigos mexidos desde 25/12; nenhum 404. Quatorze responderam 403, 429 ou nada a robô.
+AdSense lido no painel (u/0): openyourais em "Conteúdo de baixo valor" (07/10), sem mudança. axenworks MUDOU: "Em preparação" desde 31/12 08:43, ads.txt "Autorizado".
+LinkedIn lido no navegador embutido, cortado em 14 mil caracteres: nenhum post novo há 3 semanas. "Não existe atalho" 8.588 impressões (era 8.280 em 21/09).
+Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
+Próximos da segunda volta: claude-4, runway-gen-4-5, ai-video-prompting-cinematography, best-ai-image-generator-qwen (161 impressões, zero clique).
