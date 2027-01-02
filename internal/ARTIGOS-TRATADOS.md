@@ -1114,3 +1114,26 @@ AdSense lido no painel (u/0): openyourais em "Conteúdo de baixo valor" (07/10),
 LinkedIn lido no navegador embutido, cortado em 14 mil caracteres: nenhum post novo há 3 semanas. "Não existe atalho" 8.588 impressões (era 8.280 em 21/09).
 Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
 Próximos da segunda volta: claude-4, runway-gen-4-5, ai-video-prompting-cinematography, best-ai-image-generator-qwen (161 impressões, zero clique).
+
+
+## Guardião 02/01/2027 (direto na main)
+
+Rodou às 7h08. Search Console até 01/01 (últimos 3 dias ainda podem subir), via OpenSEO. vidIQ: 1.831 créditos no começo; 16 chamadas, cerca de 80 créditos. Descartados por falta de busca: SeedWorld (10.120/mês) e o ataque ao Gemini 4 (menos de 750). O artigo novo é notícia de 01/01.
+
+| data | artigo | titulo | termo | volume | o que mudou |
+|---|---|---|---|---|---|
+| 02/01 | public-domain-2027-frankenstein-dracula-ai-video-what-is-free | NOVO (art-225): Is Karloff's Face Legal? Public Domain 2027 Rules (vidIQ 92, a maior nota entre os que trazem o termo; o de 95, "Frankenstein's Monster Is Free: But Is It Safe?", não traz) | public domain 2027 | 36.638/mês, +93,9%, competição 24, 50% nos EUA; "public domain" 412.846; "public domain movies" 30.009, competição 15 | Leitura da lista da Duke, do Copyright Lately e do texto da lei da Califórnia (3344.1). Tabela livre e travado, Karloff contra Lugosi, quatro armadilhas, seis passos e ficha de liberação colável. Nada gerado, e o texto diz. Capa: morcego em fundo branco; recusados castelos, cadeados, projetores e bobinas |
+| 02/01 | best-ai-image-generator-qwen-image-3-director-read | Why Qwen Image 2.1 Is Your Only Option virou Qwen Image 3.5 vs 2.1: Which should you choose? (vidIQ 95, empatado em primeiro) | qwen image 3.5 | 54.596/mês, 26.708 só em 31/12 (+22,2%), competição 37; perguntas "how to setup qwen image 2.1" 20.030, "how to install qwen image" 13.700 | 171 impressões e zero clique. ESTADO SUPERADO: a 3.5 saiu em 30/12. Entraram tabela de versões com preço, resposta para "is qwen image 3.0 open source" (consulta real), o limite do consistent_edit lido na documentação da API e teste de 20 rodadas colável. Notas antigas foram para o fim |
+| 02/01 | perplexity-vs-google-search-2026 | Is Perplexity AI Worth $200 a Month? virou Google vs. Perplexity: Which Search Wins? (vidIQ 95, empatado em primeiro) | perplexity ai | 319.907/mês, competição 51; consultas reais "google vs perplexity traffic" e "google traffic vs perplexity", 59 impressões, posição 10 | 62 impressões e zero clique. NÃO RESPONDIA sobre tráfego, que é o que as pessoas digitam para chegar nele. Entrou tabela com Cloudflare, Statcounter de dezembro, BrightEdge e Similarweb, e por que o salto de novembro era falso |
+| 02/01 | cursor-ai-coding-agent-review-2026 | Is Grok Build Worth It? The Truth About the New Pricing virou Cursor AI/Grok Build: A Reality Check (vidIQ 94, a maior nota entre os que trazem Cursor; os de 97 e 96 só diziam Grok Build, e o de 96 mandava assistir) | cursor ai | 323.177/mês, competição 60; consultas reais "cursor review", "cursor ai review" e "honest review about cursor", 84 impressões | 59 impressões em 28 dias e zero clique. Não tinha um resumo curto, que é o que pedem. Entraram resenha em três parágrafos e tabela de quem deve pular; três notas longas do topo foram para o fim. Preço: cursor.com/pricing agora leva a grok.com/pricing, mesmos valores |
+
+Também: val-kilmer ganhou link para o artigo novo.
+
+Etapa 0: zero travessão em src e dist, nenhum título acima de 60, nenhuma description fora de 140 a 160, nenhuma duplicata, nenhum artigo abaixo de 800 (entre 800 e 830: why-open-your-ais-exists).
+Etapa 1: as 14 URLs em 200, lang en, AdSense e ads.txt corretos; build e verify-indexability passaram (172 URLs, 161 artigos).
+Etapa 3: 238 links externos dos artigos mexidos desde 26/12; nenhum 404. Vinte e três responderam 403, 429 ou nada a robô. Licença do MAGI-2 rebuscada: sem mudança. Os demais fatos da semana não foram refeitos um a um.
+AdSense lido no painel (u/0): openyourais em "Conteúdo de baixo valor" (07/10) e axenworks "Em preparação" (31/12), sem mudança. nicetobuild não está na lista.
+LinkedIn lido no navegador embutido, cortado em 9 mil caracteres: nenhum post novo há 3 semanas.
+Postiz: post do ataque ao Gemini 4 na fila para hoje, 9h, na página Open Your AIs, no X e no Instagram. Não é desta rotina.
+Pendência de biografia: "fourteen years" segue na home, na página About e na assinatura. Espera decisão do Ulisses.
+Próximos da segunda volta: claude-4, runway-gen-4-5, ai-video-prompting-cinematography, youtube-ai-dubbing (123 impressões, zero clique), ai-short-drama (147, zero clique).

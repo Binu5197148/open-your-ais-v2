@@ -3253,3 +3253,61 @@ And the math nobody puts in the thumbnail: in one popular tutorial, 15 seconds o
 I didn't render one. I read the numbers and the script. The beat by beat table and a story sheet to paste into Claude before you open Blender:
 https://openyourais.com/blog/toi-style-animation-what-if-story-sheet-claude-blender/
 ```
+
+
+## 02/01/2027, aguardando aprovação
+
+LinkedIn, modo 1 (opinião pura, sem link). Pede imagem: o laboratório de Frankenstein (1931), sem rosto, em preto e branco:
+
+```
+O Frankenstein ficou de graça ontem.
+
+O Karloff não.
+
+No dia 1º de janeiro, os filmes de 1931 caíram em domínio público nos Estados Unidos. Drácula, Frankenstein, Luzes da Cidade, M. Pode copiar, pode cortar, pode refazer.
+
+A cabeça chata é sua.
+O laboratório é seu.
+O "está vivo!" é seu.
+
+O rosto é de um homem chamado Boris Karloff, que morreu em 1969.
+
+E na Califórnia o rosto de um ator morto fica protegido por 70 anos. Réplica digital sem autorização começa em 10 mil dólares.
+
+O do Lugosi, o Drácula, venceu em agosto do ano passado. O do Karloff vai até 2039.
+
+Dois monstros. Mesmo ano, mesmo estúdio. Um rosto liberado e outro não.
+
+O modelo de vídeo não sabe disso. Ele te entrega o Karloff em segundos, com uma cara ótima, e não avisa nada.
+
+Eu sou ator também. Para mim a conta é simples.
+
+O monstro é um desenho.
+O rosto é uma pessoa.
+
+Quer fazer o seu Frankenstein? Faz. Mas arruma um rosto para ele.
+
+Foi o que o doutor fez.
+```
+
+X, modo 3 (entrega, link completo):
+
+```
+Frankenstein (1931) became free yesterday. Karloff's face did not.
+
+On January 1, the films of 1931 entered the US public domain: Dracula, Frankenstein, City Lights, M. If you make AI video, this is the part the "it's all free now" posts skip:
+
+The flat head, the lab, "It's alive!": free.
+The Bride and her hair: a 1935 sequel. Locked until 2031.
+Karloff himself as a digital replica: California protects a dead performer for 70 years. He died in 1969. The minimum is $10,000.
+Lugosi: his 70 years ran out last August.
+As Time Goes By: the song is free. The 1931 record is not, until 2032.
+M: free in the US, protected in Germany.
+
+Your video model knows none of these dates.
+
+So take the staircase, the light and the lab from the film. Then cast a new face.
+
+I read the statute and the lists, I'm a director and not a lawyer. The full table and a clearance sheet to copy before you generate:
+https://openyourais.com/blog/public-domain-2027-frankenstein-dracula-ai-video-what-is-free/
+```
