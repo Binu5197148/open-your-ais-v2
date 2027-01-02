@@ -1,10 +1,10 @@
 ---
 id: "art-061"
-title: "Is Perplexity AI Worth $200 a Month?"
-description: "Perplexity Max costs $200 a month and the free plan now caps you at 3 Pro Searches a day. What each tier buys you against Google AI Mode, plus a citation check."
+title: "Google vs. Perplexity: Which Search Wins?"
+description: "Google vs Perplexity in numbers: who sends traffic, what the free, Pro and $200 Max plans buy, where Google still wins, and a prompt that checks citations."
 pubDate: "2026-03-02"
-updatedDate: "2026-12-08"
-toolVersion: "2026-12"
+updatedDate: "2027-01-02"
+toolVersion: "2027-01"
 category: "AI"
 tags:
   - "Perplexity"
@@ -14,21 +14,46 @@ tags:
   - "AI"
 heroImage: "https://images.unsplash.com/photo-1750395139382-26d0b314452a?ixid=M3w5MzA3NTd8MHwxfHNlYXJjaHwyMnx8Y2luZW1hJTIwY2FtZXJhJTIwY2xvc2V1cHxlbnwxfDB8fHwxNzc2NzI0MjU1fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1800&q=85&sat=-100&con=10"
 author: "Ulisses Balbino"
-readTime: "6 min read"
+readTime: "8 min read"
 ---
 
 <!-- Rewrite 2026-10-18 (guardiao): the March version described a two-week personal switch, a 20-search head-to-head, an "80 percent" replacement figure and an 8/10 rating. None of that could be substantiated, so it was removed. The piece is now a documentary analysis with sources linked. Perplexity plans read on its help center and Google's update read on blog.google on October 18, 2026. -->
 
 <!-- Refresh 2026-12-08 (guardiao): Perplexity help center plan pages re-read (last modified December 1, 2026). Free plan limits now published as numbers; Brain moved from a Max research preview to Pro users on Perplexity Computer; the help center no longer prints the Pro price. Google AI Mode changes from November 2026 added, attributed to the reporting that covered them. -->
 
-<p><em>Updated December 8, 2026: the plan section now reflects Perplexity's help center as last modified on December 1, 2026, and Google's November changes to AI Mode are listed below. Updated October 18, 2026. This piece was rewritten. The earlier hands-on claims could not be substantiated and have been removed. This article is a documentary analysis of Perplexity and Google Search as they stand today, built from their own pages and the reporting linked at the end. No timed test was run for this version.</em></p>
+<p><em>Updated January 2, 2027: a new section answers the question most readers arrive with, how the traffic of the two compares, and the product news from December is in. This is a documentary analysis built from Perplexity's and Google's own pages and the trackers linked at the end. No timed test was run.</em></p>
 
-<h2>Perplexity vs Google in December 2026: what changed</h2>
+<h2>Google vs Perplexity: which search wins?</h2>
+<p>By size, Google, and it is not close. By the kind of answer you get to a research question, Perplexity has a case. Those are two different contests, and people mix them up.</p>
+
+<h2>Google vs Perplexity traffic: the real numbers</h2>
+<p>If you publish anything, this is the part that pays or does not pay your bills: how many visitors each one sends to other websites.</p>
+<table>
+<thead>
+<tr><th>What is measured</th><th>Google</th><th>Perplexity</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td>Share of all search referrals, November 2026</td><td>90.84%</td><td>Too small to appear in the table</td><td>Cloudflare Radar, via TechnologyChecker</td></tr>
+<tr><td>Share of chatbot referrals, December 2026</td><td>2.95% (Gemini)</td><td>1.39%</td><td>Statcounter</td></tr>
+<tr><td>Share of chatbot referrals, November 2026</td><td>1.7% (Gemini)</td><td>0.8%</td><td>BrightEdge, via Airefs</td></tr>
+<tr><td>Visits to its own site, November 2026</td><td>Not comparable</td><td>79.9 million</td><td>Similarweb, via Airefs</td></tr>
+</tbody>
+</table>
+<p>Look at what the second and third lines are a share of. Not of search. Of the small slice that comes from chatbots, where ChatGPT holds about 95 percent. So Perplexity's 1.39 percent is a piece of a piece.</p>
+<p>And be careful with anyone who shows you a Perplexity boom. In November, Statcounter had it at 29.58 percent of chatbot referrals. One month later, 1.39 percent. People did not leave in four weeks. ChatGPT had stopped passing the information that lets a tracker see where a click came from, so everybody else's share swelled. A chart can be correct and still tell you nothing.</p>
+<p>What to do with this, in three lines:</p>
+<ol>
+<li><strong>Write for Google first.</strong> That is where the visitors come from.</li>
+<li><strong>Do not ignore the citation.</strong> A source link in an answer engine brings few clicks, but it puts your name in front of somebody who is researching.</li>
+<li><strong>Check your own analytics.</strong> Filter referrals by perplexity.ai and by google. Your ratio is worth more than any average on this page.</li>
+</ol>
+
+<h2>Perplexity vs Google: what changed in late 2026</h2>
 <p>The March version of this article framed the choice as answers against links. That framing aged badly, because both sides moved toward the middle.</p>
 <p>Google now puts generated answers on top of its results through AI Overviews and AI Mode. On October 15, 2026, Google announced that those answers would carry more inline links, placed higher in the response, plus a test of a section that highlights official websites at the top of some answers, wider news carousels and clickable creator profiles. The post is signed by Hema Budaraju, Google's VP of Product Management for Search.</p>
 <p>November added more. According to Search Engine Roundtable, the "Dive deeper" links announced in that October post appeared live in AI Mode around November 23, with image thumbnails, and temporary threads that stay out of your history rolled out globally on November 17. On November 19, Robby Stein, Google's VP of Product for Search, announced on X a collapsible sidebar on the desktop homepage that lists recent AI Mode conversations so you can reopen them. Google also stopped naming the Gemini model in the AI Mode header; Rajan Patel, VP of Engineering for Search, said the change was intended.</p>
-<p>Perplexity went the other way. It started as an answer engine and kept adding things that look less like search: the Comet browser, released free to everyone on October 2, 2025, and Perplexity Computer, an agent. As of December 2026 its help center describes Brain, a memory system that builds a working model of your projects, people and files, as available to Pro subscribers who use Computer. In October the same page listed it as a Max research preview.</p>
-<p>So the honest comparison in October 2026 is not "AI answer against ten blue links." It is two products that both answer, and differ in what sits underneath the answer and what they want you to do next.</p>
+<p>Perplexity went the other way. It started as an answer engine and kept adding things that look less like search: the Comet browser, released free to everyone on October 2, 2025, and Perplexity Computer, an agent. As of December 2026 its help center describes Brain, a memory system that builds a working model of your projects, people and files, as available to Pro subscribers who use Computer. In October the same page listed it as a Max research preview. December pushed it further from search: shared projects where colleagues work alongside AI "Teammates" on December 16, and Perplexity for Engineering, a coding product, on December 22.</p>
+<p>So the honest comparison today is not "AI answer against ten blue links." It is two products that both answer, and differ in what sits underneath the answer and what they want you to do next.</p>
 
 <h2>What each one is built to do</h2>
 <p><strong>Google</strong> is still an index first. The AI layer sits on top of the largest web index, Maps, Shopping and YouTube. When the question is about a place, a product in stock or a video, the answer comes from data Google owns.</p>
@@ -36,7 +61,7 @@ readTime: "6 min read"
 <p>That difference predicts most of the practical split without anyone running a test. Questions that need synthesis across sources favor the answer engine. Questions that need inventory, location or video favor the index.</p>
 
 <h2>Perplexity plans and prices today</h2>
-<p>According to Perplexity's help center, last modified on December 1, 2026, the individual plans are:</p>
+<p>According to Perplexity's help center, read again on January 2, 2027, the individual plans are:</p>
 <ul>
 <li><strong>Standard (free):</strong> practically unlimited basic searches, 3 Pro Searches a day, 1 Research query a month, limited file uploads, no advanced models, no image generation and no Comet Assistant browser agent.</li>
 <li><strong>Pro:</strong> extended Pro Search, advanced models, image and video generation, a limited number of "Create files and apps" queries every 30 days, and Brain for subscribers using Perplexity Computer. The help center describes Pro limits as weekly and monthly "average use" and no longer prints the price; Perplexity's own July 2025 post put Pro at $20 a month.</li>
@@ -93,6 +118,10 @@ Do not add new claims.</code></pre>
 
 <h2>Sources</h2>
 <ul>
+<li>TechnologyChecker, search referrals from Cloudflare Radar, November 2026 data: <a href="https://technologychecker.io/blog/search-engine-market-share">technologychecker.io</a></li>
+<li>Statcounter, AI chatbot market share by referrals, December 2026: <a href="https://gs.statcounter.com/ai-chatbot-market-share">gs.statcounter.com</a></li>
+<li>Airefs, Perplexity statistics, updated December 30, 2026 (Similarweb and BrightEdge figures, and the explanation of the November jump): <a href="https://getairefs.com/blog/perplexity-statistics/">getairefs.com</a></li>
+<li>Perplexity changelog, December 16 and 22, 2026: <a href="https://www.perplexity.ai/changelog">perplexity.ai/changelog</a></li>
 <li>Google, "More ways to connect with the web from Search," October 15, 2026: <a href="https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/">blog.google</a></li>
 <li>Perplexity Help Center, "Which Perplexity subscription plan is right for you?": <a href="https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you">perplexity.ai/help-center</a></li>
 <li>Search Engine Roundtable, AI Mode drops the Gemini label, November 2026: <a href="https://www.seroundtable.com/google-ai-mode-drops-gemini-label-carbon-42540.html">seroundtable.com</a></li>
