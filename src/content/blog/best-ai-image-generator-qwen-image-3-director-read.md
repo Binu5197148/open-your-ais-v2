@@ -1,10 +1,10 @@
 ---
 id: "art-151"
-title: "Why Qwen Image 2.1 Is Your Only Option"
-description: "Qwen Image 3.0 still ships no weights. Qwen Image 2.1 is the one you can download: how to set it up from the model card, and why its licence stops client work."
+title: "Qwen Image 3.5 vs 2.1: Which should you choose?"
+description: "Qwen Image 3.5 is cheap and closed. Qwen Image 2.1 downloads but bans client work. Prices, the setting behind the 100 edits claim, and how to set up 2.1."
 pubDate: "2026-07-28"
-updatedDate: "2026-12-06"
-toolVersion: "2026-12"
+updatedDate: "2027-01-02"
+toolVersion: "2027-01"
 category: "AI"
 tags:
   - "AI Image Generation"
@@ -15,14 +15,70 @@ tags:
   - "Industry"
 heroImage: "https://images.unsplash.com/photo-1681137063068-081072cf04b4?ixid=M3w5MzA3NTd8MHwxfHNlYXJjaHw1fHxiYWNrc3RhZ2UlMjBwcm9kdWN0aW9uJTIwY3Jld3xlbnwxfDB8fHwxNzg1MTY4MzI0fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1800&q=85&sat=-100&con=10"
 author: "Ulisses Balbino"
-readTime: "6 min read"
+readTime: "10 min read"
 ---
 
-<section class="article-note note-correction">
-<h2>Update</h2>
-<p>Updated Dec 6, 2026: four and a half months after launch, nothing in the picture below has moved. The Qwen organisation on Hugging Face still has no Qwen-Image-3.0 repository, and the newest image release there is still Qwen-Image-2.1-Turbo from October 9. The hosted page for qwen-image-3.0-pro was last updated on December 4 and keeps the same Singapore prices, now with Frankfurt and US regions listed beside it. Qwen-Image-2.1 is still under the research licence. Since the model you can hold is 2.1, a new section below walks through setting it up from its own model card. Nothing was installed or run for this update.</p>
-<p>Updated Oct 12, 2026: almost three months after launch, Qwen-Image-3.0 still has no public weights, no technical report and no benchmark table. It is now sold as a hosted model on Alibaba Cloud Model Studio, at list prices of USD 0.04 per 1K image and USD 0.075 per 2K image for qwen-image-3.0-pro in the Singapore region. Meanwhile the Qwen team published Qwen-Image-2.1 on Hugging Face in September with downloadable weights, under a research licence that forbids commercial use without a separate licence. A new section below covers both. The argument of the piece is unchanged, and no model was benchmarked for this update.</p>
+<section class="article-note note-update">
+<p><strong>Updated January 2, 2027:</strong> Alibaba released Qwen-Image-3.5 on December 30. It is hosted only, like 3.0, and costs about a third of 3.0 Pro. The first section below compares the versions and says which one to pick. The July analysis of 3.0 follows, and the older update notes moved to the end. Nothing was generated for this update.</p>
 </section>
+
+<h2>Qwen Image 3.5 vs 2.1: which should you choose?</h2>
+
+<p>Short answer. If you need to edit the same image many times and you are delivering paid work, 3.5. If you need the model on your own machine, 2.1, and not for a client. There is no Qwen Image that is new, downloadable and cleared for commercial use at the same time.</p>
+
+<table>
+<thead>
+<tr><th>Version</th><th>Can you download it?</th><th>Paid client work?</th><th>Price per image</th><th>Pick it for</th></tr>
+</thead>
+<tbody>
+<tr><td>Qwen-Image-3.5 (Dec 30, 2026)</td><td>No</td><td>Hosted service, read its terms</td><td>$0.012 at 1K, $0.024 at 2K, plus $0.008 per input image</td><td>Long chains of edits, transparent PNG, up to 10 references</td></tr>
+<tr><td>Qwen-Image-3.0 Pro (July 2026)</td><td>No</td><td>Hosted service, read its terms</td><td>$0.04 at 1K, $0.075 at 2K</td><td>Negative prompts, which 3.5 does not support</td></tr>
+<tr><td>Qwen-Image-2.1 (Sept 2026)</td><td>Yes</td><td>No, research licence</td><td>Your own GPU</td><td>Tests, study, private work</td></tr>
+<tr><td>Qwen-Image and Qwen-Image-2512 (Aug and Dec 2025)</td><td>Yes</td><td>Yes, Apache 2.0</td><td>Your own GPU</td><td>Local commercial work, with an older model</td></tr>
+</tbody>
+</table>
+
+<p>Prices are Alibaba's list prices for the Singapore region, international deployment, read on January 2, 2027.</p>
+
+<h2>Is Qwen Image 3.5 open source?</h2>
+
+<p>No, and neither is 3.0. The Qwen page on Hugging Face has no repository for either one. The newest image model there is still Qwen-Image-2.1-Turbo, from October 9. So the move I describe below, closing the strongest model, was not a one-time exception. It happened twice in six months.</p>
+
+<h2>The setting behind the "100 edits" claim</h2>
+
+<p>The headline for 3.5 is that you can edit an image more than 100 times and the parts you did not touch stay the same. Alibaba shows a Mona Lisa going through 500 outfits. If you have ever watched a face melt on the fourth correction, you know why that matters.</p>
+
+<p>Then open the <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference" target="_blank" rel="noopener">API reference</a>. The behavior depends on a parameter called <code>consistent_edit</code>, and it is off by default. It also cannot be used together with <code>force_rgba</code>, the one that forces a transparent background. Two of the selling points, and you get one per request.</p>
+
+<p>So the order is: do every edit on the opaque image with consistency on, and only at the end make a separate request for the transparent version. Then look at that last file with care, because it came out of the mode without the protection.</p>
+
+<p>Three more things before you plan a job around it:</p>
+
+<ul>
+<li><strong>The cost adds up by round.</strong> Each edit sends the previous image back. At list price, one input plus one 1K output is two cents, so 100 rounds come to about two dollars. Cheap, but not the $0.012 in the headline.</li>
+<li><strong>Save the files.</strong> The links the API returns expire after 24 hours.</li>
+<li><strong>The evidence is a demo.</strong> TechTimes found one outside test, on two images, that stopped at 16 edits. With the setting on, the measured areas held. Nobody independent has published the 100.</li>
+</ul>
+
+<p>Here is the kit to run that check yourself on the image you care about:</p>
+
+<pre><code>LONG EDIT TEST, 20 ROUNDS
+Image: one real frame from a finished job, with a face and with text.
+Settings: consistent_edit on, same resolution in every round.
+
+Rounds 1 to 20: one small change each, always naming what must not move.
+"Change only the jacket to dark green. Keep the face, the hands,
+the sign and the background exactly as they are."
+
+Save every round as its own file.
+Compare round 20 with the original, at 200 percent:
+[ ] Is it still the same person?
+[ ] Is every letter and accent still right?
+[ ] Did anything change that nobody asked for?
+[ ] Did the color of the whole frame drift?
+One "no" means: fewer rounds per image, or start again from the original.</code></pre>
+
+<h2>Where this started: Qwen Image 3.0 in July</h2>
 
 <p>On July 21, 2026, Alibaba's Qwen team released Qwen-Image-3.0, and almost everything I normally use to evaluate a model is missing from the release. No benchmark score. No parameter count. No technical report. No model card. No downloadable weights. Choosing the best AI image generator for a job with a client's name on it is part of my work, and this is the first significant release in a long time where the most informative thing is the paperwork that did not ship.</p>
 
@@ -74,13 +130,13 @@ readTime: "6 min read"
 <p>Yes to the first, no to the second without asking. This is the question the Qwen line raises now, because the open release and the strong release are no longer the same model.</p>
 
 <ol>
-<li><strong>Qwen-Image-3.0 is hosted only.</strong> As of December 6, 2026 there is no Qwen-Image-3.0 repository on the <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen Hugging Face page</a>. You reach it through Qwen Chat or through <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio</a>, where the pro model is documented for dense layouts, small text and 12 languages, with prompts up to 4.5k tokens.</li>
+<li><strong>Qwen-Image-3.0 is hosted only.</strong> As of January 2, 2027 there is no Qwen-Image-3.0 or 3.5 repository on the <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen Hugging Face page</a>. You reach it through Qwen Chat or through <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio</a>, where the pro model is documented for dense layouts, small text and 12 languages, with prompts up to 4.5k tokens.</li>
 <li><strong>Qwen-Image-2.1 has weights you can download.</strong> <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">Qwen/Qwen-Image-2.1</a> went up on Hugging Face on September 14, 2026, followed by a Turbo variant on October 9. It runs through diffusers, and ComfyUI workflows exist in the community.</li>
 <li><strong>Read the licence before a client job.</strong> The 2.1 repository uses the Qwen Research licence, not Apache 2.0. Its section 2(b) says you shall not use the materials for any commercial purpose without a separate commercial licence, and section 1 defines non-commercial as research or evaluation only. That is different from the original Qwen-Image of August 2025, which shipped under Apache 2.0.</li>
 <li><strong>Pin what you deliver with.</strong> If you go the hosted route for 3.0, record the exact model ID and date for every delivered frame, because a hosted model can change under the same name.</li>
 </ol>
 
-<p>So the practical map has three squares. Original Qwen-Image: open and commercial. Qwen-Image-2.1: open, research only. Qwen-Image-3.0: commercial, not open. None of them is both newest and checkable, which is exactly the point this piece made in July.</p>
+<p>So the practical map has three squares. Original Qwen-Image: open and commercial. Qwen-Image-2.1: open, research only. Qwen-Image-3.0 and 3.5: commercial, not open. None of them is both newest and checkable, which is exactly the point this piece made in July.</p>
 
 <h2>How do you set up Qwen Image 2.1?</h2>
 
@@ -135,7 +191,7 @@ image.save("test.png")
 
 <p>This is what the amplifier argument means when it stops being a slogan. The tool amplifies what you bring to it. Bring a decision you can defend and it executes that decision faster than any team you could hire. Bring a claim you have not checked and it will render that claim beautifully, in crisp ten-pixel type, in as many languages as you like, and your name will be on it.</p>
 
-<p>So my answer on the best AI image generator has not changed shape in three years, only in detail. The best one is the one whose behavior you can predict on the day the client asks for a change. Right now, Qwen-Image-3.0 might be the strongest text renderer available. It might also be a demo. Alibaba has chosen, for the moment, not to let anyone tell the difference, and until that changes, that is the review.</p>
+<p>So my answer on the best AI image generator has not changed shape in three years, only in detail. The best one is the one whose behavior you can predict on the day the client asks for a change. In July, Alibaba asked us to take 3.0 on faith. In December it asked again with 3.5, at a third of the price. The price is new. The missing paperwork is not, and until that changes, that is the review.</p>
 
 <section class="article-note note-sources">
 <h2>Sources and verification</h2>
@@ -146,4 +202,8 @@ image.save("test.png")
 Rechecked Oct 12, 2026: <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-0-pro" target="_blank" rel="noopener">Alibaba Cloud Model Studio, qwen-image-3.0-pro</a> (hosted model, prices, 4.5k-token prompts, 12 languages, no weights or licence listed); <a href="https://huggingface.co/Qwen" target="_blank" rel="noopener">Qwen on Hugging Face</a> (no Qwen-Image-3.0 repository; Qwen-Image-2.1 created Sep 14, 2026, Turbo Oct 9, 2026); <a href="https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE" target="_blank" rel="noopener">Qwen-Image-2.1 LICENSE</a> (Qwen Research licence, non-commercial).
 NOTE ON FRAMING: the 10-pixel text-rendering figure is Alibaba's own claim. With no published benchmark or weights, it is not independently verifiable, and this article treats it as a claim rather than a measured result. That distinction is the subject of the piece.
 Rechecked Dec 6, 2026: Hugging Face API listing for the Qwen organisation (no Qwen-Image-3.0 repository; newest image model Qwen-Image-2.1-Turbo, Oct 9, 2026); <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener">Qwen-Image-2.1 model card</a> (install lines, QwenImage21Pipeline, aspect ratios, memory switch, 10 reference images, RGBA) and its LICENSE file (Qwen Research licence); Alibaba Cloud Model Studio page for qwen-image-3.0-pro (last updated Dec 4, 2026, same Singapore prices). Nothing was installed or generated.</p>
+<p><strong>Earlier update notes.</strong></p>
+<p>Updated Dec 6, 2026: four and a half months after launch, nothing in the picture below has moved. The Qwen organisation on Hugging Face still has no Qwen-Image-3.0 repository, and the newest image release there is still Qwen-Image-2.1-Turbo from October 9. The hosted page for qwen-image-3.0-pro was last updated on December 4 and keeps the same Singapore prices, now with Frankfurt and US regions listed beside it. Qwen-Image-2.1 is still under the research licence. Since the model you can hold is 2.1, a new section below walks through setting it up from its own model card. Nothing was installed or run for this update.</p>
+<p>Updated Oct 12, 2026: almost three months after launch, Qwen-Image-3.0 still has no public weights, no technical report and no benchmark table. It is now sold as a hosted model on Alibaba Cloud Model Studio, at list prices of USD 0.04 per 1K image and USD 0.075 per 2K image for qwen-image-3.0-pro in the Singapore region. Meanwhile the Qwen team published Qwen-Image-2.1 on Hugging Face in September with downloadable weights, under a research licence that forbids commercial use without a separate licence. A new section below covers both. The argument of the piece is unchanged, and no model was benchmarked for this update.</p>
+<p>Checked January 2, 2027: <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5" target="_blank" rel="noopener">Alibaba Cloud Model Studio, qwen-image-3.5</a> (prices, no negative prompt, 10 references); the API reference linked above (consistent_edit, force_rgba, 24 hour links); <a href="https://www.alibabacloud.com/blog/qwen-image-3-5-from-generation-to-the-100th-edit_603950" target="_blank" rel="noopener">Alibaba's launch post</a> (the demos); <a href="https://www.techtimes.com/articles/333210/20261231/alibaba-launches-qwen-image-35-ai-image-editor-100-edit-stability-opt-excludes-transparency.htm" target="_blank" rel="noopener">TechTimes, December 31</a> (the outside test); Hugging Face listing of the Qwen organisation (no 3.0 or 3.5 repository).</p>
 </section>
