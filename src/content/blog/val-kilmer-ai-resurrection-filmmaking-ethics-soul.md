@@ -121,6 +121,7 @@ readTime: "7 min read"
 <li><a href="https://www.hklaw.com/en/insights/publications/2026/06/senate-judiciary-committee-advances-legislation-to-protect-name" target="_blank" rel="noopener">Holland &amp; Knight, June 22, 2026</a> (NO FAKES Act out of committee on June 18, what the bill would create)</li>
 <li><a href="https://radioink.com/2026/10/08/first-amendment-concerns-delay-radios-ai-deepfake-shield/" target="_blank" rel="noopener">Radio Ink, October 8, 2026</a> (the unanimous consent request and the objection on the Senate floor)</li>
 </ul>
+<p>Related, January 2, 2027: what the California law on digital replicas means for the 1931 monster films that just became free, in <a href="/blog/public-domain-2027-frankenstein-dracula-ai-video-what-is-free/">the public domain 2027 guide</a>.</p>
 <p>I found no reporting of a Senate floor vote on the NO FAKES Act after October. If that changed, the table above is out of date on that row.</p>
 </section>
 
